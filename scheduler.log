@@ -3710,3 +3710,19 @@
 2026-11-28T17:26:44.091719 | Update-only attempt=2
 2026-11-28T17:26:48.579770 | Update-only attempt=3
 2026-11-28T17:26:53.096897 | update_result ok=False
+2026-11-28T18:43:09.204575 | Run post attempt=1 language=en topic=Freelancing and online client acquisition in Pakistan
+2026-11-28T18:43:15.389929 | Run post attempt=2 language=en topic=Freelancing and online client acquisition in Pakistan
+2026-11-28T18:43:18.715047 | Run post attempt=3 language=en topic=Freelancing and online client acquisition in Pakistan
+2026-11-28T18:43:22.082670 | post_result ok=False language=en topic=Freelancing and online client acquisition in Pakistan
+2026-11-28T18:43:22.084200 | Run post attempt=1 language=ur topic=PLC and Arduino automation projects for small businesses
+2026-11-28T18:43:25.256337 | Run post attempt=2 language=ur topic=PLC and Arduino automation projects for small businesses
+2026-11-28T18:43:28.495591 | Run post attempt=3 language=ur topic=PLC and Arduino automation projects for small businesses
+2026-11-28T18:43:31.716156 | post_result ok=False language=ur topic=PLC and Arduino automation projects for small businesses
+2026-11-28T18:43:31.717677 | Run post attempt=1 language=roman topic=Mobile and laptop software troubleshooting
+2026-11-28T18:43:34.981326 | Run post attempt=2 language=roman topic=Mobile and laptop software troubleshooting
+2026-11-28T18:43:38.282477 | Run post attempt=3 language=roman topic=Mobile and laptop software troubleshooting
+2026-11-28T18:43:41.483816 | post_result ok=False language=roman topic=Mobile and laptop software troubleshooting
+2026-11-28T18:43:41.485304 | Update-only attempt=1
+2026-11-28T18:43:44.622915 | Update-only attempt=2
+2026-11-28T18:43:47.833715 | Update-only attempt=3
+2026-11-28T18:43:51.064826 | update_result ok=False
