@@ -3790,3 +3790,19 @@
 2026-11-29T17:31:33.201604 | Update-only attempt=2
 2026-11-29T17:31:36.988296 | Update-only attempt=3
 2026-11-29T17:31:40.822572 | update_result ok=False
+2026-11-29T19:03:14.331780 | Run post attempt=1 language=en topic=Shopify store development and practical setup
+2026-11-29T19:03:21.673698 | Run post attempt=2 language=en topic=Shopify store development and practical setup
+2026-11-29T19:03:26.619581 | Run post attempt=3 language=en topic=Shopify store development and practical setup
+2026-11-29T19:03:31.521474 | post_result ok=False language=en topic=Shopify store development and practical setup
+2026-11-29T19:03:31.523035 | Run post attempt=1 language=ur topic=Freelancing and online client acquisition in Pakistan
+2026-11-29T19:03:36.494730 | Run post attempt=2 language=ur topic=Freelancing and online client acquisition in Pakistan
+2026-11-29T19:03:41.470123 | Run post attempt=3 language=ur topic=Freelancing and online client acquisition in Pakistan
+2026-11-29T19:03:46.446487 | post_result ok=False language=ur topic=Freelancing and online client acquisition in Pakistan
+2026-11-29T19:03:46.448066 | Run post attempt=1 language=roman topic=PLC and Arduino automation projects for small businesses
+2026-11-29T19:03:51.325132 | Run post attempt=2 language=roman topic=PLC and Arduino automation projects for small businesses
+2026-11-29T19:03:56.283901 | Run post attempt=3 language=roman topic=PLC and Arduino automation projects for small businesses
+2026-11-29T19:04:01.151814 | post_result ok=False language=roman topic=PLC and Arduino automation projects for small businesses
+2026-11-29T19:04:01.153444 | Update-only attempt=1
+2026-11-29T19:04:06.134634 | Update-only attempt=2
+2026-11-29T19:04:11.058791 | Update-only attempt=3
+2026-11-29T19:04:16.140032 | update_result ok=False
