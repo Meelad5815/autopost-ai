@@ -10,15 +10,6 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "housing authority of the city of san antonio",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
-      "learning_boost": 0.0,
-      "learned_score": 76.0
-    },
-    {
       "keyword": "who is favored in the seahawks 49ers game",
       "intent": "informational",
       "demand": 70.0,
@@ -64,7 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "housing developments near me for sale",
+      "keyword": "bank of america credit card login",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -100,7 +91,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "housing authority of bexar county",
+      "keyword": "housing authority of baltimore city",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -109,7 +100,16 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "housing authority crystal city tx",
+      "keyword": "housing authority of cook county",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "housing authority of new orleans",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -128,24 +128,6 @@
     },
     {
       "keyword": "bank of america near me",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "bank of america san antonio",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "bank of america new braunfels",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -190,34 +172,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "blood donation san antonio",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "blood donation new braunfels",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "blood donation near me",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "blood donation university hospital",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -244,7 +199,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "housing developments in jamaica",
+      "keyword": "housing development fund corporation",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -253,7 +208,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "housing authority san antonio",
+      "keyword": "housing authority san bernardino",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -262,7 +217,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "housing authority new braunfels",
+      "keyword": "housing authority near me",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -271,25 +226,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "housing authority del rio",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "housing authority eagle pass",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "housing authority pleasanton tx",
+      "keyword": "housing authority los angeles",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -334,6 +271,24 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "bank of america texas",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "bank of america california",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "allison saul boulder city",
       "intent": "informational",
       "demand": 64.0,
@@ -361,6 +316,24 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "blood donation texas",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "blood donation california",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "blood donation requirements",
       "intent": "informational",
       "demand": 58.0,
@@ -370,7 +343,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "blood donation boerne",
+      "keyword": "blood donation chart",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -379,7 +352,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "blood donation centers",
+      "keyword": "blood donation center",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -388,7 +361,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "stylist san antonio",
+      "keyword": "blood donation needle",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -415,25 +388,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "housing development meaning",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "housing development corporation",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "housing development jobs",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "housing development agency",
+      "keyword": "housing development consortium",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +424,52 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "housing authority seguin",
+      "keyword": "housing development center",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "housing development meaning",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "housing development specialist",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "housing authority texas",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "housing authority california",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "housing authority login",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -479,6 +479,15 @@
     },
     {
       "keyword": "mohsen rezaei cnn",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "mohsen rezaei iran",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mohsen rezaei iran",
+      "keyword": "mohsen rezaei twitter",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,15 +532,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mohsen rezaei twitter",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "mohsen rezaei young",
       "intent": "informational",
       "demand": 58.0,
@@ -541,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mohsen rezaei news",
+      "keyword": "mohsen rezaei interview",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,25 +577,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "vanessa williams age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "vanessa williams movies",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "vanessa williams children",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "vanessa williams age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,15 +604,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "vanessa williams songs",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "vanessa williams young",
       "intent": "informational",
       "demand": 58.0,
@@ -631,7 +613,34 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "vanessa williams kids",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "vanessa williams songs",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "blood donation",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "stylist nyc",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -668,15 +677,6 @@
     },
     {
       "keyword": "stylist jobs",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "stylist name",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,6 +739,15 @@
       "learned_score": 38.2
     },
     {
+      "keyword": "stylistically",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
       "keyword": "bank",
       "intent": "informational",
       "demand": 46.0,
@@ -749,15 +758,6 @@
     },
     {
       "keyword": "bankmobile",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
-      "keyword": "bankruptcy",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -778,191 +778,6 @@
           "ranking_probability": 76.0,
           "learning_boost": 0.0,
           "learned_score": 76.0
-        }
-      ]
-    },
-    {
-      "pillar": "housing authority of the city of san antonio",
-      "cluster": [
-        {
-          "keyword": "housing authority of the city of san antonio",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "housing developments near me for sale",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "housing authority of bexar county",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "housing authority crystal city tx",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "housing developments near me",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing developments in jamaica",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing authority san antonio",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing authority new braunfels",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing authority del rio",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing authority eagle pass",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing authority pleasanton tx",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "housing development meaning",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development corporation",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development jobs",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development alliance",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development fund",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development agency",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing authority seguin",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "housing development",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "housing authority",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
@@ -1068,6 +883,83 @@
       ]
     },
     {
+      "pillar": "bank of america credit card login",
+      "cluster": [
+        {
+          "keyword": "bank of america credit card login",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "bank of america near me",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bank of america customer service",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bank of america login",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bank of america texas",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bank of america california",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bank of america",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bank",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
       "pillar": "vanessa williams movies and tv shows",
       "cluster": [
         {
@@ -1098,25 +990,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "vanessa williams age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "vanessa williams movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "vanessa williams children",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "vanessa williams age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1134,7 +1017,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "vanessa williams songs",
+          "keyword": "vanessa williams young",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1143,7 +1026,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "vanessa williams young",
+          "keyword": "vanessa williams kids",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "vanessa williams songs",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1175,34 +1067,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "blood donation san antonio",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "blood donation new braunfels",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "blood donation near me",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "blood donation university hospital",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1220,6 +1085,24 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "blood donation texas",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "blood donation california",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "blood donation requirements",
           "intent": "informational",
           "demand": 58.0,
@@ -1229,7 +1112,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "blood donation boerne",
+          "keyword": "blood donation chart",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1238,7 +1121,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "blood donation centers",
+          "keyword": "blood donation center",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "blood donation needle",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1248,6 +1140,191 @@
         },
         {
           "keyword": "blood donation",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "housing authority of baltimore city",
+      "cluster": [
+        {
+          "keyword": "housing authority of baltimore city",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "housing authority of cook county",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "housing authority of new orleans",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "housing developments near me",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "housing development fund corporation",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "housing authority san bernardino",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "housing authority near me",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "housing authority los angeles",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "housing development corporation",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development alliance",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development fund",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development consortium",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development center",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development meaning",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development specialist",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing authority texas",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing authority california",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing authority login",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "housing development",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "housing authority",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1286,74 +1363,6 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "bank of america near me",
-      "cluster": [
-        {
-          "keyword": "bank of america near me",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bank of america san antonio",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bank of america new braunfels",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bank of america customer service",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bank of america login",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bank of america",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "bank",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     },
@@ -1402,6 +1411,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "mohsen rezaei iran",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "mohsen rezaei x",
           "intent": "informational",
           "demand": 58.0,
@@ -1420,7 +1438,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mohsen rezaei iran",
+          "keyword": "mohsen rezaei twitter",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1438,15 +1456,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mohsen rezaei twitter",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "mohsen rezaei young",
           "intent": "informational",
           "demand": 58.0,
@@ -1456,7 +1465,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mohsen rezaei news",
+          "keyword": "mohsen rezaei interview",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1476,17 +1485,8 @@
       ]
     },
     {
-      "pillar": "stylist san antonio",
+      "pillar": "stylist near me",
       "cluster": [
-        {
-          "keyword": "stylist san antonio",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "stylist near me",
           "intent": "informational",
@@ -1495,6 +1495,15 @@
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        },
+        {
+          "keyword": "stylist nyc",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         },
         {
           "keyword": "stylist meaning",
@@ -1507,15 +1516,6 @@
         },
         {
           "keyword": "stylist jobs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "stylist name",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1595,10 +1595,10 @@
       ]
     },
     {
-      "pillar": "bankmobile",
+      "pillar": "stylistically",
       "cluster": [
         {
-          "keyword": "bankmobile",
+          "keyword": "stylistically",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1609,10 +1609,10 @@
       ]
     },
     {
-      "pillar": "bankruptcy",
+      "pillar": "bankmobile",
       "cluster": [
         {
-          "keyword": "bankruptcy",
+          "keyword": "bankmobile",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,

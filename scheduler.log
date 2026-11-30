@@ -3854,3 +3854,19 @@
 2026-11-30T19:56:05.979154 | Update-only attempt=2
 2026-11-30T19:56:09.961171 | Update-only attempt=3
 2026-11-30T19:56:14.201490 | update_result ok=False
+2026-11-30T22:11:35.839080 | Run post attempt=1 language=en topic=AI tools that can run locally without paid APIs
+2026-11-30T22:11:42.110405 | Run post attempt=2 language=en topic=AI tools that can run locally without paid APIs
+2026-11-30T22:11:45.423150 | Run post attempt=3 language=en topic=AI tools that can run locally without paid APIs
+2026-11-30T22:11:48.949515 | post_result ok=False language=en topic=AI tools that can run locally without paid APIs
+2026-11-30T22:11:48.950887 | Run post attempt=1 language=ur topic=Website SEO and Google-friendly content practices
+2026-11-30T22:11:52.312462 | Run post attempt=2 language=ur topic=Website SEO and Google-friendly content practices
+2026-11-30T22:11:55.493294 | Run post attempt=3 language=ur topic=Website SEO and Google-friendly content practices
+2026-11-30T22:11:58.675114 | post_result ok=False language=ur topic=Website SEO and Google-friendly content practices
+2026-11-30T22:11:58.676542 | Run post attempt=1 language=roman topic=Computer services and online business solutions in Pakistan
+2026-11-30T22:12:01.887419 | Run post attempt=2 language=roman topic=Computer services and online business solutions in Pakistan
+2026-11-30T22:12:05.008626 | Run post attempt=3 language=roman topic=Computer services and online business solutions in Pakistan
+2026-11-30T22:12:08.163213 | post_result ok=False language=roman topic=Computer services and online business solutions in Pakistan
+2026-11-30T22:12:08.164628 | Update-only attempt=1
+2026-11-30T22:12:11.223730 | Update-only attempt=2
+2026-11-30T22:12:14.588355 | Update-only attempt=3
+2026-11-30T22:12:17.804123 | update_result ok=False
