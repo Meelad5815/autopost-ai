@@ -1,87 +1,91 @@
 {
-  "generated_at": "2026-11-30T09:34:19.222517+00:00",
+  "generated_at": "2026-11-30T22:54:49.735477+00:00",
   "feed_count": 8,
   "item_count": 159,
   "items": [
     {
-      "title": "david potts dupre",
+      "title": "dólar estadounidense",
       "source": "google_trends_us"
     },
     {
-      "title": "blood donation",
+      "title": "data breach",
       "source": "google_trends_us"
     },
     {
-      "title": "stylist",
+      "title": "gleyber torres",
       "source": "google_trends_us"
     },
     {
-      "title": "housing development",
+      "title": "mayor of kingstown",
       "source": "google_trends_us"
     },
     {
-      "title": "housing authority",
+      "title": "amazon prime ftc settlement eligibility rules",
       "source": "google_trends_us"
     },
     {
-      "title": "49ers seahawks game gabby williams",
+      "title": "jenna bush hager",
       "source": "google_trends_us"
     },
     {
-      "title": "mohsen rezaei",
+      "title": "cody white",
       "source": "google_trends_us"
     },
     {
-      "title": "bank",
+      "title": "jason witten",
       "source": "google_trends_us"
     },
     {
-      "title": "vanessa williams",
+      "title": "justin bieber",
       "source": "google_trends_us"
     },
     {
-      "title": "allison saul boulder city",
+      "title": "cboe volatility index",
       "source": "google_trends_us"
     },
     {
-      "title": "marco jansen",
+      "title": "gold price in pakistan 30 november 2026",
       "source": "google_trends_pk"
     },
     {
-      "title": "new zealand vs india",
+      "title": "economy",
       "source": "google_trends_pk"
     },
     {
-      "title": "kingsley coman",
+      "title": "cagliari vs milan",
       "source": "google_trends_pk"
     },
     {
-      "title": "forbes 30 under 30",
+      "title": "petrol price in pakistan",
       "source": "google_trends_pk"
     },
     {
-      "title": "sound stickers whatsapp",
+      "title": "fuel price today",
       "source": "google_trends_pk"
     },
     {
-      "title": "ایرانی کرنسی",
+      "title": "beşiktaş vs galatasaray",
       "source": "google_trends_pk"
     },
     {
-      "title": "spain elections pedro sanchez",
+      "title": "kieron pollard",
       "source": "google_trends_pk"
     },
     {
-      "title": "christchurch weather",
+      "title": "earthquake",
       "source": "google_trends_pk"
     },
     {
-      "title": "jo bachay hain sang samait lo netflix",
+      "title": "earthquake today",
       "source": "google_trends_pk"
     },
     {
-      "title": "tiangong space station",
+      "title": "earthquake near me",
       "source": "google_trends_pk"
+    },
+    {
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "source": "google_developers"
     },
     {
       "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
@@ -92,7 +96,11 @@
       "source": "google_developers"
     },
     {
-      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+      "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+      "source": "google_developers"
+    },
+    {
+      "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
       "source": "google_developers"
     },
     {
@@ -100,11 +108,7 @@
       "source": "google_developers"
     },
     {
-      "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
-      "source": "google_developers"
-    },
-    {
-      "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
       "source": "google_developers"
     },
     {
@@ -160,11 +164,59 @@
       "source": "google_developers"
     },
     {
-      "title": "Announcing Long-Context Training on TPUs with MaxText Context Parallelism",
-      "source": "google_developers"
+      "title": "Supercharging Automic by Broadcom v26 with AI: A Technician’s Guide to Automation.AI and MCPs - Broadcom",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Enphase Energy Turns to AI and Automation After Announcing 320 Job Cuts - Barchart.com",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Expeditors’ AI Agents Save 128,000 Hours a Year - PYMNTS.com",
+      "source": "google_news_ai"
     },
     {
       "title": "Video: Regeneron’s Clinical Development Leader Bari Kowal on AI and Automation - The Medicine Maker",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Prefect Acquires ThruWire to Expand AI Agent Orchestration and Workflow Automation Capabilities - citybiz",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Classic car shop owner shifts strategy as ASU-linked firm introduces automation to restorations - The Business Journals",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Technical primer: how AI is being used to build AI - The AI Security Institute (AISI)",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Knox Lands Expanded DIU Contract for AI-Powered RMF Automation - ExecutiveBiz",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Improving FP&amp;A efficiency and forecast accuracy with AI-driven automation - FutureCFO",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Actual SEO Media, Inc. Details Its Step-by-Step Process for Building AI Automation Inside a Business - EIN Presswire",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles - Bioengineer.org",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "KUKA Group Partners With TD SYNNEX to Advance Physical AI in Automation - Quality Magazine",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Top 10 Agentic AI Development Companies For Enterprise Automation In 2027 - The Hype Magazine",
       "source": "google_news_ai"
     },
     {
@@ -172,27 +224,35 @@
       "source": "google_news_ai"
     },
     {
-      "title": "AI could automate 95% of AI research by late 2027, Aschenbrenner predicts - CTech",
+      "title": "U.S. Businesses Look to AI to Accelerate International Growth - Supply &amp; Demand Chain Executive",
       "source": "google_news_ai"
     },
     {
-      "title": "Securing AI Clone Video Pipelines and Marketing Automation Against Identity Spoofing and API Abuse + Video - Howl.Link",
+      "title": "Aetina Launches Rugged Edge AI System for Heavy Equipment and Industrial Vehicles - For Construction Pros",
       "source": "google_news_ai"
     },
     {
-      "title": "Why AI Automation Is a Workflow Design Problem | by Cornellius Yudha Wijaya | Nov, 2026 - DataDrivenInvestor",
+      "title": "PIA Automation and Siemens Test AI-Powered Humanoid Robots in Industrial Manufacturing - citybiz",
       "source": "google_news_ai"
     },
     {
-      "title": "Ericsson, LG Uplus Validate AI RAN Technologies to Advance Network Automation &amp; Resilience - The Fast Mode",
+      "title": "Actual SEO Media, Inc. CEO Jamin Mootz Available to Speak on AI Automation at Conferences and Industry Events - EIN Presswire",
       "source": "google_news_ai"
     },
     {
-      "title": "Three lines of defense in the age of agentic AI - EY",
+      "title": "Why Manufacturers’ AI Pilots Fail to Scale - Supply &amp; Demand Chain Executive",
       "source": "google_news_ai"
     },
     {
-      "title": "Lorikeet Security Releases Talon v3, Pairing Automated AI Penetration Testing With Human Sign-Off on Every Finding - The Des Moines Register",
+      "title": "AI Orchestration Market worth $35.67 billion by 2031 - Report by MarketsandMarkets™ - Yahoo Finance",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Applied Systems Acquires Insurtech Tailwind to Expand AI Automation - Program Business",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Tera Autotech counts on AI drills to drive growth - Taipei Times",
       "source": "google_news_ai"
     },
     {
@@ -200,11 +260,23 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Amodei on AI control: governance vs. automation - NeoTeo",
+      "title": "Block (XYZ) Opens Squaremates To U.S. Sellers With Deeper AI Task Automation - Yahoo Finance",
       "source": "google_news_ai"
     },
     {
-      "title": "Marteen Sierhuis (Nissan): ‘We are working with factories to bring AI-based automation to manufacturing’ - AutoRevista",
+      "title": "Why AI Automation Is a Workflow Design Problem | by Cornellius Yudha Wijaya | Nov, 2026 - DataDrivenInvestor",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "VA releases RFI for major TSS recompete spanning enterprise cybersecurity, EHRM security and AI automation - OrangeSlices AI",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Sensolus AI Flags Idle Assets Faster - Supply &amp; Demand Chain Executive",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "ZooWork – AI Agent Platform, Workflow Automation &amp; Business Tool Integrations - Quasa.io",
       "source": "google_news_ai"
     },
     {
@@ -212,99 +284,31 @@
       "source": "google_news_ai"
     },
     {
-      "title": "How Edge AI Is Transforming Industrial Automation and Smart Manufacturing - ELE Times",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "When AI Moves Faster than the Infrastructure Behind It - ITP.net",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Metal fabrication navigates the uncertainties of the AI boom - The Fabricator",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Actual SEO Media, Inc. Introduces AI Readiness Evaluations to Show Businesses What to Automate First - EIN Presswire",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Why Your AI Strategy Is Actually an Org-Design Problem - Medium",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Nature Chemistry Study Demonstrates Graph-Empowered Automated Synthesis of Ubiquitin Pentamers - CASRAI",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Job postings show early signs of AI automation impact - Federal Reserve Bank of Dallas",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Roughnecks lose out to AI as automation in the oil industry gathers pace - Financial Times",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "ZentrumHub Acquires Techspian to Strengthen Its AI and Automation Capabilities in Travel Technology - Indian Startup Times",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Boku's CAIO on Agentic AI and the Next Era of Local Payments - AI Magazine",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI &amp; Business Automation: Where to Start | AAG - AAG IT Services",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "ROLLER expands AI and automation tools for attractions operators - Australasian Leisure Management Magazine",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "How will AI automation hit — like a crashing wave or a rising tide? - MIT Sloan",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Beyond the AI hype: Making AI work in healthcare - IT Brief Australia",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Crew Resource Management — Navigating AI’s Automation Paradox - NEJM",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Nintex updates K2 5.10 for on-premises AI automation - IT Brief UK",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Ace Waves raises $10 million to expand across the US and UK - GlobeNewswire",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI in Performance Marketing: Where ROI Really Comes From - Agency Reporter",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Google Search Ranking Volatility - The Calm Before The Storm - Search Engine Roundtable",
+      "title": "Google Position 1 CTR fell 44% in 2026: Study - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note - Search Engine Journal",
+      "title": "Where Google Maps gets lost — and AI search does better - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Search Console To Add Click Data For Generative Al Features Report - Search Engine Roundtable",
+      "title": "Google Search to become personal knowledge agent in 2027: Report - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Semrush confirms ‘poisoned’ Google results are impacting SEO tools - Search Engine Land",
+      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages - Search Engine Journal",
+      "title": "Google's top organic result loses 44% of its click rate, SE Ranking finds - PPC Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Lancashire SEO Agency Launches Black Friday SEO &amp; AI Search Offer to Help Businesses Attract More Customers in 2027 - mykxlg.com",
+      "title": "Ranking position one - does it even matter anymore? - Browser Media",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Daily Search Forum Recap: November 30, 2026 - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
@@ -312,31 +316,47 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Actual SEO Media, Inc. Expands Google Business Profile Management With AI-Assisted, Staff-Approved Posting - The Detroit News",
+      "title": "Lancashire SEO Agency Launches Black Friday SEO &amp; AI Search Offer to Help Businesses Attract More Customers in 2027 - mykxlg.com",
       "source": "google_news_seo"
     },
     {
-      "title": "Actual SEO Media, Inc. Explains Why Original Location Pages Outperform Templated City Pages - Kitsap Sun",
+      "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Actual SEO Media, Inc. Shares 2027 Local Search Planning Guidance for Texas Service Businesses - The Courier-Journal",
+      "title": "Reddit Continues To Decline In Google &amp; Stock Price - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
-      "title": "Look-alike pages hit hardest in Google's November update, consultants say - PPC Land",
+      "title": "Google's AI answers now appear on 57.9% of German search terms - PPC Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Announces December 2026 Core Update Ahead Of Rollout - Search Engine Journal",
+      "title": "Google Search Console sends out a survey about AI search features - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s Expansion Of Personal Intelligence Will Change SEO - Search Engine Journal",
+      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Google On When To Fix 404 Errors &amp; Updates 404 &amp; Sitemaps Docs - Search Engine Roundtable",
+      "title": "Report: Googlebot Can Render Up To 249 Files Per Page - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google Search Console AI performance report to get click data - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google Search Console To Add Click Data For Generative Al Features Report - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027 - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Why you should still run Standard Shopping alongside Performance Max - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -344,39 +364,27 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google Says Promotion Mode Now Supports Shopping Campaigns - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Explains How To Send Feedback On A Core Update - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
       "title": "SEO Checklist: 52 Website Optimization Steps (2027) - Shopify",
       "source": "google_news_seo"
     },
     {
-      "title": "SEO Isn’t Over, But Google Is Losing Its Monopoly. Here’s How to Adapt. - Entrepreneur",
+      "title": "Google Search Ranking Volatility - The Calm Before The Storm - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
-      "title": "Latest SEO Trends in 2026: 5 Strategies to Adapt - Shopify",
+      "title": "Look-alike pages hit hardest in Google's November update, consultants say - PPC Land",
       "source": "google_news_seo"
     },
     {
-      "title": "1,000+ Sites Rank Malware, Google Splits Data: SEO Roundup - DesignRush",
+      "title": "Google On When To Fix 404 Errors &amp; Updates 404 &amp; Sitemaps Docs - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
-      "title": "Creators are the new SEO - AdNews",
+      "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Rank Data Issues, Lighthouse Update &amp; AI Opt-Out – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Local Marketing Plus SEO Advises Local Service Businesses After Google Makes Gemini 4 Hydrogen the Default in AI Mode - Courier-Post",
+      "title": "The future of SEO: Where search is heading in 2027 - Semrush",
       "source": "google_news_seo"
     },
     {
@@ -384,27 +392,23 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s November 2026 Core Update Starts Rolling Out - Search Engine Journal",
+      "title": "AI Is Rewriting the Old Rules of Google Search and SEO - WSJ",
       "source": "google_news_seo"
     },
     {
-      "title": "Google On Inventory Pages Per Geographic Region: Fewer Pages Better - Search Engine Roundtable",
+      "title": "SEO Still Matters? Yes. Google Says So. - CMSWire",
       "source": "google_news_seo"
     },
     {
-      "title": "Google AI Mode Image Results Ask A Follow Up Button - Search Engine Roundtable",
+      "title": "Google’s New AI Search Guide Calls AEO And GEO ‘Still SEO’ - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Spam Update, Image Search Data In GSC – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites - BleepingComputer",
+      "source": "google_news_wordpress"
     },
     {
-      "title": "Google Ends Spam Update, Shares Crawl Timing Ranges – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In - CyberSecurityNews",
+      "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets - GBHackers News",
       "source": "google_news_wordpress"
     },
     {
@@ -413,14 +417,6 @@
     },
     {
       "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet - wiz.io",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Your WordPress Sitemap Isn’t Broken – Chrome 158 Has Dropped XSLT - Search Engine Journal",
       "source": "google_news_wordpress"
     },
     {
@@ -436,51 +432,55 @@
       "source": "google_news_wordpress"
     },
     {
+      "title": "Protecting Ratepayers from Data Centers Is, Well, Complicated - Energy Institute Blog",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Install Google Analytics in WordPress: 3 ways to do it - One.com",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "WordPress pricing in 2026 – how much does a WordPress website cost? - Hostinger",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Hackers exploit critical WP Rocket flaw to run PHP code on WordPress sites - Mezha.net",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Why is my WordPress site so slow? 7 reasons and fixes - One.com",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "The 1940s Yorkville concrete plant that was inspired by airports in Paris and despised by Robert Moses - Ephemeral New York",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites - GBHackers News",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "5 ways to password protect your WordPress website and pages - One.com",
+      "source": "google_news_wordpress"
+    },
+    {
       "title": "“Merely his latest masterpiece” – Mooncop by Tom Gauld - Bookmunch",
       "source": "google_news_wordpress"
     },
     {
-      "title": "10 Best WordPress Hosting Services Of 2026 - Forbes",
+      "title": "How to change the font in WordPress and its colour - One.com",
       "source": "google_news_wordpress"
     },
     {
-      "title": "WordPress hosting Black Friday deals 2026 are live: save up to 93% OFF - Cybernews",
+      "title": "Train… temp thread - Baradwaj Rangan",
       "source": "google_news_wordpress"
     },
     {
-      "title": "Alleys and Mews in Harlem - Ephemeral New York",
+      "title": "How to embed a YouTube video in WordPress, step by step - One.com",
       "source": "google_news_wordpress"
     },
     {
-      "title": "How to use the WordPress Overview in Hostinger dashboard at Hostinger - Hostinger",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Installing the Fix for an Exploited WordPress Flaw Can Expose Some Sites One Last Time - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Beef and Boards’ “Holiday Inn” - A Seat on the Aisle",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Advice to new B.C. Government: Affordability Matters More Than Density - CityHallWatch",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Popular WordPress SEO Plugin Rank Math PRO Hijacked to Deliver Self-Restoring Backdoor - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "REVIEW: Honey (S1 E4/6) - The Killing Times",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Loan report – Sagoe Jr ends Kalmar loan with assist; Setford and Ranson keep clean sheets - Jeorge Bird's Arsenal Youth",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress Issues Patch for Critical Flaw That Can Enable Code Execution on Some Servers - The Hacker News",
+      "title": "Protect your WordPress website from spam: what to set up - One.com",
       "source": "google_news_wordpress"
     }
   ],
