@@ -46,7 +46,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints dec 1 2026",
+      "keyword": "nyt connections hints 12 1 26",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -55,7 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints 12 1 26",
+      "keyword": "nyt connections hints dec 1 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -74,6 +74,15 @@
     },
     {
       "keyword": "videos for cats to watch",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "jaleel mclaughlin chargers waiver claim",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -118,15 +127,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today forbes",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "universal studios orlando annual pass",
       "intent": "informational",
       "demand": 70.0,
@@ -143,15 +143,6 @@
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
-    },
-    {
-      "keyword": "valkyries vs dream",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 60.0,
-      "ranking_probability": 61.0,
-      "learning_boost": 0.0,
-      "learned_score": 61.0
     },
     {
       "keyword": "videos xxtenations en español",
@@ -172,25 +163,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jaleel mclaughlin game log",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "jaleel mclaughlin college stats",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "jaleel mclaughlin 40 time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -208,16 +181,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nifty 50 stock price",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "nifty 50 pe ratio",
+      "keyword": "nifty 50 index fund",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -253,6 +217,24 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "phoenix weather 10 day",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "phoenix weather in december",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "phoenix weather by month",
       "intent": "informational",
       "demand": 64.0,
@@ -271,15 +253,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "phoenix weather in february",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "nyt connections hints today",
       "intent": "informational",
       "demand": 64.0,
@@ -290,6 +263,15 @@
     },
     {
       "keyword": "nyt connections hints mashable",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "nyt connections hints forbes",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -352,7 +334,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "universal studios orlando florida",
+      "keyword": "universal studios orlando careers",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "vape shops near me",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -398,15 +389,6 @@
     },
     {
       "keyword": "carey hart raya profile",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart dating profile",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin news",
+      "keyword": "jaleel mclaughlin college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +460,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin injury",
+      "keyword": "jaleel mclaughlin contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +478,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin broncos",
+      "keyword": "jaleel mclaughlin injury",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jaleel mclaughlin news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +532,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 500 index",
+      "keyword": "nifty 50 lens",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "nifty 50 news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,6 +568,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "mrvl stock forecast",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "mrvl stock reddit",
       "intent": "informational",
       "demand": 58.0,
@@ -577,7 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock news",
+      "keyword": "mrvl stock chart",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock chart",
+      "keyword": "phoenix weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,25 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "phoenix weather december",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "phoenix weather november",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "phoenix weather radar",
+      "keyword": "phoenix weather tomorrow",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,24 +649,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "valkyries game today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "valley fair mall",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "carey hart age",
       "intent": "informational",
       "demand": 58.0,
@@ -685,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "carey hart instagram",
+      "keyword": "carey hart news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +667,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "carey hart dating",
+      "keyword": "carey hart tmz",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "carey hart 2026",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -704,6 +686,15 @@
     },
     {
       "keyword": "videos of",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "videos gratis",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,15 +757,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "valkyries game",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "vanguard login",
       "intent": "informational",
       "demand": 52.0,
@@ -793,7 +775,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "vallejo weather",
+      "keyword": "vampire diaries",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "vanderbilt football",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -820,16 +811,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "videostar",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
-      "keyword": "valkyries",
+      "keyword": "vans",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -847,7 +829,25 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "vans",
+      "keyword": "valkyries",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "valvoline",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "va",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -930,7 +930,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nyt connections hints dec 1 2026",
+          "keyword": "nyt connections hints 12 1 26",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -939,7 +939,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nyt connections hints 12 1 26",
+          "keyword": "nyt connections hints dec 1 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -975,15 +975,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints today forbes",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "nyt connections hints today",
           "intent": "informational",
           "demand": 64.0,
@@ -994,6 +985,15 @@
         },
         {
           "keyword": "nyt connections hints mashable",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "nyt connections hints forbes",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1088,6 +1088,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "videos gratis",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "videos",
           "intent": "informational",
           "demand": 46.0,
@@ -1095,6 +1104,101 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "jaleel mclaughlin chargers waiver claim",
+      "cluster": [
+        {
+          "keyword": "jaleel mclaughlin chargers waiver claim",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "jaleel mclaughlin college stats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaleel mclaughlin stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin fantasy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin college",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin browns",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin injury",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jaleel mclaughlin",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1109,6 +1213,24 @@
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        },
+        {
+          "keyword": "phoenix weather 10 day",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "phoenix weather in december",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "phoenix weather by month",
@@ -1129,13 +1251,13 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "phoenix weather in february",
+          "keyword": "phoenix weather radar",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
         {
           "keyword": "phoenix weather forecast",
@@ -1156,25 +1278,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "phoenix weather december",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "phoenix weather november",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "phoenix weather radar",
+          "keyword": "phoenix weather tomorrow",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1269,7 +1373,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "universal studios orlando florida",
+          "keyword": "universal studios orlando careers",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1289,142 +1393,6 @@
       ]
     },
     {
-      "pillar": "valkyries vs dream",
-      "cluster": [
-        {
-          "keyword": "valkyries vs dream",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        },
-        {
-          "keyword": "valkyries game today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "valkyries game",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "valkyries",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "jaleel mclaughlin game log",
-      "cluster": [
-        {
-          "keyword": "jaleel mclaughlin game log",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jaleel mclaughlin college stats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jaleel mclaughlin 40 time",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jaleel mclaughlin stats",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin fantasy",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin injury",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin browns",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin broncos",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jaleel mclaughlin",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "nifty 50 share price",
       "cluster": [
         {
@@ -1437,16 +1405,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nifty 50 stock price",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nifty 50 pe ratio",
+          "keyword": "nifty 50 index fund",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1491,7 +1450,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nifty 500 index",
+          "keyword": "nifty 50 lens",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nifty 50 news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1568,7 +1536,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mrvl stock reddit",
+          "keyword": "mrvl stock forecast",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1577,7 +1545,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mrvl stock news",
+          "keyword": "mrvl stock reddit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1611,6 +1579,20 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "vape shops near me",
+      "cluster": [
+        {
+          "keyword": "vape shops near me",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         }
       ]
     },
@@ -1663,15 +1645,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "carey hart dating profile",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "carey hart age",
           "intent": "informational",
           "demand": 58.0,
@@ -1681,7 +1654,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "carey hart instagram",
+          "keyword": "carey hart news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1690,7 +1663,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "carey hart dating",
+          "keyword": "carey hart tmz",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "carey hart 2026",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1706,20 +1688,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "valley fair mall",
-      "cluster": [
-        {
-          "keyword": "valley fair mall",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         }
       ]
     },
@@ -1761,10 +1729,10 @@
       ]
     },
     {
-      "pillar": "vallejo weather",
+      "pillar": "vampire diaries",
       "cluster": [
         {
-          "keyword": "vallejo weather",
+          "keyword": "vampire diaries",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1775,10 +1743,24 @@
       ]
     },
     {
-      "pillar": "videostar",
+      "pillar": "vanderbilt football",
       "cluster": [
         {
-          "keyword": "videostar",
+          "keyword": "vanderbilt football",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "vans",
+      "cluster": [
+        {
+          "keyword": "vans",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1789,10 +1771,38 @@
       ]
     },
     {
-      "pillar": "vans",
+      "pillar": "valkyries",
       "cluster": [
         {
-          "keyword": "vans",
+          "keyword": "valkyries",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "valvoline",
+      "cluster": [
+        {
+          "keyword": "valvoline",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "va",
+      "cluster": [
+        {
+          "keyword": "va",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
