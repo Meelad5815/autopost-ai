@@ -1,6 +1,15 @@
 {
   "keywords": [
     {
+      "keyword": "erin andrews tom brady eagles vs lions",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 20.0,
+      "ranking_probability": 81.4,
+      "learning_boost": 0.0,
+      "learned_score": 81.4
+    },
+    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -10,7 +19,52 @@
       "learned_score": 76.0
     },
     {
+      "keyword": "aus vs eng 4th t20",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "aus vs eng 1st odi",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "aus vs eng ashes 2026",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
       "keyword": "what is the price of website development",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "what date does spotify wrapped come out",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "what day does spotify wrapped come out",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -37,7 +91,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints december 1 2026",
+      "keyword": "erin andrews tom brady leg touch",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -46,7 +100,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints 12 1 26",
+      "keyword": "erin andrews tom brady latest news",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -55,13 +109,76 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints dec 1 2026",
+      "keyword": "how long is spotify wrapped available",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
       "ranking_probability": 70.0,
       "learning_boost": 0.0,
       "learned_score": 70.0
+    },
+    {
+      "keyword": "hunting wives season 3 release date",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "hunting wives season 3 dove cameron",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "aus vs eng t20",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "aus vs eng odi",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "aus vs eng test",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "aus vs eng cricket",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "aus vs eng ashes",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
     },
     {
       "keyword": "wordpress website price in pakistan",
@@ -73,7 +190,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "videos for cats to watch",
+      "keyword": "erin andrews tom brady video",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -82,7 +199,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "jaleel mclaughlin chargers waiver claim",
+      "keyword": "erin andrews tom brady clip",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -91,7 +208,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "phoenix weather next 30 days",
+      "keyword": "erin andrews tom brady eagles",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -100,7 +217,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints dec 1",
+      "keyword": "erin andrews tom brady interview",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -109,7 +226,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today mashable",
+      "keyword": "erin andrews tom brady argument",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -118,7 +235,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today forbes",
+      "keyword": "erin andrews tom brady broncos",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -127,7 +244,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "universal studios orlando annual pass",
+      "keyword": "kevin porter jr net worth",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -136,7 +253,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "universal studios orlando closed today",
+      "keyword": "spotify wrapped 2026 release time",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -145,7 +262,97 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "videos xxtenations en español",
+      "keyword": "spotify wrapped 2026 release date",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 cast",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 trailer",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 theories",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 release",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 filming",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 spoilers",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 recap",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "aus vs eng",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "aus vs england",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "erin andrews tom brady",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -154,7 +361,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "videos of la flooding",
+      "keyword": "snowfall the drop cast",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -163,7 +370,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jaleel mclaughlin college stats",
+      "keyword": "kevin porter jr stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -172,7 +379,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nifty 50 share price",
+      "keyword": "kevin porter jr news",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -181,7 +388,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nifty 50 index fund",
+      "keyword": "kevin porter jr team",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -190,7 +397,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mrvl stock price today",
+      "keyword": "kevin porter jr fantasy",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -199,7 +406,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mrvl stock earnings date",
+      "keyword": "kevin porter jr contract",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -208,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mrvl stock price target",
+      "keyword": "kevin porter jr girlfriend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -217,7 +424,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "phoenix weather 10 day",
+      "keyword": "kevin porter jr magic",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -226,7 +433,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "phoenix weather in december",
+      "keyword": "kevin porter jr debut",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -235,7 +442,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "phoenix weather by month",
+      "keyword": "britney spears net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -244,7 +451,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "phoenix weather in january",
+      "keyword": "spotify wrapped 2026 time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -253,7 +460,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nyt connections hints today",
+      "keyword": "radio city music hall",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -262,7 +469,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nyt connections hints mashable",
+      "keyword": "seismic waves definition science",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -271,7 +478,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nyt connections hints forbes",
+      "keyword": "hunting wives season 3",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -280,124 +487,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "universal studios orlando tickets",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando map",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando hours",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando parks",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando closed",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando rides",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "universal studios orlando careers",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "vape shops near me",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart dating app",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart and pink",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart on raya",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "carey hart raya profile",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "videos for cats",
+      "keyword": "snowfall tv series",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "videos on youtube",
+      "keyword": "snowfall saga cast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -415,7 +505,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "videos for kids",
+      "keyword": "snowfall spinoff cast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -424,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "videos for dogs",
+      "keyword": "kevin porter jr",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin stats",
+      "keyword": "britney spears birthday",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +532,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin fantasy",
+      "keyword": "britney spears songs",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -451,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin college",
+      "keyword": "britney spears costume",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +550,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin contract",
+      "keyword": "britney spears now",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin browns",
+      "keyword": "britney spears perfume",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin injury",
+      "keyword": "britney spears sons",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jaleel mclaughlin news",
+      "keyword": "britney spears instagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 index",
+      "keyword": "britney spears age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 today",
+      "keyword": "radiology tech salary",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 chart",
+      "keyword": "radio city rockettes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 stocks",
+      "keyword": "seismic waves definition",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -532,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 lens",
+      "keyword": "seismic waves meaning",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nifty 50 news",
+      "keyword": "seismic wave types",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock price",
+      "keyword": "seismic wave pronunciation",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock earnings",
+      "keyword": "seismic waves diagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock forecast",
+      "keyword": "seismic waves examples",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock reddit",
+      "keyword": "seismic wave speed",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mrvl stock chart",
+      "keyword": "seismic waves picture",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +685,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "phoenix weather radar",
+      "keyword": "hltv singapore major",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "phoenix weather forecast",
+      "keyword": "hltv major simulator",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,79 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "phoenix weather today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "phoenix weather tomorrow",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "nyt connections hints",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "universal studios orlando",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "carey hart age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "carey hart instagram",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "carey hart news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "carey hart dating",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "videos of",
+      "keyword": "snowfall spinoff",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -694,7 +712,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "videos gratis",
+      "keyword": "snowfall cast",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -703,7 +721,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "jaleel mclaughlin",
+      "keyword": "snowfall saga",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -712,7 +730,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "nifty 50",
+      "keyword": "snowfall episodes",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -721,7 +739,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "nifty 500",
+      "keyword": "snowfall characters",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -730,7 +748,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "mrvl stock",
+      "keyword": "britney spears",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +757,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "mrvl stocktwits",
+      "keyword": "radio movie",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -748,7 +766,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "phoenix weather",
+      "keyword": "radio shack",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -757,7 +775,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "vanguard login",
+      "keyword": "radio garden",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,7 +784,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "van hollen",
+      "keyword": "seismic wave",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -775,7 +793,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "vampire diaries",
+      "keyword": "hltv org",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -784,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "vanderbilt football",
+      "keyword": "hltv pickems",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "carey hart",
+      "keyword": "hltv rankings",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,7 +820,43 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "videos",
+      "keyword": "hltv cs2",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv simulator",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv major",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv falcons",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "snowfall",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -811,7 +865,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "vans",
+      "keyword": "radio",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -820,7 +874,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "vanguard",
+      "keyword": "radiohead",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -829,7 +883,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "valkyries",
+      "keyword": "radiology",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -838,7 +892,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "valvoline",
+      "keyword": "radiologist",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -847,7 +901,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "va",
+      "keyword": "hltv",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -857,6 +911,101 @@
     }
   ],
   "clusters": [
+    {
+      "pillar": "erin andrews tom brady eagles vs lions",
+      "cluster": [
+        {
+          "keyword": "erin andrews tom brady eagles vs lions",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 20.0,
+          "ranking_probability": 81.4,
+          "learning_boost": 0.0,
+          "learned_score": 81.4
+        },
+        {
+          "keyword": "erin andrews tom brady leg touch",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "erin andrews tom brady latest news",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "erin andrews tom brady video",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady clip",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady eagles",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady interview",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady argument",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady broncos",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
     {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
@@ -868,6 +1017,110 @@
           "ranking_probability": 76.0,
           "learning_boost": 0.0,
           "learned_score": 76.0
+        },
+        {
+          "keyword": "how long is spotify wrapped available",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        }
+      ]
+    },
+    {
+      "pillar": "aus vs eng 4th t20",
+      "cluster": [
+        {
+          "keyword": "aus vs eng 4th t20",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "aus vs eng 1st odi",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "aus vs eng ashes 2026",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "aus vs eng t20",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng odi",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng test",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng cricket",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng ashes",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        },
+        {
+          "keyword": "aus vs england",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
         }
       ]
     },
@@ -876,6 +1129,24 @@
       "cluster": [
         {
           "keyword": "what is the price of website development",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "what date does spotify wrapped come out",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "what day does spotify wrapped come out",
           "intent": "informational",
           "demand": 70.0,
           "competition": 20.0,
@@ -918,10 +1189,10 @@
       ]
     },
     {
-      "pillar": "nyt connections hints december 1 2026",
+      "pillar": "hunting wives season 3 release date",
       "cluster": [
         {
-          "keyword": "nyt connections hints december 1 2026",
+          "keyword": "hunting wives season 3 release date",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -930,7 +1201,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nyt connections hints 12 1 26",
+          "keyword": "hunting wives season 3 dove cameron",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -939,16 +1210,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nyt connections hints dec 1 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nyt connections hints dec 1",
+          "keyword": "hunting wives season 3 cast",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -957,7 +1219,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints today mashable",
+          "keyword": "hunting wives season 3 trailer",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -966,7 +1228,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints today forbes",
+          "keyword": "hunting wives season 3 theories",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -975,7 +1237,66 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints today",
+          "keyword": "hunting wives season 3 release",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "hunting wives season 3 filming",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "hunting wives season 3 spoilers",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "hunting wives season 3 recap",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "hunting wives season 3",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "kevin porter jr net worth",
+      "cluster": [
+        {
+          "keyword": "kevin porter jr net worth",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "kevin porter jr stats",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -984,7 +1305,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nyt connections hints mashable",
+          "keyword": "kevin porter jr news",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -993,7 +1314,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nyt connections hints forbes",
+          "keyword": "kevin porter jr team",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1002,7 +1323,52 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nyt connections hints",
+          "keyword": "kevin porter jr fantasy",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr contract",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr girlfriend",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr magic",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr debut",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1013,10 +1379,10 @@
       ]
     },
     {
-      "pillar": "videos for cats to watch",
+      "pillar": "spotify wrapped 2026 release time",
       "cluster": [
         {
-          "keyword": "videos for cats to watch",
+          "keyword": "spotify wrapped 2026 release time",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1025,7 +1391,30 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "videos xxtenations en español",
+          "keyword": "spotify wrapped 2026 release date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "snowfall the drop cast",
+      "cluster": [
+        {
+          "keyword": "snowfall the drop cast",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1034,16 +1423,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "videos of la flooding",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "videos for cats",
+          "keyword": "snowfall tv series",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1052,7 +1432,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "videos on youtube",
+          "keyword": "snowfall saga cast",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1061,7 +1441,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "videos for kids",
+          "keyword": "snowfall spinoff cast",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1070,16 +1450,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "videos for dogs",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "videos of",
+          "keyword": "snowfall spinoff",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1088,7 +1459,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "videos gratis",
+          "keyword": "snowfall cast",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1097,7 +1468,34 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "videos",
+          "keyword": "snowfall saga",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall episodes",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall characters",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1108,19 +1506,10 @@
       ]
     },
     {
-      "pillar": "jaleel mclaughlin chargers waiver claim",
+      "pillar": "britney spears net worth",
       "cluster": [
         {
-          "keyword": "jaleel mclaughlin chargers waiver claim",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "jaleel mclaughlin college stats",
+          "keyword": "britney spears net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1129,7 +1518,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "jaleel mclaughlin stats",
+          "keyword": "britney spears birthday",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1138,7 +1527,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin fantasy",
+          "keyword": "britney spears songs",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1147,7 +1536,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin college",
+          "keyword": "britney spears costume",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1156,7 +1545,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin contract",
+          "keyword": "britney spears now",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1165,7 +1554,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin browns",
+          "keyword": "britney spears perfume",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1174,7 +1563,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin injury",
+          "keyword": "britney spears sons",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1183,7 +1572,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin news",
+          "keyword": "britney spears instagram",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1192,7 +1581,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jaleel mclaughlin",
+          "keyword": "britney spears age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "britney spears",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1203,19 +1601,10 @@
       ]
     },
     {
-      "pillar": "phoenix weather next 30 days",
+      "pillar": "radio city music hall",
       "cluster": [
         {
-          "keyword": "phoenix weather next 30 days",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "phoenix weather 10 day",
+          "keyword": "radio city music hall",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1224,34 +1613,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "phoenix weather in december",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "phoenix weather by month",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "phoenix weather in january",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "phoenix weather radar",
+          "keyword": "radio city rockettes",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1260,215 +1622,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "phoenix weather forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "phoenix weather today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "phoenix weather tomorrow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "phoenix weather",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "universal studios orlando annual pass",
-      "cluster": [
-        {
-          "keyword": "universal studios orlando annual pass",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "universal studios orlando closed today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "universal studios orlando tickets",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando map",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando hours",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando parks",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando closed",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando rides",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando careers",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "universal studios orlando",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "nifty 50 share price",
-      "cluster": [
-        {
-          "keyword": "nifty 50 share price",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nifty 50 index fund",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nifty 50 index",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50 today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50 chart",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50 stocks",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50 lens",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50 news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nifty 50",
+          "keyword": "radio movie",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1477,93 +1631,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "nifty 500",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "mrvl stock price today",
-      "cluster": [
-        {
-          "keyword": "mrvl stock price today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "mrvl stock earnings date",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "mrvl stock price target",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "mrvl stock price",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mrvl stock earnings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mrvl stock forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mrvl stock reddit",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mrvl stock chart",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mrvl stock",
+          "keyword": "radio shack",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1572,130 +1640,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "mrvl stocktwits",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "vape shops near me",
-      "cluster": [
-        {
-          "keyword": "vape shops near me",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "carey hart dating app",
-      "cluster": [
-        {
-          "keyword": "carey hart dating app",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "carey hart and pink",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "carey hart net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "carey hart on raya",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "carey hart raya profile",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "carey hart age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "carey hart instagram",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "carey hart news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "carey hart dating",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "carey hart",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "vanguard login",
-      "cluster": [
-        {
-          "keyword": "vanguard login",
+          "keyword": "radio garden",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1704,7 +1649,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "vanguard",
+          "keyword": "radio",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1715,10 +1660,91 @@
       ]
     },
     {
-      "pillar": "van hollen",
+      "pillar": "seismic waves definition science",
       "cluster": [
         {
-          "keyword": "van hollen",
+          "keyword": "seismic waves definition science",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "seismic waves definition",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic waves meaning",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic wave types",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic wave pronunciation",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic waves diagram",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic waves examples",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic wave speed",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic waves picture",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "seismic wave",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1729,38 +1755,114 @@
       ]
     },
     {
-      "pillar": "vampire diaries",
+      "pillar": "radiology tech salary",
       "cluster": [
         {
-          "keyword": "vampire diaries",
+          "keyword": "radiology tech salary",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "radiology",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "hltv singapore major",
+      "cluster": [
+        {
+          "keyword": "hltv singapore major",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hltv major simulator",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hltv org",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "vanderbilt football",
-      "cluster": [
+        },
         {
-          "keyword": "vanderbilt football",
+          "keyword": "hltv pickems",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "vans",
-      "cluster": [
+        },
         {
-          "keyword": "vans",
+          "keyword": "hltv rankings",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv cs2",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv simulator",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv major",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv falcons",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1771,10 +1873,10 @@
       ]
     },
     {
-      "pillar": "valkyries",
+      "pillar": "radiohead",
       "cluster": [
         {
-          "keyword": "valkyries",
+          "keyword": "radiohead",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1785,24 +1887,10 @@
       ]
     },
     {
-      "pillar": "valvoline",
+      "pillar": "radiologist",
       "cluster": [
         {
-          "keyword": "valvoline",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "va",
-      "cluster": [
-        {
-          "keyword": "va",
+          "keyword": "radiologist",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
