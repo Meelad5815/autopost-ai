@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-01T02:02:48.382723+00:00
+Generated: 2026-12-02T02:29:11.954480+00:00
 
 ## 1. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
 - Score: **14**
@@ -84,100 +84,100 @@ Generated: 2026-12-01T02:02:48.382723+00:00
 - Score: **13**
 - Source: Shopify
 - Published: Fri, 18 Aug 2017 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnNiWmJadm5lN2tLV0FnbWRiQm1NUjZwM19RX1FIdzdHNndIOFpRWDZKUnUzQVh1d19tSFRIbEJhVlc4aW5famtiWnlBQ1ZkZjdXWHUzcFpaaFkzZzVPRlMyRk9NMWt3LTk3aWd5aHpwekZjM2tVal9KUVI1aXlCZ1JiYzQ0ZlFsSVVvUElBb3VGUGtmQ2J6Yzh3UXhiYTdiQTVCOTBac01Qa1E?oc=5
+- URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0h0YzVGaEYxNjg1U0Z3YjNoTm9sWHVtbXQ4ZTJ3SFFyeFhOV1AyeVN1TXJBUmJDSFc4Nm5YODFoS0g3SW84N3BzMWVLNEFJOTNaZGsxdkJFVjRuVkMxNm82eUNkdEU4WVNQNDZQS2FOQnlNV2dMM2RzMEJhTUZnZFhteU1ucHdMclJzVTRMaVJkM3kycUFLRXpLN0ZSRGhnd3ZUNFpwWHI5MEl1cmFJ?oc=5
 
-## 15. 12 Free Tools for Remote Developers and Designers - Shopify
-- Score: **10**
-- Source: Shopify
-- Published: Tue, 11 Apr 2017 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMikAFBVV95cUxNeV9aejNRbjE1ajlSbENRc2QzSXA4QWlLbEhUVm9laTcyaGlPY1owa3Vqc1dHUEphQjBCc01ISUJzdTJjRmxGYi0tT2p0YU1MbF9kRkRYWVIzdk5iQXQtLVk0WUJZMS10N3lpa3Y5T2g3OEcwYl9VblhNcURCX3FOMDRQb2c0ZTRzZERkTkRZQzk?oc=5
-
-## 16. 9 Remote Freelance Jobs That Can Turn into Full-Time Work from Home Careers - Vocal
-- Score: **10**
-- Source: Vocal
-- Published: Thu, 24 Apr 2025 11:33:57 GMT
-- URL: https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1FOZTdRYzFzbDIyMXh6OUpGTXg0cm5OYUFhRG42V2I3aGJYRFU1b0RIS2ZQLVRCZW5wY1ZKZnZHak1ieGRLczlXdTZjRl9rZHR5RjFxU3BNX0w4YVdqQXpMYXBkLUM3cGNwRW5jaGJhbTB0YVhaSDJXdEYxZGFFbktwaXpROEU2WWVzVm5CVmVzZ0t4WkxleUdHeG5XNGZzRUZhTl93?oc=5
-
-## 17. 15 Remote Job Platforms Nigerians Are Using to Earn in Dollars - Zikoko!
-- Score: **10**
-- Source: Zikoko!
-- Published: Fri, 27 Jun 2025 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMieEFVX3lxTE5SeXlXdXFrS08zNHVaMEVHZ0pzWFpOc2dmX2pyd3RMZDk5R2lRQXZkSFFCZ0VSbWlvWnA0a1V2RGlRWDB5Z0pNUkFMSDA1VldTQUVOV0s5emNNYkJWTmtiVEVxZU15VlR6MnZmLU9HbDFfSVlzX05aeA?oc=5
-
-## 18. 5 Entry-Level Programming Jobs + How to Get One - Coursera
+## 15. 5 Entry-Level Programming Jobs + How to Get One - Coursera
 - Score: **9**
 - Source: Coursera
 - Published: Wed, 22 Apr 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMib0FVX3lxTE9fS2lQbVptUXlRR005eEkybW4xZWJtN2JOQ29wci1XRUlTWkdrOFYwVmJ5ejVVYmlIY19IUWtRenRLcEJ3Y19EZDR1VVg3Wks4LXA3b0xDZk5PMnlLcUNKTk5hVEMydmZFeTRYSTh1TQ?oc=5
 
-## 19. Digital careers in 2026: salaries, training and job opportunities - Orange.com
+## 16. 9 Remote Jobs That Pay at Least $87,000 a Year (And Require Little Experience) - FinanceBuzz
+- Score: **9**
+- Source: FinanceBuzz
+- Published: Wed, 07 Oct 2026 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMia0FVX3lxTE05eGxsX04xWE80ci1SYlBhTWFJSkF6TUtydFBLdGVqWkFvUF9wZ0MySFFmREZPQ09qZnVONm8wZHNIa0U3bUlHSDlTZzI4R0U1NFlNcFFlNFBYS2dRcnVBNVd3aDhlMkVqRnZZ?oc=5
+
+## 17. Digital careers in 2026: salaries, training and job opportunities - Orange.com
 - Score: **9**
 - Source: Orange.com
 - Published: Thu, 11 Jun 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWdxZEhiS3Y1NGpIN0VWcUZENHI4LUt2dl9yZl96eHM0MFRkajhDbkRhRGNOSkp1aEVnMDRvczFLalVPaHpsZ0pXRkJYbnZkbkJRSmFrWEY1Rk1RX2VzanRiOTBWRW8zQXlBLXB4SktmMldxc0xEU0ZyeldPYk5nMVg4a2QxdXZiOVRjVTE4cS1HTEZvRmNZYlNfOA?oc=5
 
-## 20. Top 10 Entry-Level Tech Jobs in the US in 2026 (No Experience Required) - nucamp.co
+## 18. Top 10 Entry-Level Tech Jobs in the US in 2026 (No Experience Required) - nucamp.co
 - Score: **9**
 - Source: nucamp.co
 - Published: Sun, 04 Jan 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxOdE1VYXhjbWR0U0VfZzJmWHFtUkgyaW5sM2lqZElMSm1POVIyQ0FHUXlVOUtlR2N4ZW16V2dES01mWnkzNlhYcjBCTDJRNng0dnRVeWV5SGw0bTg2SG5yaHEwOEJiVW9meDVNX0NzTkVwQWkyNXQyWEpPUkw5c3VUNGdJZ1pwWjM0UkdQM1Z0ZFFuX0R2bjJRcjVNeUo?oc=5
 
-## 21. 5 Entry-Level Remote Jobs to Explore (and Where to Find More) - Coursera
+## 19. 5 Entry-Level Remote Jobs to Explore (and Where to Find More) - Coursera
 - Score: **9**
 - Source: Coursera
 - Published: Mon, 30 Mar 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLTGd1SUpyMU9hUnN4WGF1UGhucVdVNzBOMHB0ZWYyNS00eENRM2oyVUpaY044QTR0U0FTNTFDaXRLR2QtZjZ6WTVLeGFmSkJwdzlLUHpSOU9FYlJQRlh0WE9rLUE4X05v?oc=5
 
-## 22. 30 High-Paying Remote Jobs With $100,000 (or Higher) Salaries - Money Talks News
+## 20. 30 High-Paying Remote Jobs With $100,000 (or Higher) Salaries - Money Talks News
 - Score: **9**
 - Source: Money Talks News
 - Published: Mon, 11 Jul 2022 14:44:50 GMT
 - URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0Y5MG9tVTBQY2lldmE2eXNUS1o3X01tZU9rb2lLcWE4cHBRbkxmb0hneU03OFk5eWdWeDh0WnZZV2txbzdUY1BTeHBZc0E4cVM3YVZfWDYya0xWUUFLRmF3S0E0ZE5aeDJLRHNNQ21QdkE4bEZoREVFTlFTYUVBZGc5YnI2dkRhajg3WVJZdHBTWk44bEJZXw?oc=5
 
-## 23. How to land an entry-level tech job (Even without experience) - University of Cincinnati
+## 21. How to land an entry-level tech job (Even without experience) - University of Cincinnati
 - Score: **9**
 - Source: University of Cincinnati
 - Published: Fri, 27 Mar 2026 22:27:41 GMT
 - URL: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ19OcTN4dmdXYktmd2hIWE55eXZDdnUtS0IwOWpvLUN1U3BEVGI2SVlRVUJxT1dtNkVrcU01NlFwZXcxWW5MZUxhQVk5Vlp2dVkxd1cxdUVmOHBvbktQX2Zqb2I2NzlKc3VnNTRKY24tZDgxVUVwakdZWlZXOFB3OHI2OUs3UFJEVEpj?oc=5
 
-## 24. The Job Seeker’s Guide to Entry-Level Software Engineer Jobs - Coursera
+## 22. The Job Seeker’s Guide to Entry-Level Software Engineer Jobs - Coursera
 - Score: **9**
 - Source: Coursera
 - Published: Fri, 02 Oct 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE9odXV6ZEZMQnR2SEExY2ZMTEdrZVZzWnF6TThwYVJpcElkLVpyQzlVWFdrT2hUSzdYZVJIWnBTalF3MEtxRXVnVHlYQjFpcnZJNWpnV1BFdmMzRnRuWnEweXUwTFlETGRHMzFiZlk5M1Bwam50bkhF?oc=5
 
-## 25. 4 Essential Tips for Building Your First Shopify Theme - Shopify
-- Score: **8**
-- Source: Shopify
-- Published: Wed, 29 Aug 2018 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxQVTlFbl9YM1Z5TjJLLU9Wak9vVnROYWYwTzUySzREcXp5Sjg4NnBqdThTMnBHbXNwTWNzSzZ4S2pmR1Z2bzkzUF96OVJwRmhfM0ZPYkZ2N0xmRHk3dWpqcE5sS3ZBQWJVNDY5bWE5eUk2VzhBX3NFOVl6S0R1bU4wU2g2Tklfc1VmS1lLazBWWXdyUDFlVW9CYk5RUlJ0NC03SGow?oc=5
-
-## 26. StarApps expands Shopify merchandising and product discovery solutions for global e-commerce - Techli
-- Score: **8**
-- Source: Techli
-- Published: Wed, 28 Oct 2026 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUpiRmJaMjVESlBHNmlKbXJVOWhOZXVrUWZDX0lnOHlWakxpaUkwaXpHTGlfZVExcWFBY3Q1ZUROelBSVkhoZVlGdlhkTGhveU54SmRZOG1HRzVDWXpET3RfT2wyVjlQMm4zUmNGU3QyMGl3cTlIYzdPektfY2VnekQtVDZJaWFsdVlKQ0VyZFZEY0RVYUpEZXRHVWs5d3c2V0JuQjdQSWJ2LVdISXIyODFSSlpjLS1YakE?oc=5
-
-## 27. Lifestyle Business Ideas: 8 Flexible Options - Shopify
-- Score: **8**
-- Source: Shopify
-- Published: Wed, 24 Jan 2024 08:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SWEMzb3pHMHpyY1ZDVWR4cmw0SDNIb3ZzUWdGdUdDbEJ4SXAwYnk5ZzQwQlNSYzVHcUxuUXRHZmxhemVuem92SDVNaWUycEF4U19xR0xhUGwzeEZIbWZoX0RPLU5hNjQ?oc=5
-
-## 28. 5 Best Essential Freelancer Tools - Shopify
+## 23. 5 Best Essential Freelancer Tools - Shopify
 - Score: **8**
 - Source: Shopify
 - Published: Wed, 24 Jan 2018 19:23:07 GMT
 - URL: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GdVpqVkpwVHFwTC1kUzFUV0V2b3k0SVBSbDVURGVHbHRLMWI1TTlJeWJGcmROWkFTMmtiSFZ3aWlibEVHNF9CVmFOTXQzV2NzaFl6WExfRXdnWGc3bTI1Yjgydk0?oc=5
 
-## 29. How to Make Extra Income While Working Full-Time (2026) - Shopify
+## 24. The developers behind Shopify's $1.3 billion app ecosystem - Shopify
 - Score: **8**
 - Source: Shopify
-- Published: Wed, 17 Jun 2026 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUFMZmZta2hPbWZCUDBjZ05fZkhMaERNTnlXNzVzci15NFlhUl9OUUYwYzI1dzVOU24xUHhXSUFEelpsQ0txbGh3cS0xZFhYRmJWMXNabzdJOWV1MGcxak5xLTVjVnNQUVI0Ym1MYlZGenRYVTNwMkFJTlZpY1o0enlCMA?oc=5
+- Published: Tue, 28 Apr 2026 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fR0hTTUJHQW5EVkFXNFZKQm1wSDZrZVdCekFsSWRiek5WUDFkVWpXV2xYYVp5cDczdGo4Mnl6RnBRWlRZOGZYdzhEbWZreGIyWDMxM21SUmpkUG5tMXI5dXVxYw?oc=5
 
-## 30. 7 Google Calendar Extensions for Chrome to Help You Get Organized - Shopify
+## 25. My First Year as a Freelancer - Shopify
 - Score: **8**
 - Source: Shopify
-- Published: Wed, 15 Aug 2018 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMicEFVX3lxTE5xY0RFMm9rSGdaT202Umt6bFR6dTVGVmYzMmdRdEc0Z1BsVEllNjdaWERBRVhsbFk2ODl1RFdWaHY0T1NFLVl3STZ0REdvQlJuRV8ySzZXRXBWQlJtdjNIc0Q3UzVYN2JaYU1IYm1vZUI?oc=5
+- Published: Tue, 14 Apr 2015 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWVoVVgtYzlTY08zUlRpNkxZSVdXU2hPSFRPYk5RdkFLOEM3VVFnUU9zVmRjaUljYTQ0MkthWC1VWXRsaW9VUVUyUWYzTDZ3M21qaEUwbFhBU3JLNnFoMG56STdIVVpOQjJScE1IM1hfdEtYWURtLWhOTGQwcGFZdVRR?oc=5
+
+## 26. 7 Tips to Calculate Your Freelance Rate - Shopify
+- Score: **8**
+- Source: Shopify
+- Published: Tue, 10 May 2016 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMikAFBVV95cUxNLU5XVFVua3ViU1VsS2l3VHdZM3dXd2dGaVkyQUtrdk9RYmhGenZqOUVCbXB5bWdjVmRsdzZacEtGZ2kwYm84bmdycGVCS09UdWhGdHcweW5ISW9kRFRieFdSanJvVmRhRWlCbzBnOTdFaXVkTmVXVUtUMXJDTWhyNG50X3liY3pPbWcwNzVHUkc?oc=5
+
+## 27. Freelance Platforms Like Fiverr: 8 Alternatives - Shopify
+- Score: **8**
+- Source: Shopify
+- Published: Mon, 24 Nov 2025 08:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFS1Y5V0Q1YURTU2VDSkg1b25kTk5VU1ZXUDVhWHlCeV9fUVBfZTYwdTY0b1A1a2o0dlFwek1KNU1wazNIX0hTOVlwV3I0WXBMOHhFaTBPTnJrbzFHbkp4SQ?oc=5
+
+## 28. Go Back to School With These Online Courses for Continuous Learning - Shopify
+- Score: **8**
+- Source: Shopify
+- Published: Mon, 04 Sep 2017 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMic0FVX3lxTE5KcVllaVRTMVZrRTBTaHRtLXdlaWlSVllLQk9xVG16c054Z3ZrU0l4YXJkWThqSmpqMGtTVjhWSVJXdDlqcmdMQ1otVGtRbElLUGQ3MldWMkFSeVViMEVjSTJ0aEFRMjBUREFjbndOeUxzdms?oc=5
+
+## 29. 14 Agencies and Freelancers You Should Follow on Instagram - Shopify
+- Score: **8**
+- Source: Shopify
+- Published: Fri, 23 Sep 2016 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxOQV93VGIxTWRucHpONXdDOUw5V05pdjlMRzZWa2RwWXNlcXB6VWJpZEV2VjIxTzB2V0ZiVXZnUE50OHZtWkczRzNwbjN2a3FDY2daTmtJbm9fSHZYMzBJbDU5VjFHc2NzdXA2ZUpoSE1ibkFNRFhpVGJjcXRKdUQxOXpYY3RSaG5FdFpSdUlzWXBScENWRzZadjRLcHg?oc=5
+
+## 30. How Much Do Web Developers Make in 2026? (Salary by Level + Location) - Affordable Coding Bootcamp
+- Score: **7**
+- Source: Affordable Coding Bootcamp
+- Published: Wed, 04 Feb 2026 08:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWNPSm1DVFp0bWNwNEJZcjNGNnVmbG40Z2xzdk5mamE3U2d5VjBHMUVnSG1JRXcxUFFWczhNdFJXYXhtZlBtMmM5aHhXMTFsYU1PWG9rUE93VWVyUzVLLWw2dVJ5VkF2LWl1QXhRTlgtUVRxYThEYWRRZG5fakphUldqZm9OTExDZFhETVVpcndFazd5MXc?oc=5
