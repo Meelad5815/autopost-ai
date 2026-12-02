@@ -100,15 +100,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today mashable",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "nyt connections hints dec 1",
       "intent": "informational",
       "demand": 70.0,
@@ -118,7 +109,16 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints nov 30",
+      "keyword": "nyt connections hints today mashable",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "nyt connections hints today forbes",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -658,6 +658,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "carey hart instagram",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "carey hart news",
       "intent": "informational",
       "demand": 58.0,
@@ -667,16 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "carey hart tmz",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "carey hart 2026",
+      "keyword": "carey hart dating",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -948,15 +948,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nyt connections hints today mashable",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "nyt connections hints dec 1",
           "intent": "informational",
           "demand": 70.0,
@@ -966,7 +957,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints nov 30",
+          "keyword": "nyt connections hints today mashable",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "nyt connections hints today forbes",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1654,6 +1654,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "carey hart instagram",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "carey hart news",
           "intent": "informational",
           "demand": 58.0,
@@ -1663,16 +1672,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "carey hart tmz",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "carey hart 2026",
+          "keyword": "carey hart dating",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
