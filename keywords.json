@@ -19,6 +19,15 @@
       "learned_score": 75.4
     },
     {
+      "keyword": "aus vs eng 1st t20",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
       "keyword": "aus vs eng t20 series",
       "intent": "informational",
       "demand": 82.0,
@@ -109,15 +118,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "spotify wrapped 2026 release time est",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "how long is spotify wrapped available",
       "intent": "informational",
       "demand": 70.0,
@@ -163,15 +163,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "aus vs eng live",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "aus vs eng odi",
       "intent": "informational",
       "demand": 76.0,
@@ -208,6 +199,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "erin andrews tom brady leg",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "erin andrews tom brady siblings",
       "intent": "informational",
       "demand": 70.0,
@@ -227,15 +227,6 @@
     },
     {
       "keyword": "erin andrews tom brady clip",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "erin andrews tom brady knee",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -289,7 +280,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "hunting wives season 3 theories",
+      "keyword": "hunting wives season 3 trailer",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -307,7 +298,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "hunting wives season 3 trailer",
+      "keyword": "hunting wives season 3 release",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -325,7 +316,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "hunting wives season 3 release",
+      "keyword": "hunting wives season 3 filming",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -334,7 +325,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "hunting wives season 3 filming",
+      "keyword": "hunting wives season 3 date",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -406,7 +397,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr team",
+      "keyword": "kevin porter jr magic",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr magic",
+      "keyword": "kevin porter jr girlfriend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +433,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr girlfriend",
+      "keyword": "kevin porter jr rumors",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -577,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "britney spears announcement",
+      "keyword": "britney spears zine",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "britney spears zine",
+      "keyword": "britney spears announcement",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -829,25 +820,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "hltv falcons",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hltv simulator",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hltv rating",
+      "keyword": "hltv pickems",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -857,6 +830,24 @@
     },
     {
       "keyword": "hltv csgo",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv falcons",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv rating",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -956,6 +947,15 @@
           "learned_score": 75.4
         },
         {
+          "keyword": "aus vs eng 1st t20",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
           "keyword": "aus vs eng t20 series",
           "intent": "informational",
           "demand": 82.0,
@@ -984,15 +984,6 @@
         },
         {
           "keyword": "aus vs eng cricket",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "aus vs eng live",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1142,6 +1133,15 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "erin andrews tom brady leg",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
           "keyword": "erin andrews tom brady siblings",
           "intent": "informational",
           "demand": 70.0,
@@ -1169,15 +1169,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "erin andrews tom brady knee",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "erin andrews tom brady eagles",
           "intent": "informational",
           "demand": 70.0,
@@ -1188,47 +1179,6 @@
         },
         {
           "keyword": "erin andrews tom brady",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "spotify wrapped 2026 release time est",
-      "cluster": [
-        {
-          "keyword": "spotify wrapped 2026 release time est",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "spotify wrapped 2026 release time",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "spotify wrapped 2026 release date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "spotify wrapped 2026 time",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1269,7 +1219,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "hunting wives season 3 theories",
+          "keyword": "hunting wives season 3 trailer",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1287,7 +1237,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "hunting wives season 3 trailer",
+          "keyword": "hunting wives season 3 release",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1305,7 +1255,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "hunting wives season 3 release",
+          "keyword": "hunting wives season 3 filming",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1314,7 +1264,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "hunting wives season 3 filming",
+          "keyword": "hunting wives season 3 date",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1373,7 +1323,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin porter jr team",
+          "keyword": "kevin porter jr magic",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1391,7 +1341,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin porter jr magic",
+          "keyword": "kevin porter jr girlfriend",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1409,7 +1359,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin porter jr girlfriend",
+          "keyword": "kevin porter jr rumors",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1425,6 +1375,38 @@
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "spotify wrapped 2026 release time",
+      "cluster": [
+        {
+          "keyword": "spotify wrapped 2026 release time",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 release date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         }
       ]
     },
@@ -1581,7 +1563,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "britney spears announcement",
+          "keyword": "britney spears zine",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1590,7 +1572,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "britney spears zine",
+          "keyword": "britney spears announcement",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1844,25 +1826,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "hltv falcons",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hltv simulator",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hltv rating",
+          "keyword": "hltv pickems",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1872,6 +1836,24 @@
         },
         {
           "keyword": "hltv csgo",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv falcons",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv rating",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
