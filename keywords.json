@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "erin andrews tom brady eagles vs lions",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 20.0,
-      "ranking_probability": 81.4,
-      "learning_boost": 0.0,
-      "learned_score": 81.4
-    },
-    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -28,7 +19,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "aus vs eng 1st odi",
+      "keyword": "aus vs eng t20 series",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -37,7 +28,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "aus vs eng ashes 2026",
+      "keyword": "aus vs eng 1st odi",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -100,7 +91,25 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "erin andrews tom brady knee touch",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "erin andrews tom brady latest news",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "spotify wrapped 2026 release time est",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -145,6 +154,24 @@
       "learned_score": 68.2
     },
     {
+      "keyword": "aus vs eng cricket",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "aus vs eng live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "aus vs eng odi",
       "intent": "informational",
       "demand": 76.0,
@@ -155,24 +182,6 @@
     },
     {
       "keyword": "aus vs eng test",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "aus vs eng cricket",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "aus vs eng ashes",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -199,6 +208,24 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "erin andrews tom brady siblings",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "erin andrews tom brady response",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "erin andrews tom brady clip",
       "intent": "informational",
       "demand": 70.0,
@@ -208,34 +235,16 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "erin andrews tom brady knee",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "erin andrews tom brady eagles",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "erin andrews tom brady interview",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "erin andrews tom brady argument",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "erin andrews tom brady broncos",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -280,6 +289,24 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "hunting wives season 3 theories",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "hunting wives season 3 spoilers",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "hunting wives season 3 trailer",
       "intent": "informational",
       "demand": 70.0,
@@ -289,7 +316,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "hunting wives season 3 theories",
+      "keyword": "hunting wives season 3 plot",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -308,24 +335,6 @@
     },
     {
       "keyword": "hunting wives season 3 filming",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "hunting wives season 3 spoilers",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "hunting wives season 3 recap",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -370,6 +379,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "kevin porter jr contract",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "kevin porter jr stats",
       "intent": "informational",
       "demand": 64.0,
@@ -406,7 +424,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr contract",
+      "keyword": "kevin porter jr magic",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "kevin porter jr reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +451,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr magic",
+      "keyword": "britney spears overprotected (remixes)",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +460,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin porter jr debut",
+      "keyword": "britney spears jewelry line",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -532,7 +559,34 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "britney spears jewelry",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "britney spears songs",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "britney spears announcement",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "britney spears zine",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,43 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "britney spears now",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "britney spears perfume",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "britney spears sons",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "britney spears instagram",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "britney spears age",
+      "keyword": "radio city rockettes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -596,15 +614,6 @@
     },
     {
       "keyword": "radiology tech salary",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "radio city rockettes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,15 +703,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hltv major simulator",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "snowfall spinoff",
       "intent": "informational",
       "demand": 52.0,
@@ -775,7 +775,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "radio garden",
+      "keyword": "radio flyer",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,24 +802,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "hltv pickems",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hltv rankings",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "hltv cs2",
       "intent": "informational",
       "demand": 52.0,
@@ -829,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "hltv simulator",
+      "keyword": "hltv rankings",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -848,6 +830,33 @@
     },
     {
       "keyword": "hltv falcons",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv simulator",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv rating",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hltv csgo",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -912,101 +921,6 @@
   ],
   "clusters": [
     {
-      "pillar": "erin andrews tom brady eagles vs lions",
-      "cluster": [
-        {
-          "keyword": "erin andrews tom brady eagles vs lions",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 20.0,
-          "ranking_probability": 81.4,
-          "learning_boost": 0.0,
-          "learned_score": 81.4
-        },
-        {
-          "keyword": "erin andrews tom brady leg touch",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "erin andrews tom brady latest news",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "erin andrews tom brady video",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady clip",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady eagles",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady interview",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady argument",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady broncos",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "erin andrews tom brady",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
         {
@@ -1042,6 +956,15 @@
           "learned_score": 75.4
         },
         {
+          "keyword": "aus vs eng t20 series",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
           "keyword": "aus vs eng 1st odi",
           "intent": "informational",
           "demand": 82.0,
@@ -1051,16 +974,25 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "aus vs eng ashes 2026",
+          "keyword": "aus vs eng t20",
           "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 75.4
+          "learned_score": 68.2
         },
         {
-          "keyword": "aus vs eng t20",
+          "keyword": "aus vs eng cricket",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "aus vs eng live",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1079,24 +1011,6 @@
         },
         {
           "keyword": "aus vs eng test",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "aus vs eng cricket",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "aus vs eng ashes",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1189,6 +1103,142 @@
       ]
     },
     {
+      "pillar": "erin andrews tom brady leg touch",
+      "cluster": [
+        {
+          "keyword": "erin andrews tom brady leg touch",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "erin andrews tom brady knee touch",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "erin andrews tom brady latest news",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "erin andrews tom brady video",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady siblings",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady response",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady clip",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady knee",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady eagles",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "erin andrews tom brady",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "spotify wrapped 2026 release time est",
+      "cluster": [
+        {
+          "keyword": "spotify wrapped 2026 release time est",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 release time",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 release date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spotify wrapped 2026 time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
+    {
       "pillar": "hunting wives season 3 release date",
       "cluster": [
         {
@@ -1219,6 +1269,24 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "hunting wives season 3 theories",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "hunting wives season 3 spoilers",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
           "keyword": "hunting wives season 3 trailer",
           "intent": "informational",
           "demand": 70.0,
@@ -1228,7 +1296,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "hunting wives season 3 theories",
+          "keyword": "hunting wives season 3 plot",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1247,24 +1315,6 @@
         },
         {
           "keyword": "hunting wives season 3 filming",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "hunting wives season 3 spoilers",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "hunting wives season 3 recap",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1294,6 +1344,15 @@
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        },
+        {
+          "keyword": "kevin porter jr contract",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "kevin porter jr stats",
@@ -1332,7 +1391,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin porter jr contract",
+          "keyword": "kevin porter jr magic",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kevin porter jr reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1350,24 +1418,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin porter jr magic",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kevin porter jr debut",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "kevin porter jr",
           "intent": "informational",
           "demand": 58.0,
@@ -1375,38 +1425,6 @@
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "spotify wrapped 2026 release time",
-      "cluster": [
-        {
-          "keyword": "spotify wrapped 2026 release time",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "spotify wrapped 2026 release date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "spotify wrapped 2026 time",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
         }
       ]
     },
@@ -1506,8 +1524,26 @@
       ]
     },
     {
-      "pillar": "britney spears net worth",
+      "pillar": "britney spears overprotected (remixes)",
       "cluster": [
+        {
+          "keyword": "britney spears overprotected (remixes)",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "britney spears jewelry line",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "britney spears net worth",
           "intent": "informational",
@@ -1527,6 +1563,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "britney spears jewelry",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "britney spears songs",
           "intent": "informational",
           "demand": 58.0,
@@ -1536,52 +1581,25 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "britney spears announcement",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "britney spears zine",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "britney spears costume",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "britney spears now",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "britney spears perfume",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "britney spears sons",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "britney spears instagram",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "britney spears age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1640,7 +1658,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "radio garden",
+          "keyword": "radio flyer",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1790,34 +1808,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hltv major simulator",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "hltv org",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hltv pickems",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hltv rankings",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1835,7 +1826,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "hltv simulator",
+          "keyword": "hltv rankings",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1854,6 +1845,33 @@
         },
         {
           "keyword": "hltv falcons",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv simulator",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv rating",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hltv csgo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
