@@ -100,6 +100,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "nicolás maduro and the chavismo movement",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "wilfried nancy where is he now",
       "intent": "informational",
       "demand": 70.0,
@@ -218,15 +227,6 @@
     },
     {
       "keyword": "galatasaray - rizespor önemli dakikalar",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nicolás maduro height and weight",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -433,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wilfried nancy usmnt",
+      "keyword": "wilfried nancy wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wilfried nancy wife",
+      "keyword": "wilfried nancy lafc",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,6 +460,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "wilfried nancy usmnt",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "wilfried nancy tactics",
       "intent": "informational",
       "demand": 58.0,
@@ -469,25 +478,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wilfried nancy wiki",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "astoria tower chicago",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "astoria new york",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "astoria high school",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -506,6 +506,15 @@
     },
     {
       "keyword": "rtic backpack cooler",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "rtic lunch box",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran news war",
+      "keyword": "iran news youtube",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran news youtube",
+      "keyword": "iran news war",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,34 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria banquets",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "astoria place",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "astoria tower",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "astoria greengrass",
+      "keyword": "astoria dc",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -658,7 +640,34 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria granite",
+      "keyword": "astoria seafood",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "astoria greengrass",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "astoria weather",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "astoria queens",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -676,15 +685,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "rtic tumbler",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "rti scheduler",
       "intent": "informational",
       "demand": 52.0,
@@ -694,7 +694,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "rtings tv",
+      "keyword": "rtic tumbler",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +739,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "rtings",
+      "keyword": "rti",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -748,7 +748,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "rti",
+      "keyword": "rtings",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -1089,13 +1089,13 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "nicolás maduro height and weight",
+          "keyword": "nicolás maduro and the chavismo movement",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 70.0
         },
         {
           "keyword": "nicolás maduro guerra",
@@ -1202,7 +1202,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wilfried nancy usmnt",
+          "keyword": "wilfried nancy wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1211,7 +1211,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wilfried nancy wife",
+          "keyword": "wilfried nancy lafc",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1229,7 +1229,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wilfried nancy tactics",
+          "keyword": "wilfried nancy usmnt",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1238,7 +1238,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wilfried nancy wiki",
+          "keyword": "wilfried nancy tactics",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1356,7 +1356,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "iran news war",
+          "keyword": "iran news youtube",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1365,7 +1365,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "iran news youtube",
+          "keyword": "iran news war",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1385,10 +1385,10 @@
       ]
     },
     {
-      "pillar": "astoria tower chicago",
+      "pillar": "astoria new york",
       "cluster": [
         {
-          "keyword": "astoria tower chicago",
+          "keyword": "astoria new york",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1397,7 +1397,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "astoria new york",
+          "keyword": "astoria high school",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1415,34 +1415,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria banquets",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "astoria place",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "astoria tower",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "astoria greengrass",
+          "keyword": "astoria dc",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1460,7 +1433,34 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria granite",
+          "keyword": "astoria seafood",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "astoria greengrass",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "astoria weather",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "astoria queens",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1493,6 +1493,15 @@
         },
         {
           "keyword": "rtic backpack cooler",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rtic lunch box",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1562,17 +1571,8 @@
       ]
     },
     {
-      "pillar": "rtings tv",
+      "pillar": "rtings",
       "cluster": [
-        {
-          "keyword": "rtings tv",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
         {
           "keyword": "rtings",
           "intent": "informational",
