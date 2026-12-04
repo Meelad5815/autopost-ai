@@ -478,7 +478,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "astoria oregon weather",
+      "keyword": "astoria tower chicago",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,15 +514,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "rtic lunch box",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "iran news today",
       "intent": "informational",
       "demand": 58.0,
@@ -550,15 +541,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran news uae",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "iran news now",
       "intent": "informational",
       "demand": 58.0,
@@ -578,6 +560,15 @@
     },
     {
       "keyword": "iran news war",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "iran news youtube",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +613,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria bridge",
+      "keyword": "astoria banquets",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -631,7 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria column",
+      "keyword": "astoria place",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -640,7 +631,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria or",
+      "keyword": "astoria tower",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -667,16 +658,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "astoria book",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "rti scheduler",
+      "keyword": "astoria granite",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -695,6 +677,24 @@
     },
     {
       "keyword": "rtic tumbler",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "rti scheduler",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "rtings tv",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +739,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "rti",
+      "keyword": "rtings",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -748,7 +748,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "rtings",
+      "keyword": "rti",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -1338,15 +1338,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "iran news uae",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "iran news now",
           "intent": "informational",
           "demand": 58.0,
@@ -1374,6 +1365,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "iran news youtube",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "iran news",
           "intent": "informational",
           "demand": 52.0,
@@ -1385,10 +1385,10 @@
       ]
     },
     {
-      "pillar": "astoria oregon weather",
+      "pillar": "astoria tower chicago",
       "cluster": [
         {
-          "keyword": "astoria oregon weather",
+          "keyword": "astoria tower chicago",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1415,7 +1415,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria bridge",
+          "keyword": "astoria banquets",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1424,7 +1424,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria column",
+          "keyword": "astoria place",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1433,7 +1433,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria or",
+          "keyword": "astoria tower",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1460,7 +1460,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "astoria book",
+          "keyword": "astoria granite",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1493,15 +1493,6 @@
         },
         {
           "keyword": "rtic backpack cooler",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rtic lunch box",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1571,8 +1562,17 @@
       ]
     },
     {
-      "pillar": "rtings",
+      "pillar": "rtings tv",
       "cluster": [
+        {
+          "keyword": "rtings tv",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
         {
           "keyword": "rtings",
           "intent": "informational",
