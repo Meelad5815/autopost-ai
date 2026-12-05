@@ -1,6 +1,15 @@
 {
   "keywords": [
     {
+      "keyword": "fury vs joshua how to watch",
+      "intent": "informational",
+      "demand": 94.0,
+      "competition": 30.0,
+      "ranking_probability": 86.8,
+      "learning_boost": 0.0,
+      "learned_score": 86.8
+    },
+    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -100,16 +109,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "monza vs como match",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "monza vs como standings",
+      "keyword": "monza vs como stats",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -127,7 +127,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "monza vs como tickets",
+      "keyword": "monza vs como match",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -136,7 +136,16 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "monza vs como h2h",
+      "keyword": "monza vs como score",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "monza vs como standings",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -154,7 +163,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "fury vs joshua date",
+      "keyword": "fury vs joshua time",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -163,7 +172,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "fury vs joshua time",
+      "keyword": "fury vs joshua date",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -191,15 +200,6 @@
     },
     {
       "keyword": "fury vs joshua predictions",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "fury vs joshua undercard",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -362,15 +362,6 @@
     },
     {
       "keyword": "connections today dec 4",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "connections today dec 3",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -577,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today mashable",
+      "keyword": "connections today nyt",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today nyt",
+      "keyword": "connections today mashable",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -605,6 +596,15 @@
     },
     {
       "keyword": "connections today reddit",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "connections today sports",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -948,6 +948,101 @@
   ],
   "clusters": [
     {
+      "pillar": "fury vs joshua how to watch",
+      "cluster": [
+        {
+          "keyword": "fury vs joshua how to watch",
+          "intent": "informational",
+          "demand": 94.0,
+          "competition": 30.0,
+          "ranking_probability": 86.8,
+          "learning_boost": 0.0,
+          "learned_score": 86.8
+        },
+        {
+          "keyword": "fury vs joshua fight card",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "fury vs joshua fight time",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "fury vs joshua odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua time",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua date",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua card",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua fight",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua predictions",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "fury vs joshua",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
         {
@@ -1001,16 +1096,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "monza vs como match",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "monza vs como standings",
+          "keyword": "monza vs como stats",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1028,7 +1114,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "monza vs como tickets",
+          "keyword": "monza vs como match",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1037,7 +1123,16 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "monza vs como h2h",
+          "keyword": "monza vs como score",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "monza vs como standings",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1047,101 +1142,6 @@
         },
         {
           "keyword": "monza vs como",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        }
-      ]
-    },
-    {
-      "pillar": "fury vs joshua fight card",
-      "cluster": [
-        {
-          "keyword": "fury vs joshua fight card",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "fury vs joshua fight time",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "fury vs joshua odds",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua date",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua time",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua card",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua fight",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua predictions",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua undercard",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "fury vs joshua",
           "intent": "informational",
           "demand": 70.0,
           "competition": 60.0,
@@ -1590,15 +1590,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "connections today dec 3",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "connections today 12 4",
           "intent": "informational",
           "demand": 64.0,
@@ -1626,7 +1617,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "connections today mashable",
+          "keyword": "connections today nyt",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1635,7 +1626,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "connections today nyt",
+          "keyword": "connections today mashable",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1654,6 +1645,15 @@
         },
         {
           "keyword": "connections today reddit",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today sports",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
