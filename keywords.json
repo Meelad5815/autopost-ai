@@ -37,7 +37,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "fury vs joshua fight card",
+      "keyword": "fury vs joshua fight time",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -46,7 +46,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "fury vs joshua fight time",
+      "keyword": "fury vs joshua fight card",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -199,7 +199,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "fury vs joshua undercard",
+      "keyword": "fury vs joshua predictions",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -226,7 +226,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "trump iran war small potatoes",
+      "keyword": "trump iran war news today",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -236,6 +236,15 @@
     },
     {
       "keyword": "trump iran war start date",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "trump iran war latest news",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -298,15 +307,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ufc today match live",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "trump iran war news",
       "intent": "informational",
       "demand": 64.0,
@@ -325,16 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "trump iran war wiki",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "trump iran war midterms",
+      "keyword": "trump iran war end",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -352,7 +343,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "trump iran war end",
+      "keyword": "trump iran war today",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "connections today dec 5",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "kyra kennedy net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,25 +478,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "twitch new ceo",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "ufc today time",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "ufc today location",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +505,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "ufc today location",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "ufc today fight",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "ufc today prelims",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,25 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today reddit",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "connections today forbes",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "connections today green",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today yellow",
+      "keyword": "connections today reddit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,16 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy engaged",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kyra kennedy age",
+      "keyword": "connections today sports",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy instagram",
+      "keyword": "kyra kennedy age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +640,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy height",
+      "keyword": "kyra kennedy engaged",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "kyra kennedy actress",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy actress",
+      "keyword": "kyra kennedy instagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -838,15 +829,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "twitch ceo",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "twitch drops",
       "intent": "informational",
       "demand": 52.0,
@@ -856,7 +838,25 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "twitch adblock",
+      "keyword": "twitch ceo",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "twitch fortnite",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "twitch login",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -960,7 +960,7 @@
           "learned_score": 86.8
         },
         {
-          "keyword": "fury vs joshua fight card",
+          "keyword": "fury vs joshua fight time",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -969,7 +969,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "fury vs joshua fight time",
+          "keyword": "fury vs joshua fight card",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1023,7 +1023,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "fury vs joshua undercard",
+          "keyword": "fury vs joshua predictions",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1323,25 +1323,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ufc today match live",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "ufc today time",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today location",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1368,7 +1350,25 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "ufc today location",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "ufc today fight",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today prelims",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1388,10 +1388,10 @@
       ]
     },
     {
-      "pillar": "trump iran war small potatoes",
+      "pillar": "trump iran war news today",
       "cluster": [
         {
-          "keyword": "trump iran war small potatoes",
+          "keyword": "trump iran war news today",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1401,6 +1401,15 @@
         },
         {
           "keyword": "trump iran war start date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "trump iran war latest news",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1427,16 +1436,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "trump iran war wiki",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "trump iran war midterms",
+          "keyword": "trump iran war end",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1454,7 +1454,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "trump iran war end",
+          "keyword": "trump iran war today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1578,8 +1578,112 @@
       ]
     },
     {
-      "pillar": "kyra kennedy engagement ring",
+      "pillar": "connections today dec 5",
       "cluster": [
+        {
+          "keyword": "connections today dec 5",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "connections today answer",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today hint",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today mashable",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today nyt",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today forbes",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today clues",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today reddit",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today sports",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "kyra kennedy net worth",
+      "cluster": [
+        {
+          "keyword": "kyra kennedy net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "kyra kennedy engagement ring",
           "intent": "informational",
@@ -1599,7 +1703,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kyra kennedy engaged",
+          "keyword": "kyra kennedy mother",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1617,7 +1721,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kyra kennedy mother",
+          "keyword": "kyra kennedy engaged",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1626,16 +1730,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kyra kennedy instagram",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kyra kennedy height",
+          "keyword": "kyra kennedy actress",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1653,7 +1748,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kyra kennedy actress",
+          "keyword": "kyra kennedy instagram",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1789,25 +1884,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "twitch new ceo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "twitch tv",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "twitch ceo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1825,7 +1902,25 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "twitch adblock",
+          "keyword": "twitch ceo",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "twitch fortnite",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "twitch login",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1841,101 +1936,6 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "connections today answer",
-      "cluster": [
-        {
-          "keyword": "connections today answer",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today hint",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today mashable",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today nyt",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today reddit",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today forbes",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today green",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today clues",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today yellow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "connections today",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
