@@ -19,7 +19,7 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "monza vs como last game",
+      "keyword": "monza vs como last match",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -28,7 +28,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "monza vs como last match",
+      "keyword": "monza vs como last game",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -109,25 +109,16 @@
       "learned_score": 68.2
     },
     {
+      "keyword": "monza vs como live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "monza vs como stats",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "monza vs como game",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "monza vs como match",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -146,6 +137,15 @@
     },
     {
       "keyword": "monza vs como standings",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "monza vs como match",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -217,24 +217,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "ufc today where to watch",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "trump iran war news today",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "trump iran war start date",
       "intent": "informational",
       "demand": 70.0,
@@ -244,7 +226,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "trump iran war latest news",
+      "keyword": "trump iran war small potatoes",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -316,6 +298,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "ufc today az time",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "trump iran war news",
       "intent": "informational",
       "demand": 64.0,
@@ -334,7 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "trump iran war end",
+      "keyword": "trump iran war reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,7 +334,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "trump iran war reddit",
+      "keyword": "trump iran war end",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,6 +352,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "trump iran war quote",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "connections today dec 4",
       "intent": "informational",
       "demand": 64.0,
@@ -370,7 +370,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "connections today 12 4",
+      "keyword": "connections today dec 5",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,6 +469,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "twitch drops fortnite",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "twitch recap 2026",
       "intent": "informational",
       "demand": 58.0,
@@ -496,6 +505,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "ufc today results",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "ufc today location",
       "intent": "informational",
       "demand": 58.0,
@@ -505,16 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ufc today fight",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "ufc today results",
+      "keyword": "ufc today phoenix",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,15 +577,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today nyt",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "connections today mashable",
       "intent": "informational",
       "demand": 58.0,
@@ -586,7 +586,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today forbes",
+      "keyword": "connections today clues",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "connections today nyt",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "connections today sports",
+      "keyword": "connections today forbes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,15 +631,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy mother",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "kyra kennedy age",
       "intent": "informational",
       "demand": 58.0,
@@ -640,16 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kyra kennedy actress",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kyra kennedy boyfriend",
+      "keyword": "kyra kennedy mother",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -668,6 +659,24 @@
     },
     {
       "keyword": "kyra kennedy height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "kyra kennedy boyfriend",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "kyra kennedy actress",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -739,7 +748,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mark harmon height",
+      "keyword": "mark harmon children",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,7 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mark harmon children",
+      "keyword": "mark harmon height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -847,7 +856,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "twitch adblock",
+      "keyword": "twitchcon 2026",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -929,15 +938,6 @@
     },
     {
       "keyword": "twitchy",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
-      "keyword": "twitchcon",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -1057,10 +1057,10 @@
       ]
     },
     {
-      "pillar": "monza vs como last game",
+      "pillar": "monza vs como last match",
       "cluster": [
         {
-          "keyword": "monza vs como last game",
+          "keyword": "monza vs como last match",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1069,7 +1069,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "monza vs como last match",
+          "keyword": "monza vs como last game",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1096,25 +1096,16 @@
           "learned_score": 68.2
         },
         {
+          "keyword": "monza vs como live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
           "keyword": "monza vs como stats",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "monza vs como game",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "monza vs como match",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1133,6 +1124,15 @@
         },
         {
           "keyword": "monza vs como standings",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "monza vs como match",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1246,7 +1246,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mark harmon height",
+          "keyword": "mark harmon children",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1255,7 +1255,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mark harmon children",
+          "keyword": "mark harmon height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1293,112 +1293,8 @@
       ]
     },
     {
-      "pillar": "ufc today where to watch",
+      "pillar": "trump iran war start date",
       "cluster": [
-        {
-          "keyword": "ufc today where to watch",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "ufc today fight card",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ufc today match live",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ufc today start time",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ufc today time",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today location",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today fight",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today results",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today card",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ufc today",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "trump iran war news today",
-      "cluster": [
-        {
-          "keyword": "trump iran war news today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
         {
           "keyword": "trump iran war start date",
           "intent": "informational",
@@ -1409,7 +1305,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "trump iran war latest news",
+          "keyword": "trump iran war small potatoes",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1436,15 +1332,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "trump iran war end",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "trump iran war reddit",
           "intent": "informational",
           "demand": 64.0,
@@ -1454,7 +1341,25 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "trump iran war end",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "trump iran war today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "trump iran war quote",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1578,6 +1483,101 @@
       ]
     },
     {
+      "pillar": "ufc today fight card",
+      "cluster": [
+        {
+          "keyword": "ufc today fight card",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ufc today match live",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ufc today start time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ufc today az time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ufc today time",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today results",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today location",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today phoenix",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today card",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ufc today",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "connections today dec 4",
       "cluster": [
         {
@@ -1590,7 +1590,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "connections today 12 4",
+          "keyword": "connections today dec 5",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1617,15 +1617,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "connections today nyt",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "connections today mashable",
           "intent": "informational",
           "demand": 58.0,
@@ -1635,7 +1626,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "connections today forbes",
+          "keyword": "connections today clues",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "connections today nyt",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1653,7 +1653,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "connections today sports",
+          "keyword": "connections today forbes",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1703,15 +1703,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kyra kennedy mother",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "kyra kennedy age",
           "intent": "informational",
           "demand": 58.0,
@@ -1721,16 +1712,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kyra kennedy actress",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kyra kennedy boyfriend",
+          "keyword": "kyra kennedy mother",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1749,6 +1731,24 @@
         },
         {
           "keyword": "kyra kennedy height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kyra kennedy boyfriend",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kyra kennedy actress",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1863,8 +1863,17 @@
       ]
     },
     {
-      "pillar": "twitch recap 2026",
+      "pillar": "twitch drops fortnite",
       "cluster": [
+        {
+          "keyword": "twitch drops fortnite",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
         {
           "keyword": "twitch recap 2026",
           "intent": "informational",
@@ -1911,15 +1920,6 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "twitch adblock",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
           "keyword": "twitch",
           "intent": "informational",
           "demand": 46.0,
@@ -1927,6 +1927,20 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "twitchcon 2026",
+      "cluster": [
+        {
+          "keyword": "twitchcon 2026",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1949,20 +1963,6 @@
       "cluster": [
         {
           "keyword": "twitchy",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "twitchcon",
-      "cluster": [
-        {
-          "keyword": "twitchcon",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
