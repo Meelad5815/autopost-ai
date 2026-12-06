@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "nyt connections hints today word tips",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -19,16 +10,7 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "covid symptoms 2026 how long does it last",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
-      "learning_boost": 0.0,
-      "learned_score": 76.0
-    },
-    {
-      "keyword": "chicago cubs vs milwaukee brewers",
+      "keyword": "atletico madrid vs betis prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -37,16 +19,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "genoa vs torino last match",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "genoa vs torino results today",
+      "keyword": "atletico madrid vs real betis",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -56,24 +29,6 @@
     },
     {
       "keyword": "what is the price of website development",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "nyt connections hints today mashable dec 6",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "nyt connections hints today - google search",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -100,70 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "national weather service 10 day forecast",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "nyt connections hints today dec 5",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "nyt connections hints today dec 6",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "nedbank golf challenge where to watch",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "covid symptoms 2026 how long contagious",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "today's weather forecast for washington dc",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "today's weather forecast for my location",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "genoa vs torino prediction",
+      "keyword": "butler vs unc prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -172,7 +64,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "genoa vs torino h2h",
+      "keyword": "butler vs unc tickets",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -181,7 +73,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "genoa vs torino fc",
+      "keyword": "butler vs unc basketball",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -190,7 +82,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "genoa vs torino forebet",
+      "keyword": "butler vs north carolina",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -199,25 +91,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "genoa vs torino results",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "genoa vs torino live",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "genoa vs torino u20",
+      "keyword": "atletico madrid vs betis",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -235,7 +109,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "national weather service alexandria va",
+      "keyword": "illinois bowl game 2026 predictions",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,7 +118,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "national weather service alert today",
+      "keyword": "illinois bowl game last year",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,133 +127,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "national weather service frederick md",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "national weather service sterling va",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nyt connections hints today mashable",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nyt connections hints today forbes",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nyt connections hints today cnet",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nyt connections hints today sports",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nedbank golf challenge prize money",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nedbank golf challenge 2026 leaderboard",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nedbank golf challenge tee times",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ny lottery nc lottery results",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ny lottery all winning numbers",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ny lottery past winning numbers",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "today's weather in washington dc",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "today's weather in my area",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "genoa vs torino",
+      "keyword": "butler vs unc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -388,7 +136,25 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "national weather service washington",
+      "keyword": "butler vs servant",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "atletico madrid vs",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "keon coleman draft pick",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,7 +163,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "national weather service radar",
+      "keyword": "illinois bowl game 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +172,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "national weather service alert",
+      "keyword": "illinois bowl game predictions",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,7 +181,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "national weather service dc",
+      "keyword": "illinois bowl game projections",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +190,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nyt connections hints today",
+      "keyword": "illinois bowl game 2025",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +199,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge leaderboard",
+      "keyword": "illinois bowl game history",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +208,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge payout",
+      "keyword": "zavion thomas 40 time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -451,7 +217,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge 2026",
+      "keyword": "zavion thomas draft pick",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +226,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge location",
+      "keyword": "zavion thomas college stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +235,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge live",
+      "keyword": "xavier restrepo college stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +244,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ny lottery results post",
+      "keyword": "birmingham bowl projections 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,7 +253,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ny lottery pick 3",
+      "keyword": "cincinnati football head coach",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -496,7 +262,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ny lottery winning numbers",
+      "keyword": "siloam springs tornado today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -505,7 +271,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "chicago cubs 2027 schedule",
+      "keyword": "siloam springs arkansas tornado",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +280,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "chicago cubs world series",
+      "keyword": "siloam springs tornado damage",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,7 +289,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "covid symptoms 2026 treatment",
+      "keyword": "jack hiatt sf giants",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -532,7 +298,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "covid symptoms 2026 timeline",
+      "keyword": "jack hiatt baseball card",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -541,115 +307,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "covid symptoms 2026 kids",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "covid symptoms 2026 test",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "covid symptoms 2026 reddit",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "covid symptoms 2026 december",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "covid symptoms 2026 contagious",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "atlanta weather 10 day",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "atlanta weather in november",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "atlanta weather in december",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "atlanta weather in october",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "today's weather in dc",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "today's weather in fahrenheit",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "today's weather near me",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "national weather service",
+      "keyword": "atlético madrid standings",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +316,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nedbank golf challenge",
+      "keyword": "atletico madrid schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -667,7 +325,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery result",
+      "keyword": "atletico madrid jersey",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +334,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery usa",
+      "keyword": "atletico madrid stadium",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +343,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery app",
+      "keyword": "atletico madrid match",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +352,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs schedule",
+      "keyword": "keon coleman stats",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +361,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs players",
+      "keyword": "keon coleman college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +370,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs game",
+      "keyword": "keon coleman injury",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +379,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs score",
+      "keyword": "keon coleman contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,7 +388,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs standings",
+      "keyword": "keon coleman news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -739,7 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs news",
+      "keyword": "keon coleman cookies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "covid symptoms 2026",
+      "keyword": "keon coleman jersey",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -757,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather today",
+      "keyword": "keon coleman height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -766,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather tomorrow",
+      "keyword": "illinois bowl game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather forecast",
+      "keyword": "zavion thomas stats",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -784,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather radar",
+      "keyword": "zavion thomas fantasy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -793,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather sunday",
+      "keyword": "zavion thomas bears",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -802,7 +460,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "today's weather forecast",
+      "keyword": "zavion thomas college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -811,7 +469,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "today's weather report",
+      "keyword": "zavion thomas lsu",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -820,7 +478,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "aoc christmas song",
+      "keyword": "zavion thomas contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -829,7 +487,313 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery",
+      "keyword": "xavier restrepo stats",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo face",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo titans",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo contract",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo college",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo draft",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "xavier restrepo condition",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl 2026",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl projections",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl 2025",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl tickets",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl date",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl history",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowl trophy",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "birmingham bowling alley",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football schedule",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football score",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football coach",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football game",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football roster",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football nfl",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football record",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "cincinnati football stadium",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "siloam springs tornado",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "siloam springs arkansas",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "silo season 4",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "silo season 3",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "siloam springs weather",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jack hiatt giants",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jack hiatt stats",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jack hiatt mlb",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jack hiatt qc",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jack hiatt linkedin",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "butler definition",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -838,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "chicago cubs",
+      "keyword": "butler meaning",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -847,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "atlanta weather",
+      "keyword": "atletico madrid",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -856,7 +820,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "today's weather",
+      "keyword": "keon coleman",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -865,7 +829,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc age",
+      "keyword": "zavion thomas",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -874,7 +838,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc senate",
+      "keyword": "xavier restrepo",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -883,7 +847,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc husband",
+      "keyword": "birmingham bowl",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -892,7 +856,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc 2028",
+      "keyword": "cincinnati football",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -901,7 +865,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc monitor",
+      "keyword": "siloam springs",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -910,7 +874,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc boyfriend",
+      "keyword": "jack hiatt",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -919,25 +883,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc washington",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "aoc jobs",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "aoc",
+      "keyword": "silo",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -947,101 +893,6 @@
     }
   ],
   "clusters": [
-    {
-      "pillar": "nyt connections hints today word tips",
-      "cluster": [
-        {
-          "keyword": "nyt connections hints today word tips",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "nyt connections hints today mashable dec 6",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "nyt connections hints today - google search",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "nyt connections hints today dec 5",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nyt connections hints today dec 6",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nyt connections hints today mashable",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today forbes",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today cnet",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today sports",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
     {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
@@ -1057,105 +908,10 @@
       ]
     },
     {
-      "pillar": "covid symptoms 2026 how long does it last",
+      "pillar": "atletico madrid vs betis prediction",
       "cluster": [
         {
-          "keyword": "covid symptoms 2026 how long does it last",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "covid symptoms 2026 how long contagious",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "covid symptoms 2026 treatment",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 timeline",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 kids",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 test",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 reddit",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 december",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026 contagious",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "covid symptoms 2026",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "chicago cubs vs milwaukee brewers",
-      "cluster": [
-        {
-          "keyword": "chicago cubs vs milwaukee brewers",
+          "keyword": "atletico madrid vs betis prediction",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1164,93 +920,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "chicago cubs 2027 schedule",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "chicago cubs world series",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "chicago cubs schedule",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs players",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs game",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs score",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs standings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "genoa vs torino last match",
-      "cluster": [
-        {
-          "keyword": "genoa vs torino last match",
+          "keyword": "atletico madrid vs real betis",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1259,16 +929,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "genoa vs torino results today",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "genoa vs torino prediction",
+          "keyword": "atletico madrid vs betis",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1277,67 +938,58 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "genoa vs torino h2h",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino fc",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino forebet",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino results",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino live",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino u20",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "genoa vs torino",
+          "keyword": "atletico madrid vs",
           "intent": "informational",
           "demand": 70.0,
           "competition": 60.0,
           "ranking_probability": 61.0,
           "learning_boost": 0.0,
           "learned_score": 61.0
+        },
+        {
+          "keyword": "atletico madrid schedule",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "atletico madrid jersey",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "atletico madrid stadium",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "atletico madrid match",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "atletico madrid",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1388,281 +1040,73 @@
       ]
     },
     {
-      "pillar": "national weather service 10 day forecast",
+      "pillar": "butler vs unc prediction",
       "cluster": [
         {
-          "keyword": "national weather service 10 day forecast",
+          "keyword": "butler vs unc prediction",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "national weather service alexandria va",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "national weather service alert today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "national weather service frederick md",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "national weather service sterling va",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "national weather service washington",
-          "intent": "informational",
-          "demand": 64.0,
+          "demand": 76.0,
           "competition": 50.0,
-          "ranking_probability": 59.8,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 68.2
         },
         {
-          "keyword": "national weather service radar",
+          "keyword": "butler vs unc tickets",
           "intent": "informational",
-          "demand": 64.0,
+          "demand": 76.0,
           "competition": 50.0,
-          "ranking_probability": 59.8,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 68.2
         },
         {
-          "keyword": "national weather service alert",
+          "keyword": "butler vs unc basketball",
           "intent": "informational",
-          "demand": 64.0,
+          "demand": 76.0,
           "competition": 50.0,
-          "ranking_probability": 59.8,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 68.2
         },
         {
-          "keyword": "national weather service dc",
+          "keyword": "butler vs north carolina",
           "intent": "informational",
-          "demand": 64.0,
+          "demand": 76.0,
           "competition": 50.0,
-          "ranking_probability": 59.8,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 68.2
         },
         {
-          "keyword": "national weather service",
+          "keyword": "butler vs unc",
           "intent": "informational",
-          "demand": 58.0,
+          "demand": 70.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "nedbank golf challenge where to watch",
-      "cluster": [
+          "learned_score": 61.0
+        },
         {
-          "keyword": "nedbank golf challenge where to watch",
+          "keyword": "butler vs servant",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nedbank golf challenge prize money",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nedbank golf challenge 2026 leaderboard",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nedbank golf challenge tee times",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nedbank golf challenge leaderboard",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nedbank golf challenge payout",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nedbank golf challenge 2026",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nedbank golf challenge location",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nedbank golf challenge live",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nedbank golf challenge",
-          "intent": "informational",
-          "demand": 58.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "today's weather forecast for washington dc",
-      "cluster": [
-        {
-          "keyword": "today's weather forecast for washington dc",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
+          "learned_score": 61.0
         },
         {
-          "keyword": "today's weather forecast for my location",
+          "keyword": "butler definition",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
           "learning_boost": 0.0,
-          "learned_score": 70.0
+          "learned_score": 45.4
         },
         {
-          "keyword": "today's weather in washington dc",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "today's weather in my area",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "today's weather in dc",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "today's weather in fahrenheit",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "today's weather near me",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "today's weather forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "today's weather report",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "today's weather",
+          "keyword": "butler meaning",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1673,10 +1117,10 @@
       ]
     },
     {
-      "pillar": "ny lottery nc lottery results",
+      "pillar": "illinois bowl game 2026 predictions",
       "cluster": [
         {
-          "keyword": "ny lottery nc lottery results",
+          "keyword": "illinois bowl game 2026 predictions",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1685,7 +1129,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "ny lottery all winning numbers",
+          "keyword": "illinois bowl game last year",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1694,16 +1138,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "ny lottery past winning numbers",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "ny lottery results post",
+          "keyword": "illinois bowl game 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1712,7 +1147,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ny lottery pick 3",
+          "keyword": "illinois bowl game predictions",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1721,7 +1156,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ny lottery winning numbers",
+          "keyword": "illinois bowl game projections",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1730,7 +1165,48 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ny lottery result",
+          "keyword": "illinois bowl game 2025",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "illinois bowl game history",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "illinois bowl game",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "keon coleman draft pick",
+      "cluster": [
+        {
+          "keyword": "keon coleman draft pick",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "keon coleman stats",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1739,7 +1215,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ny lottery usa",
+          "keyword": "keon coleman college",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1748,7 +1224,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ny lottery app",
+          "keyword": "keon coleman injury",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1757,7 +1233,52 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ny lottery",
+          "keyword": "keon coleman contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "keon coleman news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "keon coleman cookies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "keon coleman jersey",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "keon coleman height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "keon coleman",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1768,10 +1289,10 @@
       ]
     },
     {
-      "pillar": "atlanta weather 10 day",
+      "pillar": "zavion thomas 40 time",
       "cluster": [
         {
-          "keyword": "atlanta weather 10 day",
+          "keyword": "zavion thomas 40 time",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1780,7 +1301,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "atlanta weather in november",
+          "keyword": "zavion thomas draft pick",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1789,7 +1310,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "atlanta weather in december",
+          "keyword": "zavion thomas college stats",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1798,16 +1319,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "atlanta weather in october",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "atlanta weather today",
+          "keyword": "zavion thomas stats",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1816,7 +1328,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "atlanta weather tomorrow",
+          "keyword": "zavion thomas fantasy",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1825,7 +1337,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "atlanta weather forecast",
+          "keyword": "zavion thomas bears",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1834,7 +1346,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "atlanta weather radar",
+          "keyword": "zavion thomas college",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1843,7 +1355,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "atlanta weather sunday",
+          "keyword": "zavion thomas lsu",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1852,7 +1364,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "atlanta weather",
+          "keyword": "zavion thomas contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "zavion thomas",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1863,10 +1384,19 @@
       ]
     },
     {
-      "pillar": "aoc christmas song",
+      "pillar": "xavier restrepo college stats",
       "cluster": [
         {
-          "keyword": "aoc christmas song",
+          "keyword": "xavier restrepo college stats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "xavier restrepo stats",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1875,79 +1405,451 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "aoc age",
+          "keyword": "xavier restrepo face",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo titans",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo college",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo draft",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo condition",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "xavier restrepo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "birmingham bowl projections 2026",
+      "cluster": [
+        {
+          "keyword": "birmingham bowl projections 2026",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
-          "keyword": "aoc senate",
+          "keyword": "birmingham bowl 2026",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl projections",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl 2025",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl tickets",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl date",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl history",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl trophy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowling alley",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "birmingham bowl",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "cincinnati football head coach",
+      "cluster": [
+        {
+          "keyword": "cincinnati football head coach",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
-          "keyword": "aoc husband",
+          "keyword": "cincinnati football schedule",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football score",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football coach",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football game",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football roster",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football nfl",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football record",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football stadium",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "cincinnati football",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "siloam springs tornado today",
+      "cluster": [
+        {
+          "keyword": "siloam springs tornado today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
-          "keyword": "aoc 2028",
+          "keyword": "siloam springs arkansas tornado",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "siloam springs tornado damage",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "siloam springs tornado",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "siloam springs arkansas",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "siloam springs weather",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "siloam springs",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "jack hiatt sf giants",
+      "cluster": [
+        {
+          "keyword": "jack hiatt sf giants",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
-          "keyword": "aoc monitor",
+          "keyword": "jack hiatt baseball card",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jack hiatt giants",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jack hiatt stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jack hiatt mlb",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jack hiatt qc",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jack hiatt linkedin",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jack hiatt",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "atlético madrid standings",
+      "cluster": [
         {
-          "keyword": "aoc boyfriend",
+          "keyword": "atlético madrid standings",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "silo season 4",
+      "cluster": [
         {
-          "keyword": "aoc washington",
+          "keyword": "silo season 4",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
-          "keyword": "aoc jobs",
+          "keyword": "silo season 3",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
-          "keyword": "aoc",
+          "keyword": "silo",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
