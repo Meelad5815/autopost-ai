@@ -1,6 +1,15 @@
 {
   "keywords": [
     {
+      "keyword": "nyt connections hints today word tips",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -136,7 +145,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "today's weather forecast for my location",
+      "keyword": "today's weather in new york city",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -217,16 +226,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "national weather service pendleton oregon",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "national weather service walla walla",
+      "keyword": "national weather service jackson ms",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -236,6 +236,15 @@
     },
     {
       "keyword": "national weather service alert today",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "national weather service fort worth",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -263,15 +272,6 @@
     },
     {
       "keyword": "nyt connections hints today cnet",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "nyt connections hints today parade",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -325,7 +325,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "today's weather at my location",
+      "keyword": "today's weather in los angeles",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -343,7 +343,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "national weather service hermiston",
+      "keyword": "national weather service texas",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -352,16 +352,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "national weather service pendleton",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "national weather service yakima",
+      "keyword": "national weather service california",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -379,7 +370,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "national weather service app",
+      "keyword": "national weather service norman",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "national weather service alert",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +406,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge 2026",
+      "keyword": "nedbank golf challenge payout",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nedbank golf challenge payout",
+      "keyword": "nedbank golf challenge 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,16 +442,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ny lottery results post",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "ny lottery pick 3",
+      "keyword": "ny lottery post results",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,6 +460,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "ny lottery pick 3",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "ny lottery winning numbers",
       "intent": "informational",
       "demand": 64.0,
@@ -478,7 +478,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "chicago cubs 2027 schedule",
+      "keyword": "chicago cubs game today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,7 +487,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "chicago cubs world series",
+      "keyword": "chicago cubs 2027 schedule",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -568,6 +568,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "atlanta weather this weekend",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "atlanta weather in november",
       "intent": "informational",
       "demand": 64.0,
@@ -577,7 +586,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "atlanta weather in december",
+      "keyword": "today's weather in chicago",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -586,7 +595,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "atlanta weather in october",
+      "keyword": "today's weather in philadelphia",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -631,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery result",
+      "keyword": "ny lottery results",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,25 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ny lottery app",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "chicago cubs schedule",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "chicago cubs news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "covid symptoms 2026",
+      "keyword": "chicago cubs news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +712,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "atlanta weather forecast",
+      "keyword": "covid symptoms 2026",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,6 +739,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "atlanta weather forecast",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "atlanta weather radar",
       "intent": "informational",
       "demand": 58.0,
@@ -758,6 +758,15 @@
     },
     {
       "keyword": "atlanta weather sunday",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "atlanta weather hourly",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -784,34 +793,16 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "today's weather nyc",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "today's weather hourly",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "today's weather temperature",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "today's weather please",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "today's weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -830,6 +821,15 @@
     },
     {
       "keyword": "ny lottery",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ny lottery.org",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -892,15 +892,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "aoc meaning",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "aoc 2028",
       "intent": "informational",
       "demand": 52.0,
@@ -910,25 +901,34 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "aoc senate",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "aoc texas",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "aoc california",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "aoc president",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "aoc q27g3xmn",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "aoc boyfriend",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -947,6 +947,101 @@
     }
   ],
   "clusters": [
+    {
+      "pillar": "nyt connections hints today word tips",
+      "cluster": [
+        {
+          "keyword": "nyt connections hints today word tips",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "nyt connections hints today mashable dec 6",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "nyt connections hints today - google search",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "nyt connections hints today dec 5",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "nyt connections hints today dec 6",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "nyt connections hints today mashable",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "nyt connections hints today forbes",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "nyt connections hints today cnet",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "nyt connections hints today sports",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "nyt connections hints today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
     {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
@@ -1069,6 +1164,15 @@
           "learned_score": 75.4
         },
         {
+          "keyword": "chicago cubs game today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "chicago cubs 2027 schedule",
           "intent": "informational",
           "demand": 64.0,
@@ -1078,25 +1182,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "chicago cubs world series",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "chicago cubs schedule",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1133,6 +1219,15 @@
         },
         {
           "keyword": "chicago cubs standings",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "chicago cubs news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1261,101 +1356,6 @@
       ]
     },
     {
-      "pillar": "nyt connections hints today mashable dec 6",
-      "cluster": [
-        {
-          "keyword": "nyt connections hints today mashable dec 6",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "nyt connections hints today - google search",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "nyt connections hints today dec 5",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nyt connections hints today dec 6",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "nyt connections hints today mashable",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today forbes",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today cnet",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today parade",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today sports",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
       "pillar": "wordpress website development price in pakistan",
       "cluster": [
         {
@@ -1400,16 +1400,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "national weather service pendleton oregon",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "national weather service walla walla",
+          "keyword": "national weather service jackson ms",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1427,7 +1418,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "national weather service hermiston",
+          "keyword": "national weather service fort worth",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "national weather service texas",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1436,16 +1436,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "national weather service pendleton",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "national weather service yakima",
+          "keyword": "national weather service california",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1463,7 +1454,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "national weather service app",
+          "keyword": "national weather service norman",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "national weather service alert",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1531,7 +1531,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nedbank golf challenge 2026",
+          "keyword": "nedbank golf challenge payout",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1540,7 +1540,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nedbank golf challenge payout",
+          "keyword": "nedbank golf challenge 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1578,10 +1578,10 @@
       ]
     },
     {
-      "pillar": "today's weather forecast for my location",
+      "pillar": "today's weather in new york city",
       "cluster": [
         {
-          "keyword": "today's weather forecast for my location",
+          "keyword": "today's weather in new york city",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1590,13 +1590,31 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "today's weather at my location",
+          "keyword": "today's weather in los angeles",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        },
+        {
+          "keyword": "today's weather in chicago",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "today's weather in philadelphia",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "today's weather near me",
@@ -1626,34 +1644,16 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "today's weather nyc",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "today's weather hourly",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "today's weather temperature",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "today's weather please",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "today's weather radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1685,16 +1685,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "ny lottery results post",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ny lottery pick 3",
+          "keyword": "ny lottery post results",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1704,6 +1695,15 @@
         },
         {
           "keyword": "ny lottery pick 4",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ny lottery pick 3",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1730,7 +1730,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ny lottery result",
+          "keyword": "ny lottery results",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1748,16 +1748,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ny lottery app",
+          "keyword": "ny lottery",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 45.4
         },
         {
-          "keyword": "ny lottery",
+          "keyword": "ny lottery.org",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1780,6 +1780,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "atlanta weather this weekend",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "atlanta weather in november",
           "intent": "informational",
           "demand": 64.0,
@@ -1787,33 +1796,6 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
-        },
-        {
-          "keyword": "atlanta weather in december",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "atlanta weather in october",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "atlanta weather forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         },
         {
           "keyword": "atlanta weather today",
@@ -1834,6 +1816,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "atlanta weather forecast",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "atlanta weather radar",
           "intent": "informational",
           "demand": 58.0,
@@ -1844,6 +1835,15 @@
         },
         {
           "keyword": "atlanta weather sunday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "atlanta weather hourly",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1902,15 +1902,6 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "aoc meaning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
           "keyword": "aoc 2028",
           "intent": "informational",
           "demand": 52.0,
@@ -1920,25 +1911,34 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "aoc senate",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "aoc texas",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "aoc california",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "aoc president",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "aoc q27g3xmn",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "aoc boyfriend",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
