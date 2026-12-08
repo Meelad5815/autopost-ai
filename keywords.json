@@ -1,24 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "las vegas raiders vs 49ers stats",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "las vegas raiders vs 49ers matches",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -109,6 +91,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "dan quinn needs to be fired",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "nvidia stock 2030 price prediction forbes",
       "intent": "informational",
       "demand": 70.0,
@@ -137,6 +128,15 @@
     },
     {
       "keyword": "las vegas raiders game today",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "las vegas raiders depth chart",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,7 +244,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "dan quinn washington loss titans",
+      "keyword": "dan quinn press conference today",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,7 +253,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "dan quinn press conference today",
+      "keyword": "dan quinn washington loss titans",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -343,7 +343,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "las vegas raiders game",
+      "keyword": "las vegas raiders quarterback",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -353,6 +353,15 @@
     },
     {
       "keyword": "las vegas raiders score",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "las vegas raiders game",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,15 +424,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "aircraft carrier in charleston",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "gta 6 update today",
       "intent": "informational",
       "demand": 64.0,
@@ -478,15 +478,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "dan quinn coaching history",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "dan quinn hot seat",
       "intent": "informational",
       "demand": 64.0,
@@ -496,7 +487,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mass lottery winning numbers",
+      "keyword": "dan quinn coaching history",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +505,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mass lottery results post",
+      "keyword": "mass lottery numbers game",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "mass lottery winning numbers",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -541,7 +541,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "aircraft carrier alameda",
+      "keyword": "aircraft carrier 70",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "aircraft carrier charleston",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "aircraft carrier length",
+      "keyword": "aircraft carrier 72",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "aircraft carrier catapult",
+      "keyword": "aircraft carrier length",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,24 +613,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "embezzlement in chinese",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "dan quinn mediator",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "dan quinn news",
       "intent": "informational",
       "demand": 58.0,
@@ -649,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "dan quinn coach",
+      "keyword": "dan quinn contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,16 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mass lottery powerball",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mass lottery winners",
+      "keyword": "mass lottery keno",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +685,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mass lottery keno",
+      "keyword": "mass lottery powerball",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "mass lottery winners",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -757,15 +748,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "embezzlement pc",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "embezzlement charges",
       "intent": "informational",
       "demand": 52.0,
@@ -776,6 +758,15 @@
     },
     {
       "keyword": "embezzlement examples",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "embezzled ring",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -883,6 +874,15 @@
       "learned_score": 38.2
     },
     {
+      "keyword": "embezzler",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
       "keyword": "tuten",
       "intent": "informational",
       "demand": 46.0,
@@ -902,101 +902,6 @@
     }
   ],
   "clusters": [
-    {
-      "pillar": "las vegas raiders vs 49ers stats",
-      "cluster": [
-        {
-          "keyword": "las vegas raiders vs 49ers stats",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "las vegas raiders vs 49ers matches",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "las vegas raiders game today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "las vegas raiders schedule 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "las vegas raiders players",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "las vegas raiders schedule",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "las vegas raiders news",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "las vegas raiders game",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "las vegas raiders score",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "las vegas raiders",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
     {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
@@ -1230,6 +1135,196 @@
       ]
     },
     {
+      "pillar": "dan quinn needs to be fired",
+      "cluster": [
+        {
+          "keyword": "dan quinn needs to be fired",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "dan quinn press conference today",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "dan quinn washington loss titans",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "dan quinn hot seat",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dan quinn coaching history",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dan quinn news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "dan quinn salary",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "dan quinn falcons",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "dan quinn contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "dan quinn",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "las vegas raiders game today",
+      "cluster": [
+        {
+          "keyword": "las vegas raiders game today",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "las vegas raiders depth chart",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "las vegas raiders schedule 2026",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "las vegas raiders players",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders schedule",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders news",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders quarterback",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders score",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders game",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "las vegas raiders",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
       "pillar": "aircraft carrier in san diego",
       "cluster": [
         {
@@ -1260,16 +1355,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "aircraft carrier in charleston",
+          "keyword": "aircraft carrier 70",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
         {
-          "keyword": "aircraft carrier alameda",
+          "keyword": "aircraft carrier charleston",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1287,7 +1382,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "aircraft carrier length",
+          "keyword": "aircraft carrier 72",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1296,7 +1391,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "aircraft carrier catapult",
+          "keyword": "aircraft carrier length",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1420,101 +1515,6 @@
       ]
     },
     {
-      "pillar": "dan quinn washington loss titans",
-      "cluster": [
-        {
-          "keyword": "dan quinn washington loss titans",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "dan quinn press conference today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "dan quinn coaching history",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "dan quinn hot seat",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "dan quinn mediator",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dan quinn news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dan quinn salary",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dan quinn falcons",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dan quinn coach",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dan quinn",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "nvda stock 2030 price prediction",
       "cluster": [
         {
@@ -1593,17 +1593,8 @@
       ]
     },
     {
-      "pillar": "mass lottery winning numbers",
+      "pillar": "mass lottery scratch tickets",
       "cluster": [
-        {
-          "keyword": "mass lottery winning numbers",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
         {
           "keyword": "mass lottery scratch tickets",
           "intent": "informational",
@@ -1614,7 +1605,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mass lottery results post",
+          "keyword": "mass lottery numbers game",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "mass lottery winning numbers",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1641,16 +1641,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mass lottery powerball",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mass lottery winners",
+          "keyword": "mass lottery keno",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1668,7 +1659,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mass lottery keno",
+          "keyword": "mass lottery powerball",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mass lottery winners",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1700,25 +1700,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "embezzlement in chinese",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "embezzlement meaning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "embezzlement pc",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1865,10 +1847,33 @@
       ]
     },
     {
-      "pillar": "embezzled",
+      "pillar": "embezzled ring",
       "cluster": [
         {
+          "keyword": "embezzled ring",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "embezzled",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "embezzler",
+      "cluster": [
+        {
+          "keyword": "embezzler",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
