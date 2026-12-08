@@ -298,6 +298,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "uncle nearest fawn weaver arrested",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "government shutdown december 2026 odds",
       "intent": "informational",
       "demand": 70.0,
@@ -334,16 +343,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "north carolina state fair",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "north carolina central university",
+      "keyword": "north carolina senate race",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,25 +361,16 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "north carolina election results",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "boston weather 10 day",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "boston weather this week",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "boston weather in october",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,7 +388,34 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "boston weather next week",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "boston weather by month",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "costco stock price today",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "costco stock price forecast",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pilot flying j",
+      "keyword": "pilot san francisco",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,7 +505,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pilot travel center",
+      "keyword": "pilot santa rosa",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "pilot flying j",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,15 +541,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina lottery",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "north carolina weather",
       "intent": "informational",
       "demand": 58.0,
@@ -532,7 +550,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina zoo",
+      "keyword": "north carolina map",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +559,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina map",
+      "keyword": "north carolina lottery",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "north carolina panthers",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather hourly",
+      "keyword": "boston weather october",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather tomorrow",
+      "keyword": "boston weather now",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather radar",
+      "keyword": "boston weather december",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock split",
+      "keyword": "costco stock checker",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock checker",
+      "keyword": "costco stock split",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -668,15 +695,6 @@
     },
     {
       "keyword": "uncle nearest founder",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "uncle nearest distillery",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -757,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "government shutdown likelihood",
+      "keyword": "government shutdown chances",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -784,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "pilot texas",
+      "keyword": "pilot pens",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "pilot california",
+      "keyword": "pilot kakuno",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -803,15 +821,6 @@
     },
     {
       "keyword": "pilot meaning",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "pilot mountain",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -856,15 +865,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "costco stockbridge",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "wral weather",
       "intent": "informational",
       "demand": 52.0,
@@ -883,6 +883,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "wral tv",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "wral radar",
       "intent": "informational",
       "demand": 52.0,
@@ -893,15 +902,6 @@
     },
     {
       "keyword": "wral lottery",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral tv",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1318,6 +1318,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "costco stock price forecast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "costco stock price",
           "intent": "informational",
           "demand": 58.0,
@@ -1336,7 +1345,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock split",
+          "keyword": "costco stock checker",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1345,7 +1354,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock checker",
+          "keyword": "costco stock split",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1370,9 +1379,95 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "uncle nearest fawn weaver arrested",
+      "cluster": [
+        {
+          "keyword": "uncle nearest fawn weaver arrested",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
         },
         {
-          "keyword": "costco stockbridge",
+          "keyword": "uncle nearest founder arrested",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "uncle nearest fawn weaver",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "uncle nearest premium whiskey",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "uncle nearest whiskey",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "uncle nearest founder",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "uncle nearest arrest",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "uncle nearest ceo",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "uncle nearest owner",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "uncle nearest",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1458,7 +1553,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown likelihood",
+          "keyword": "government shutdown chances",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1478,19 +1573,10 @@
       ]
     },
     {
-      "pillar": "north carolina state fair",
+      "pillar": "north carolina senate race",
       "cluster": [
         {
-          "keyword": "north carolina state fair",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "north carolina central university",
+          "keyword": "north carolina senate race",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1500,6 +1586,15 @@
         },
         {
           "keyword": "north carolina state university",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "north carolina election results",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1526,15 +1621,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina lottery",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "north carolina weather",
           "intent": "informational",
           "demand": 58.0,
@@ -1544,7 +1630,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina zoo",
+          "keyword": "north carolina map",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1553,7 +1639,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina map",
+          "keyword": "north carolina lottery",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "north carolina panthers",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1585,25 +1680,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "boston weather this week",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "boston weather in october",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "boston weather in november",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "boston weather next week",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "boston weather by month",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1630,7 +1725,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "boston weather hourly",
+          "keyword": "boston weather october",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1639,7 +1734,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "boston weather tomorrow",
+          "keyword": "boston weather now",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1648,7 +1743,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "boston weather radar",
+          "keyword": "boston weather december",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1725,6 +1820,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "wral tv",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "wral radar",
           "intent": "informational",
           "demand": 52.0,
@@ -1735,15 +1839,6 @@
         },
         {
           "keyword": "wral lottery",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral tv",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1763,101 +1858,6 @@
       ]
     },
     {
-      "pillar": "uncle nearest founder arrested",
-      "cluster": [
-        {
-          "keyword": "uncle nearest founder arrested",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "uncle nearest fawn weaver",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "uncle nearest premium whiskey",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "uncle nearest whiskey",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest founder",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest distillery",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest arrest",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest ceo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest owner",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "pilot near me",
       "cluster": [
         {
@@ -1870,7 +1870,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pilot flying j",
+          "keyword": "pilot san francisco",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1879,7 +1879,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pilot travel center",
+          "keyword": "pilot santa rosa",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "pilot flying j",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1906,7 +1915,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "pilot texas",
+          "keyword": "pilot pens",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1915,7 +1924,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "pilot california",
+          "keyword": "pilot kakuno",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1925,15 +1934,6 @@
         },
         {
           "keyword": "pilot meaning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot mountain",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
