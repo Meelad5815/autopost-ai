@@ -1,7 +1,25 @@
 {
   "keywords": [
     {
-      "keyword": "nyt connections hints today word tips",
+      "keyword": "warriors vs pelicans last 5 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "warriors vs pelicans where to watch",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "nets vs bulls last 10 games",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -19,97 +37,79 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and diplomatic talks",
+      "keyword": "jaxon smith njigba vs cowboys",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and its economic impact",
+      "keyword": "warriors vs pelicans last game",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and tehran's response",
+      "keyword": "warriors vs pelicans injury report",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and trump's upcoming decision",
+      "keyword": "warriors vs pelicans box score",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and its impact on offshore oil reserves",
+      "keyword": "warriors vs pelicans live score",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and recent aerial attacks",
+      "keyword": "nets vs bulls last game",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and military threats",
+      "keyword": "nets vs bulls prediction pickdawgz",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran and the strait of hormuz",
+      "keyword": "nets vs bulls last 5",
       "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 75.4
     },
     {
-      "keyword": "what is the latest news on the us naval blockade of iran",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
-      "learning_boost": 0.0,
-      "learned_score": 76.0
-    },
-    {
-      "keyword": "what is the latest news on the us naval blockade of iran and trump's warning",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
-      "learning_boost": 0.0,
-      "learned_score": 76.0
-    },
-    {
-      "keyword": "sa vs ban 2nd odi",
+      "keyword": "indiana vs iowa basketball prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -119,15 +119,6 @@
     },
     {
       "keyword": "what is the price of website development",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "nyt connections hints today mashable dec 6",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -154,7 +145,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints today dec 6",
+      "keyword": "washington dc is in what state",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -163,7 +154,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "nyt connections hints today dec 7",
+      "keyword": "liam neeson and meryl streep movie",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -172,7 +163,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "sa vs ban odi",
+      "keyword": "warriors vs pelicans prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -181,7 +172,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "sa vs ban test",
+      "keyword": "warriors vs pelicans odds",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -190,7 +181,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "sa vs bangladesh cricket",
+      "keyword": "warriors vs pelicans live",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -199,7 +190,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "sa vs bangladesh test",
+      "keyword": "nets vs bulls prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -208,7 +199,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "sa vs ban highlights",
+      "keyword": "nets vs bulls odds",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -217,7 +208,97 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "sa vs ban live",
+      "keyword": "nets vs bulls tickets",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "nets vs bulls game",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "nets vs bulls 2026",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa prediction",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa basketball",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa pickdawgz",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa odds",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa spread",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa football",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa 2025",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "indiana vs iowa 2026",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -235,7 +316,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "costco stock forecast december 2027",
+      "keyword": "jaxon smith njigba fantasy names",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,7 +325,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "costco stock microsoft outage boost",
+      "keyword": "houston christian basketball high school",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,7 +334,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today mashable",
+      "keyword": "pacers game where to watch",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -262,7 +343,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today forbes",
+      "keyword": "warriors pelicans trey murphy trade",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -271,7 +352,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today cnet",
+      "keyword": "liam neeson and pamela anderson",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -280,7 +361,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today parade",
+      "keyword": "liam neeson movies in order",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -289,34 +370,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nyt connections hints today sports",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "uncle nearest fawn weaver arrested",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "government shutdown december 2026 odds",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "sa vs ban",
+      "keyword": "warriors vs pelicans",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -325,7 +379,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "sa vs bangladesh",
+      "keyword": "nets vs bulls",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -334,7 +388,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "sa vs bang",
+      "keyword": "indiana vs iowa",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -343,7 +397,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "north carolina senate race",
+      "keyword": "jaxon smith njigba stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -352,7 +406,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "north carolina state university",
+      "keyword": "jaxon smith njigba jersey",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "north carolina election results",
+      "keyword": "jaxon smith njigba contract",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -370,7 +424,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "boston weather 10 day",
+      "keyword": "jaxon smith njigba college",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -379,7 +433,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "boston weather in november",
+      "keyword": "jaxon smith njigba girlfriend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -388,7 +442,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "boston weather next week",
+      "keyword": "jaxon smith njigba draft",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,7 +451,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "boston weather by month",
+      "keyword": "jaxon smith njigba height",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +460,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "costco stock price today",
+      "keyword": "houston christian basketball prediction",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,7 +469,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "costco stock price forecast",
+      "keyword": "houston christian basketball roster",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +478,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nyt connections hints today",
+      "keyword": "houston christian basketball schedule",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +487,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wral weather 7-day forecast",
+      "keyword": "houston christian basketball division",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +496,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "uncle nearest founder arrested",
+      "keyword": "houston christian basketball score",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -451,7 +505,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "uncle nearest fawn weaver",
+      "keyword": "houston christian basketball coaches",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +514,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "uncle nearest premium whiskey",
+      "keyword": "houston christian basketball record",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +523,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "government shutdown december 2026",
+      "keyword": "houston christian basketball gym",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +532,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "government shutdown 2026 odds",
+      "keyword": "pacers game last night",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,7 +541,97 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "pilot near me",
+      "keyword": "washington dc on map",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "washington dc zip code",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "washington dc weather forecast",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "warriors pelicans box score",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "warriors pelicans injury report",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "warriors pelicans last game",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "principal outage r=h www.reddit.com",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "principal financial outage today",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "liam neeson new movie",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "liam neeson net worth",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "jaxon smith njigba",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pilot san francisco",
+      "keyword": "houston christian basketball",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pilot santa rosa",
+      "keyword": "pacers game tonight",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pilot flying j",
+      "keyword": "pacers game today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina football",
+      "keyword": "pacers game schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -532,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina basketball",
+      "keyword": "pacers game score",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +685,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina weather",
+      "keyword": "pacers game tickets",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina map",
+      "keyword": "pacers game tomorrow",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina lottery",
+      "keyword": "pacers game streaming",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +712,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "north carolina panthers",
+      "keyword": "washington dc weather",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +721,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather forecast",
+      "keyword": "washington dc airports",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather today",
+      "keyword": "washington dc zoo",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +739,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather october",
+      "keyword": "washington dc hotels",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +748,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather now",
+      "keyword": "washington dc population",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "boston weather december",
+      "keyword": "warriors - pelicans",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +766,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock price",
+      "keyword": "warriors pelicans prediction",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock dividend",
+      "keyword": "warriors pelicans game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +784,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock checker",
+      "keyword": "warriors pelicans score",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +793,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "costco stock split",
+      "keyword": "warriors pelicans tickets",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +802,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wral weather radar",
+      "keyword": "warriors pelicans highlights",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -667,7 +811,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wral soccer park",
+      "keyword": "principal outage update",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +820,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wral news live",
+      "keyword": "principal outage today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +829,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "uncle nearest whiskey",
+      "keyword": "principal financial outage",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +838,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "uncle nearest founder",
+      "keyword": "principal 401k outage",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +847,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "uncle nearest arrest",
+      "keyword": "principal website outage",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +856,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "uncle nearest ceo",
+      "keyword": "liam neeson movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +865,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "uncle nearest owner",
+      "keyword": "liam neeson wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,7 +874,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "government shutdown 2026",
+      "keyword": "liam neeson age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -739,7 +883,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "government shutdown update",
+      "keyword": "liam neeson height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,43 +892,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "government shutdown odds",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "government shutdown news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "government shutdown kalshi",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "government shutdown chances",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "pilot light",
+      "keyword": "pacers game",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,7 +901,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "pilot whale",
+      "keyword": "washington dc",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,7 +910,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "pilot pens",
+      "keyword": "principal outage",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -811,147 +919,21 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "pilot kakuno",
+      "keyword": "liam neeson",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
       "ranking_probability": 45.4,
       "learning_boost": 0.0,
       "learned_score": 45.4
-    },
-    {
-      "keyword": "pilot meaning",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "north carolina",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "boston weather",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "costco stock",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "costco stockton",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral weather",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral news",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral tv",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral radar",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "wral lottery",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "uncle nearest",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "government shutdown",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "pilot",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
-      "keyword": "wral",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
     }
   ],
   "clusters": [
     {
-      "pillar": "nyt connections hints today word tips",
+      "pillar": "warriors vs pelicans last 5 games",
       "cluster": [
         {
-          "keyword": "nyt connections hints today word tips",
+          "keyword": "warriors vs pelicans last 5 games",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -960,34 +942,79 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "nyt connections hints today mashable dec 6",
+          "keyword": "warriors vs pelicans where to watch",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "nyt connections hints today dec 6",
-          "intent": "informational",
-          "demand": 70.0,
+          "demand": 82.0,
           "competition": 30.0,
-          "ranking_probability": 70.0,
+          "ranking_probability": 78.4,
           "learning_boost": 0.0,
-          "learned_score": 70.0
+          "learned_score": 78.4
         },
         {
-          "keyword": "nyt connections hints today dec 7",
+          "keyword": "warriors vs pelicans last game",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
           "learning_boost": 0.0,
-          "learned_score": 70.0
+          "learned_score": 75.4
         },
         {
-          "keyword": "nyt connections hints today mashable",
+          "keyword": "warriors vs pelicans injury report",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "warriors vs pelicans box score",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "warriors vs pelicans live score",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "warriors vs pelicans prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "warriors vs pelicans odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "warriors vs pelicans live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "warriors pelicans trey murphy trade",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -996,49 +1023,189 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "nyt connections hints today forbes",
+          "keyword": "warriors vs pelicans",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 61.0
         },
         {
-          "keyword": "nyt connections hints today cnet",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today parade",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today sports",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nyt connections hints today",
+          "keyword": "warriors pelicans box score",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
+        },
+        {
+          "keyword": "warriors pelicans injury report",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "warriors pelicans last game",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "warriors - pelicans",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "warriors pelicans prediction",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "warriors pelicans game",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "warriors pelicans score",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "warriors pelicans tickets",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "warriors pelicans highlights",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "nets vs bulls last 10 games",
+      "cluster": [
+        {
+          "keyword": "nets vs bulls last 10 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "nets vs bulls last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "nets vs bulls prediction pickdawgz",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "nets vs bulls last 5",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "nets vs bulls prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "nets vs bulls odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "nets vs bulls tickets",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "nets vs bulls game",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "nets vs bulls 2026",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "nets vs bulls",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
         }
       ]
     },
@@ -1057,114 +1224,10 @@
       ]
     },
     {
-      "pillar": "what is the latest news on the us naval blockade of iran and diplomatic talks",
+      "pillar": "jaxon smith njigba vs cowboys",
       "cluster": [
         {
-          "keyword": "what is the latest news on the us naval blockade of iran and diplomatic talks",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and its economic impact",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and tehran's response",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and trump's upcoming decision",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and its impact on offshore oil reserves",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and recent aerial attacks",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and military threats",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and the strait of hormuz",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the latest news on the us naval blockade of iran and trump's warning",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "what is the price of website development",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "sa vs ban 2nd odi",
-      "cluster": [
-        {
-          "keyword": "sa vs ban 2nd odi",
+          "keyword": "jaxon smith njigba vs cowboys",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1173,7 +1236,102 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "sa vs ban odi",
+          "keyword": "jaxon smith njigba fantasy names",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "jaxon smith njigba stats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba jersey",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba contract",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba college",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba girlfriend",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba draft",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba height",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jaxon smith njigba",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "indiana vs iowa basketball prediction",
+      "cluster": [
+        {
+          "keyword": "indiana vs iowa basketball prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "indiana vs iowa prediction",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1182,7 +1340,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs ban test",
+          "keyword": "indiana vs iowa basketball",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1191,7 +1349,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs bangladesh cricket",
+          "keyword": "indiana vs iowa pickdawgz",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1200,7 +1358,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs bangladesh test",
+          "keyword": "indiana vs iowa odds",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1209,7 +1367,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs ban highlights",
+          "keyword": "indiana vs iowa spread",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1218,7 +1376,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs ban live",
+          "keyword": "indiana vs iowa football",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1227,31 +1385,45 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "sa vs ban",
+          "keyword": "indiana vs iowa 2025",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "indiana vs iowa 2026",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "indiana vs iowa",
           "intent": "informational",
           "demand": 70.0,
           "competition": 60.0,
           "ranking_probability": 61.0,
           "learning_boost": 0.0,
           "learned_score": 61.0
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "what is the price of website development",
+      "cluster": [
         {
-          "keyword": "sa vs bangladesh",
+          "keyword": "what is the price of website development",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
           "learning_boost": 0.0,
-          "learned_score": 61.0
-        },
-        {
-          "keyword": "sa vs bang",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
+          "learned_score": 73.0
         }
       ]
     },
@@ -1288,10 +1460,114 @@
       ]
     },
     {
-      "pillar": "costco stock forecast december 2027",
+      "pillar": "washington dc is in what state",
       "cluster": [
         {
-          "keyword": "costco stock forecast december 2027",
+          "keyword": "washington dc is in what state",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "washington dc on map",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "washington dc zip code",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "washington dc weather forecast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "washington dc weather",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "washington dc airports",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "washington dc zoo",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "washington dc hotels",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "washington dc population",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "washington dc",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "liam neeson and meryl streep movie",
+      "cluster": [
+        {
+          "keyword": "liam neeson and meryl streep movie",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "liam neeson and pamela anderson",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1300,7 +1576,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "costco stock microsoft outage boost",
+          "keyword": "liam neeson movies in order",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1309,7 +1585,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "costco stock price today",
+          "keyword": "liam neeson new movie",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1318,7 +1594,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "costco stock price forecast",
+          "keyword": "liam neeson net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1327,7 +1603,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "costco stock price",
+          "keyword": "liam neeson movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1336,7 +1612,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock dividend",
+          "keyword": "liam neeson wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1345,7 +1621,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock checker",
+          "keyword": "liam neeson age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1354,7 +1630,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock split",
+          "keyword": "liam neeson height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1363,16 +1639,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "costco stock",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "costco stockton",
+          "keyword": "liam neeson",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1383,10 +1650,10 @@
       ]
     },
     {
-      "pillar": "uncle nearest fawn weaver arrested",
+      "pillar": "houston christian basketball high school",
       "cluster": [
         {
-          "keyword": "uncle nearest fawn weaver arrested",
+          "keyword": "houston christian basketball high school",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1395,7 +1662,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "uncle nearest founder arrested",
+          "keyword": "houston christian basketball prediction",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1404,7 +1671,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "uncle nearest fawn weaver",
+          "keyword": "houston christian basketball roster",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1413,7 +1680,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "uncle nearest premium whiskey",
+          "keyword": "houston christian basketball schedule",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1422,66 +1689,66 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "uncle nearest whiskey",
+          "keyword": "houston christian basketball division",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "houston christian basketball score",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "houston christian basketball coaches",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "houston christian basketball record",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "houston christian basketball gym",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "houston christian basketball",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest founder",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest arrest",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest ceo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest owner",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "uncle nearest",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
     {
-      "pillar": "government shutdown december 2026 odds",
+      "pillar": "pacers game where to watch",
       "cluster": [
         {
-          "keyword": "government shutdown december 2026 odds",
+          "keyword": "pacers game where to watch",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1490,7 +1757,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "government shutdown december 2026",
+          "keyword": "pacers game last night",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1499,16 +1766,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "government shutdown 2026 odds",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "government shutdown 2026",
+          "keyword": "pacers game tonight",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1517,7 +1775,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown update",
+          "keyword": "pacers game today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1526,7 +1784,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown odds",
+          "keyword": "pacers game schedule",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1535,7 +1793,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown news",
+          "keyword": "pacers game score",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1544,7 +1802,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown kalshi",
+          "keyword": "pacers game tickets",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1553,7 +1811,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown chances",
+          "keyword": "pacers game tomorrow",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1562,7 +1820,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "government shutdown",
+          "keyword": "pacers game streaming",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "pacers game",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1573,10 +1840,10 @@
       ]
     },
     {
-      "pillar": "north carolina senate race",
+      "pillar": "principal outage r=h www.reddit.com",
       "cluster": [
         {
-          "keyword": "north carolina senate race",
+          "keyword": "principal outage r=h www.reddit.com",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1585,7 +1852,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "north carolina state university",
+          "keyword": "principal financial outage today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1594,16 +1861,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "north carolina election results",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "north carolina football",
+          "keyword": "principal outage update",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1612,7 +1870,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina basketball",
+          "keyword": "principal outage today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1621,7 +1879,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina weather",
+          "keyword": "principal financial outage",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1630,7 +1888,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina map",
+          "keyword": "principal 401k outage",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1639,7 +1897,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina lottery",
+          "keyword": "principal website outage",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1648,307 +1906,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "north carolina panthers",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "north carolina",
+          "keyword": "principal outage",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "boston weather 10 day",
-      "cluster": [
-        {
-          "keyword": "boston weather 10 day",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "boston weather in november",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "boston weather next week",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "boston weather by month",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "boston weather forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "boston weather today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "boston weather october",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "boston weather now",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "boston weather december",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "boston weather",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "wral weather 7-day forecast",
-      "cluster": [
-        {
-          "keyword": "wral weather 7-day forecast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wral weather radar",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "wral soccer park",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "wral news live",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "wral weather",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral news",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral tv",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral radar",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral lottery",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "wral",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "pilot near me",
-      "cluster": [
-        {
-          "keyword": "pilot near me",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pilot san francisco",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pilot santa rosa",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pilot flying j",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pilot light",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot whale",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot pens",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot kakuno",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot meaning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "pilot",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     }
