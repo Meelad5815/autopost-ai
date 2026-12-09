@@ -28,6 +28,15 @@
       "learned_score": 75.4
     },
     {
+      "keyword": "sergei pavlovich vs tallison teixeira",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -146,6 +155,15 @@
     },
     {
       "keyword": "the last of us season 1",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "love island australia season 8 cast",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -298,15 +316,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "love island australia episode 27",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "love island australia episode 25",
       "intent": "informational",
       "demand": 70.0,
@@ -353,6 +362,15 @@
     },
     {
       "keyword": "ca lottery winning numbers",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "ca lottery fantasy 5",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +442,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "sergei pavlovich ufc record",
+      "keyword": "sergei pavlovich last fight",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -577,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ca lottery post",
+      "keyword": "ca lottery scratchers",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ca lottery scratchers",
+      "keyword": "ca lottery post",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +622,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ca lottery app",
+      "keyword": "weather today iowa",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "weather today chicago",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,24 +658,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "weather today chicago",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "weather today houston",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "weather today atlanta",
       "intent": "informational",
       "demand": 58.0,
@@ -658,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "weather today orlando",
+      "keyword": "weather today houston",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,15 +730,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sergei pavlovich weight",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "dafne keen acolyte",
       "intent": "informational",
       "demand": 58.0,
@@ -775,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sports scores current",
+      "keyword": "sports scores today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1069,6 +1069,15 @@
           "learned_score": 75.4
         },
         {
+          "keyword": "sergei pavlovich vs tallison teixeira",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
           "keyword": "sergei pavlovich next fight",
           "intent": "informational",
           "demand": 64.0,
@@ -1078,7 +1087,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sergei pavlovich ufc record",
+          "keyword": "sergei pavlovich last fight",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1124,15 +1133,6 @@
         },
         {
           "keyword": "sergei pavlovich ranking",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sergei pavlovich weight",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1214,16 +1214,16 @@
           "learned_score": 73.0
         },
         {
-          "keyword": "love island australia season 8",
+          "keyword": "love island australia season 8 cast",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 70.0
         },
         {
-          "keyword": "love island australia episode 27",
+          "keyword": "love island australia season 8",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1567,7 +1567,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sports scores current",
+          "keyword": "sports scores today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1694,6 +1694,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "ca lottery fantasy 5",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "ca lottery daily 4",
           "intent": "informational",
           "demand": 64.0,
@@ -1721,15 +1730,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ca lottery post",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "ca lottery scratchers",
           "intent": "informational",
           "demand": 58.0,
@@ -1739,7 +1739,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ca lottery powerball",
+          "keyword": "ca lottery post",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1748,7 +1748,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ca lottery app",
+          "keyword": "ca lottery powerball",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1798,6 +1798,24 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "weather today iowa",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "weather today chicago",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "weather today nyc",
           "intent": "informational",
           "demand": 58.0,
@@ -1816,24 +1834,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "weather today chicago",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "weather today houston",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "weather today atlanta",
           "intent": "informational",
           "demand": 58.0,
@@ -1843,7 +1843,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "weather today orlando",
+          "keyword": "weather today houston",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
