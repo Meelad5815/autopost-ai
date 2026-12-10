@@ -55,6 +55,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "horoscope today christopher renstrom",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "tornado warning vs watch",
       "intent": "informational",
       "demand": 76.0,
@@ -116,6 +125,24 @@
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
+    },
+    {
+      "keyword": "tornado warning rock hill sc",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "sarasota weather tornado warning",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
     },
     {
       "keyword": "sarasota weather in december",
@@ -307,16 +334,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "linda beall hot springs",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "tornado warning pasco county",
+      "keyword": "linda beall husband age",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -334,7 +352,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tornado warning right now",
+      "keyword": "tornado warning charlotte nc",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,7 +361,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tornado warning live map",
+      "keyword": "tornado warning pasco county",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -380,15 +398,6 @@
     },
     {
       "keyword": "sarasota weather tomorrow",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sarasota weather hourly",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -451,15 +460,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "horoscope today leo",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "horoscope today aries",
       "intent": "informational",
       "demand": 58.0,
@@ -469,7 +469,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "horoscope today aquarius",
+      "keyword": "horoscope today leo",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tampa weather forecast",
+      "keyword": "tampa weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tampa weather radar",
+      "keyword": "tampa weather forecast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "dc weather forecast",
+      "keyword": "dc weather hourly",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,6 +694,24 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "tornado warning iowa",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "tornado warning missouri",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "tornado warning tampa",
       "intent": "informational",
       "demand": 58.0,
@@ -704,24 +722,6 @@
     },
     {
       "keyword": "tornado warning florida",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warning pasco",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warnings today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1117,6 +1117,101 @@
       ]
     },
     {
+      "pillar": "horoscope today christopher renstrom",
+      "cluster": [
+        {
+          "keyword": "horoscope today christopher renstrom",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "horoscope today scorpio",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today libra",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today cancer",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today taurus",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today virgo",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today gemini",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today aries",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today leo",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "tornado warning vs watch",
       "cluster": [
         {
@@ -1129,13 +1224,13 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "tornado warning pasco county",
+          "keyword": "tornado warning rock hill sc",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
         {
           "keyword": "tornado warning near me",
@@ -1147,7 +1242,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "tornado warning right now",
+          "keyword": "tornado warning charlotte nc",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1156,13 +1251,31 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "tornado warning live map",
+          "keyword": "tornado warning pasco county",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning iowa",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "tornado warning missouri",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         },
         {
           "keyword": "tornado warning tampa",
@@ -1175,24 +1288,6 @@
         },
         {
           "keyword": "tornado warning florida",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warning pasco",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warnings today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1269,7 +1364,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "dc weather forecast",
+          "keyword": "dc weather hourly",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1346,7 +1441,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "linda beall hot springs",
+          "keyword": "linda beall husband age",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1402,8 +1497,17 @@
       ]
     },
     {
-      "pillar": "sarasota weather in december",
+      "pillar": "sarasota weather tornado warning",
       "cluster": [
+        {
+          "keyword": "sarasota weather tornado warning",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "sarasota weather in december",
           "intent": "informational",
@@ -1477,15 +1581,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sarasota weather hourly",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "sarasota weather",
           "intent": "informational",
           "demand": 52.0,
@@ -1536,7 +1631,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "tampa weather forecast",
+          "keyword": "tampa weather radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1545,7 +1640,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tampa weather radar",
+          "keyword": "tampa weather forecast",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1683,101 +1778,6 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "horoscope today scorpio",
-      "cluster": [
-        {
-          "keyword": "horoscope today scorpio",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today libra",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today cancer",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today taurus",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today virgo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today gemini",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today leo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today aries",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today aquarius",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
