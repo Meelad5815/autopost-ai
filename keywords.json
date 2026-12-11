@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "ark dragontopia release date and time",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -35,6 +26,15 @@
       "ranking_probability": 76.0,
       "learning_boost": 0.0,
       "learned_score": 76.0
+    },
+    {
+      "keyword": "ark dragontopia map release time",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
     },
     {
       "keyword": "ark dragontopia map release date",
@@ -136,7 +136,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "will reichard points this season",
+      "keyword": "eli raridon or hunter henry",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -217,6 +217,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "andy borregales longest field goal",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "ark dragontopia map",
       "intent": "informational",
       "demand": 70.0,
@@ -244,7 +253,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "ark dragontopia dragons",
+      "keyword": "ark dragontopia trailer",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -253,7 +262,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "netherrealm studios new game",
+      "keyword": "netherrealm studios injustice 3",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -262,7 +271,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "eli raridon high school",
+      "keyword": "netherrealm studios next game",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -271,7 +280,52 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mn timberwolves schedule 2026",
+      "keyword": "eli raridon playing today",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "eli raridon playing tonight",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "eli raridon week 14",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "eli raridon snap count",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "mn timberwolves injury report",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "mn timberwolves tv schedule",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -316,7 +370,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "avengers doomsday cast beast",
+      "keyword": "avengers doomsday cast announcement",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +379,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "avengers doomsday cast announcement",
+      "keyword": "avengers doomsday cast beast",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,6 +415,24 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "kristen bell dax shepard",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "kristen bell nbc show",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "kristen bell net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -380,6 +452,15 @@
     },
     {
       "keyword": "netherrealm studios games",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "netherrealm studios jobs",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -415,25 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "netherrealm studios jobs",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "netherrealm studios address",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "netherrealm studios internship",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,6 +523,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "will reichard salary",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "will reichard jersey",
       "intent": "informational",
       "demand": 58.0,
@@ -478,7 +550,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "will reichard salary",
+      "keyword": "will reichard college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "will reichard meme",
+      "keyword": "will reichard fantasy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "will reichard age",
+      "keyword": "will reichard meme",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,15 +595,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "eli raridon wife",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "eli raridon fantasy",
       "intent": "informational",
       "demand": 58.0,
@@ -541,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "eli raridon contract",
+      "keyword": "eli raridon injury",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "eli raridon baby",
+      "keyword": "mn timberwolves score",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,16 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "eli raridon college",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "eli raridon draft",
+      "keyword": "mn timberwolves schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mn timberwolves score",
+      "keyword": "mn timberwolves tickets",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,34 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mn timberwolves tickets",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mn timberwolves jersey",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mn timberwolves standings",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mn timberwolves record",
+      "keyword": "mn timberwolves tv",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,6 +721,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "charles bassey warriors",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "charles bassey hair",
       "intent": "informational",
       "demand": 58.0,
@@ -704,15 +740,6 @@
     },
     {
       "keyword": "charles bassey college",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "charles bassey warriors",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,16 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "andy borregales' wife",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "andy borregales contract",
+      "keyword": "andy borregales wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,7 +793,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "andy borregales brother",
+      "keyword": "andy borregales contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -793,7 +811,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "andy borregales fantasy",
+      "keyword": "andy borregales brother",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -829,15 +847,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell movies",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "kristen bell height",
       "intent": "informational",
       "demand": 58.0,
@@ -847,25 +856,16 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "kristen bell movies",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "kristen bell kids",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kristen bell tattoos",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kristen bell show",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -939,16 +939,238 @@
   ],
   "clusters": [
     {
-      "pillar": "ark dragontopia release date and time",
+      "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
         {
-          "keyword": "ark dragontopia release date and time",
+          "keyword": "how much does it cost to build a wordpress website",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        },
+        {
+          "keyword": "how many awards did persona 5 win",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        }
+      ]
+    },
+    {
+      "pillar": "will persona 6 be at the game awards",
+      "cluster": [
+        {
+          "keyword": "will persona 6 be at the game awards",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        },
+        {
+          "keyword": "will reichard stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard wife",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard salary",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard jersey",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard college",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard vikings",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard fantasy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard meme",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "will reichard",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "kristen bell do you want to build a snowman lyrics",
+      "cluster": [
+        {
+          "keyword": "kristen bell do you want to build a snowman lyrics",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        },
+        {
+          "keyword": "kristen bell dax shepard",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kristen bell nbc show",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kristen bell net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kristen bell husband",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kristen bell age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kristen bell height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kristen bell movies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kristen bell kids",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kristen bell",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "ark dragontopia map release time",
+      "cluster": [
+        {
+          "keyword": "ark dragontopia map release time",
           "intent": "informational",
           "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
           "learning_boost": 0.0,
-          "learned_score": 78.4
+          "learned_score": 75.4
         },
         {
           "keyword": "ark dragontopia map release date",
@@ -1014,7 +1236,7 @@
           "learned_score": 61.0
         },
         {
-          "keyword": "ark dragontopia dragons",
+          "keyword": "ark dragontopia trailer",
           "intent": "informational",
           "demand": 70.0,
           "competition": 60.0,
@@ -1030,228 +1252,6 @@
           "ranking_probability": 53.8,
           "learning_boost": 0.0,
           "learned_score": 53.8
-        }
-      ]
-    },
-    {
-      "pillar": "how much does it cost to build a wordpress website",
-      "cluster": [
-        {
-          "keyword": "how much does it cost to build a wordpress website",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "how many awards did persona 5 win",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "will persona 6 be at the game awards",
-      "cluster": [
-        {
-          "keyword": "will persona 6 be at the game awards",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "will reichard points this season",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "will reichard stats",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard jersey",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard contract",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard salary",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard vikings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard meme",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "will reichard",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "kristen bell do you want to build a snowman lyrics",
-      "cluster": [
-        {
-          "keyword": "kristen bell do you want to build a snowman lyrics",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "kristen bell net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kristen bell husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell kids",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell tattoos",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell show",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
@@ -1314,7 +1314,16 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "netherrealm studios new game",
+          "keyword": "netherrealm studios injustice 3",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "netherrealm studios next game",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1324,6 +1333,15 @@
         },
         {
           "keyword": "netherrealm studios games",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "netherrealm studios jobs",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1359,25 +1377,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "netherrealm studios jobs",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "netherrealm studios address",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "netherrealm studios internship",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1411,6 +1411,101 @@
       ]
     },
     {
+      "pillar": "eli raridon or hunter henry",
+      "cluster": [
+        {
+          "keyword": "eli raridon or hunter henry",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "eli raridon playing today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "eli raridon playing tonight",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "eli raridon week 14",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "eli raridon snap count",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "eli raridon stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "eli raridon fantasy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "eli raridon injury",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "eli raridon son",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "eli raridon",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "mn timberwolves injury report today",
       "cluster": [
         {
@@ -1423,7 +1518,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "mn timberwolves schedule 2026",
+          "keyword": "mn timberwolves injury report",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1432,13 +1527,13 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mn timberwolves news",
+          "keyword": "mn timberwolves tv schedule",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 59.8
         },
         {
           "keyword": "mn timberwolves score",
@@ -1450,7 +1545,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mn timberwolves roster",
+          "keyword": "mn timberwolves schedule",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mn timberwolves news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1468,7 +1572,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mn timberwolves jersey",
+          "keyword": "mn timberwolves roster",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1477,16 +1581,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mn timberwolves standings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mn timberwolves record",
+          "keyword": "mn timberwolves tv",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1572,7 +1667,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "avengers doomsday cast beast",
+          "keyword": "avengers doomsday cast announcement",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1581,7 +1676,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "avengers doomsday cast announcement",
+          "keyword": "avengers doomsday cast beast",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1660,103 +1755,17 @@
       ]
     },
     {
-      "pillar": "eli raridon high school",
+      "pillar": "andy borregales longest field goal",
       "cluster": [
         {
-          "keyword": "eli raridon high school",
+          "keyword": "andy borregales longest field goal",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
-        {
-          "keyword": "eli raridon stats",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon fantasy",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon contract",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon son",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon baby",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon college",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon draft",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "eli raridon",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "andy borregales number change",
-      "cluster": [
         {
           "keyword": "andy borregales number change",
           "intent": "informational",
@@ -1776,16 +1785,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "andy borregales' wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "andy borregales contract",
+          "keyword": "andy borregales wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1803,7 +1803,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "andy borregales brother",
+          "keyword": "andy borregales contract",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1821,7 +1821,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "andy borregales fantasy",
+          "keyword": "andy borregales brother",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1889,6 +1889,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "charles bassey warriors",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "charles bassey hair",
           "intent": "informational",
           "demand": 58.0,
@@ -1899,15 +1908,6 @@
         },
         {
           "keyword": "charles bassey college",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "charles bassey warriors",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
