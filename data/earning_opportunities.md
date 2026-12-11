@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-10T22:44:42.577044+00:00
+Generated: 2026-12-11T15:06:00.200428+00:00
 
 ## 1. Freelance Platforms Like Fiverr: 8 Alternatives - Shopify
 - Score: **18**
@@ -44,41 +44,41 @@ Generated: 2026-12-10T22:44:42.577044+00:00
 - Published: Wed, 14 Oct 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2c3QxNUpoVUc4Mi1yd0ZlcEQwZTlSSlkxRlczN0dYdUEyMGRmMEhQanRTTS1NNnJmd3lsYmJtQ0JIeENQbWpwZXpnRGVkNk45UkxlMlByeWZXQ2x0YTE5czRGbGFHWl83?oc=5
 
-## 8. 9 Best Online Jobs College Students Can Do To Earn Money in 2022 - TechJuice
+## 8. Meet Harsha Chathuranga - CanvasRebel Magazine
+- Score: **14**
+- Source: CanvasRebel Magazine
+- Published: Wed, 11 Nov 2026 03:15:58 GMT
+- URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WN2tmZ3R6RDhkZzU1cWRIVjhxZWFfM09xWkpJNEJUcmJtSnRpcndYblZWVmduWG9xemlKWF9FTTBIT2w3WW1uWHZpWE9VWmphNGdaT04wVm1YdUpxMms0?oc=5
+
+## 9. 9 Best Online Jobs College Students Can Do To Earn Money in 2022 - TechJuice
 - Score: **14**
 - Source: TechJuice
 - Published: Wed, 10 Aug 2022 08:12:51 GMT
 - URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3pENUVzc2xZeHhGeThQU1ZXeGM5VkhvdmdqYnVKM1JQRWI2NnFFWE1IVERfU3pLZF9uSVpXZnBlSkNRQXo4VzJjeElMRWRQRFNkNGdLU0VTRmFVSkpoMEl2T1labkVrX2hNZ3JBOEk5dmhHZlM1YUc4dzJweDJqTzFIOHBFcGhJZGp6Q01qNU9GT2RU?oc=5
 
-## 9. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
+## 10. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Wed, 09 Nov 2016 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE13MF9YUkdlcG1VN3hRa2F6ZFdVc0xXVjVhLVM3aFhza3dqdzZlT01CdmI4Rm04ZUM3U3ZNOHBpZ2hacVkxQjVXQjFIZFFWSmg1WlQxZEZLVEpHNm9uV2c?oc=5
 
-## 10. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
+## 11. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 04 Mar 2026 13:24:42 GMT
 - URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUdydUF3YkRoMDYybUdQa1BRM2FnOWl4eDRvbXdzelFUSkJ2bmREVjRtOVBjeHl1YnZkbXZHM29uMlVnQkRFOGdZeE8xcUozcDRsenk3eXExVDFabHFYWEZnVEFIZzhqbWtHZGpWbTZBdnIwQWZoX3FsaS1aQVRLNlpOUXNmVkpRSFRGalpPb1FRQnJoNE9YRzh5dmdlRllXSkVKN3VMMnFSeWV1OXBmdVh3R2FwV0du?oc=5
 
-## 11. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
+## 12. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 03 Apr 2024 14:45:32 GMT
 - URL: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXBqTGRyQ2tWeDRfQkg3VUw3RDBYSmNTcEV1eFd0NUtXQkJZNUJ4dUVvTUluWVlTSWdMbXRmSHltSlA1Vm0zdnZLVkxlTF8zUnFpWXNoMkhyUUpCRHFzSzlsZkV1YmR1OHRzMGg5VjdrS1RLTktlQTFJaHNIenFNenZJSUpfakNtaWxpQ0Z2S3BuTTk3TGJxelQ4blEwX3UtV2hFQXpxWUZ6Qi16dVNqdE1jVHF0VkoyX05Ha0ppVXF0eXliWkNUZA?oc=5
 
-## 12. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
+## 13. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
 - Score: **14**
 - Source: ProPakistani
 - Published: Tue, 29 Dec 2015 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzF0Y3hSZnBNVWw0T2t2U3B5Ukx1MmFxRm5Fbk1zc2FZT1RNaWhzU3Y2WnBTWDNqdTR1b095UmhpUGI2YjBEd3kwYkVtd3VlVGJ2R1Y4US11RnlVYTF6bTlGaGp6VUQtekQycnlxQjg0THZVcWZhX2NDM0FQdVBmOU9IS2hMU3RMV0FydDZJREZoSWstUXNIVXdRckJvR1ptTHhRTzdURllGdS1iSEtkc053Qk_SAboBQVVfeXFMTjZsZDRxQ0VIeUVFVHNRQmx6cVoxSkhwZ0xWcEVRV3gwUWVPSnZ1dVdsTUZoZnd1c0ZIZzhzUTRKVHNvcE1nbzFIaWtKa0NmN2tMTk5ZRUUyOFhqYUpqSzRZSkRWbjR0YnB3cW1yTGlCVm9rYl9mY25QZTl0Mnk4Z1ZPM1pmTTF2aE9XeHRqdFlBREU1V0VGNVhoN3M4NnVIQm4tR2lpUXlHcURLX05SQVJXNE5oWnRQYUR3?oc=5
-
-## 13. GoDaddy Is Offering Leads To Freelancers And Agencies - Search Engine Journal
-- Score: **14**
-- Source: Search Engine Journal
-- Published: Tue, 29 Apr 2025 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkkzY2ZsaGJYdmFzck0tVGhBaklBdEVQOWtFaEM1VWNvSXdBWkRiMFN1d1VJcllMaW82M1hvaDR1QzFHMVo5cXFXUTVGTi15NzZFTVJ4U3BpQXJvbjI4Si1sTW5TMS1pdkVvZWlNSjBiODFhQkhkbWtBUE41ZXNIWnNR?oc=5
 
 ## 14. Toptal Review: Is It Worth Paying More Than Upwork and Fiverr? - Themeisle
 - Score: **14**
@@ -92,11 +92,11 @@ Generated: 2026-12-10T22:44:42.577044+00:00
 - Published: Tue, 23 Jun 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFBGMGhlU1lVQmxMcVZYbFJ2ckFiX1NBdHAteDdfVjA5UDBlNjRBejhZNHNlSi1YYzU1TTZrbUR4c1pET2dWVGJQeVdzQlFqdzZDLTZLeGFrMEl1UktmOXd0Nm5TdHZBZGoydkc0QUx6eTdwWEpDMmUwZ2pHNmJ5UjVXNXBfNk54Zmd1MEg3dnZnRHYwMzg4UUVwd3VfWFBjN2tsREVQZ19qTFlZ?oc=5
 
-## 16. AI Displaces Freelancers: WordPress and PHP Jobs Drop by Nearly 60% - hi-Tech.ua
+## 16. Online Courses and Resources where Anyone can Learn to Code - Designmodo
 - Score: **14**
-- Source: hi-Tech.ua
-- Published: Tue, 20 Oct 2026 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2M5NFFhdW9kWEhjdmQwaFBrS2RWejBCd0FybVo0Z2E5S0k0TWtqTTFMSHR0UnJ1U29udEhCd1dpVHBvRFlqcWlfNzV0SzFpZC1seUlfWFgwUG5sUWRwNEFHMmRCYWJyck1yQTJ2OHFsUFlyNUtqOVMyWThCU1c4eUxUd21xcURVRGp0SEpzNlNOZw?oc=5
+- Source: Designmodo
+- Published: Tue, 21 Jul 2026 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JYXBBTWNBUmRxX0xlUTZvakMxaHRqVEJoSEhrbFpWV0Z6M2dfZ1FTcmxpZVJUeWFkaVNLM3lrWDA0YUpOWi16Z2ZncUxZNHFqaVRMWmtB?oc=5
 
 ## 17. 25 web developer portfolio examples for your inspiration - Hostinger
 - Score: **14**
@@ -176,8 +176,8 @@ Generated: 2026-12-10T22:44:42.577044+00:00
 - Published: Thu, 09 Jul 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTE16ck1GZHFNY24yVjNZYVpqVDJOXzFJdmI5VWllU1M2VUdDcHM5MTkxU2VtLWVlbDI5cnoyOEgzWHN1YmVkOVZUTUNYaUU4WUo4RlBZZ1BvSWLSAWhBVV95cUxPY2tqdlg1bTRGN3hCSF9LcVAxQXlhS2kzQ0ZuZDNIYUFTT1hDZ2daZE5BZXZEZmFCQllHdlZwcEl3V3F1T0ZBcl92WXUyN1ZjNHZvR3lodXA4c3AzMzlaMG1XRUVEbzZ6bA?oc=5
 
-## 30. A Sourcing Scavenger Hunt for Freelance and Contract Workers - ere.net
+## 30. 110 essential resources for creative freelancers and small business owners in 2019 - Creative Boom
 - Score: **14**
-- Source: ere.net
-- Published: Thu, 09 Aug 2018 07:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxQZUkwSm5TSkhkc0FKVFZqdGp3aHVwN3kyZUVjcmJILXp6akhpeWZiNVktYklESW1YaW0tS3FxQlBIcVB3UzFkSGxHTnVYUVRmZ2VSZ0N0dWtQR3djUmZBYXhfWHp0MlNia3ZlMHJwcnpfU0Z5eC0zQnBuenBxa1JlUkZ1c2ljN3MybU1ITUk0eG96ZTA?oc=5
+- Source: Creative Boom
+- Published: Thu, 04 Jul 2019 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUt5bTEzNWs4QnI3NUY0dlhYODM1T21nRjFLYlRzTHp4SGRXLU91NmFVaTJIaXVpaWJyTEU3alVzelJ0dkZPMkFJZHZvWnhVQkp6WmU2MlEybjFwbzIzVHpVWXo3bFdXazk5bjU2bFVLQVZGUzdoWXVrb0VPYUZyQVQxbzZJZnhPUEg1SVhqWC1ZN1hrUnN1V0VMV2pnQ3dYVzZtWlZxWkRnOHNfU0E?oc=5
