@@ -46,7 +46,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "klystron 9 radar pinellas county today",
+      "keyword": "tornado warning near rock hill sc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -55,13 +55,13 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "horoscope today christopher renstrom",
+      "keyword": "tornado warning near fort mill sc",
       "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
       "learning_boost": 0.0,
-      "learned_score": 68.2
+      "learned_score": 70.0
     },
     {
       "keyword": "tornado warning vs watch",
@@ -100,15 +100,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "klystron 9 radar citrus county",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "dc weather 30 day forecast",
       "intent": "informational",
       "demand": 70.0,
@@ -127,13 +118,31 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "tornado warning rock hill sc",
+      "keyword": "linda beall who is she",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
+    },
+    {
+      "keyword": "tornado warning west des moines",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "sarasota weather in january",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
     },
     {
       "keyword": "sarasota weather tornado warning",
@@ -154,25 +163,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "sarasota weather 10 day",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "sarasota weather in january",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "sarasota weather by month",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "sarasota weather in november",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "sarasota weather in february",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -199,6 +208,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "klystron 9 tropical weather",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "klystron 9 radar tampa",
       "intent": "informational",
       "demand": 64.0,
@@ -217,7 +235,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tampa weather this weekend",
+      "keyword": "tampa weather in december",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "tampa weather in january",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -235,7 +262,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tampa weather in december",
+      "keyword": "tampa weather this weekend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -244,7 +271,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tampa weather in january",
+      "keyword": "tampa weather in november",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "tampa weather in february",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -280,7 +316,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "dc weather this week",
+      "keyword": "dc weather in november",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "dc weather in october",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "dc weather in december",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -298,25 +352,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "espncricinfo com live cricket",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "linda beall missing reddit",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "linda beall missing husband",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -334,7 +370,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "linda beall husband age",
+      "keyword": "tornado warning des moines",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,7 +397,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "tornado warning pasco county",
+      "keyword": "tornado warning right now",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -370,13 +406,13 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "sarasota weather radar",
+      "keyword": "tornado warning fort mill",
       "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
       "learning_boost": 0.0,
-      "learned_score": 52.6
+      "learned_score": 59.8
     },
     {
       "keyword": "sarasota weather forecast",
@@ -388,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sarasota weather today",
+      "keyword": "sarasota weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -397,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sarasota weather tomorrow",
+      "keyword": "sarasota weather today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,6 +478,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "horoscope today pisces",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "horoscope today virgo",
       "intent": "informational",
       "demand": 58.0,
@@ -451,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "horoscope today gemini",
+      "keyword": "horoscope today sagittarius",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "horoscope today leo",
+      "keyword": "horoscope today aquarius",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,6 +541,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "jessica biel husband",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "jessica biel age",
       "intent": "informational",
       "demand": 58.0,
@@ -505,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jessica biel husband",
+      "keyword": "jessica biel married",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jessica biel height",
+      "keyword": "klystron 9 weather",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,15 +595,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "klystron 9 weather",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "klystron 9 tampa",
       "intent": "informational",
       "demand": 58.0,
@@ -559,16 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tampa weather radar",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tampa weather forecast",
+      "keyword": "klystron 9 tropical",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tampa weather tomorrow",
+      "keyword": "tampa weather forecast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tampa weather hourly",
+      "keyword": "tampa weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,25 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "dc weather hourly",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "dc weather tomorrow",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "dc weather radar",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "linda beall missing",
+      "keyword": "espncricinfo today match",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,43 +703,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "linda beall missing",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "linda beall found",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "linda beall arkansas",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warning iowa",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warning missouri",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warning tampa",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tornado warning florida",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -784,15 +784,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "espncricinfo cricket",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "espncricinfo scorecard",
       "intent": "informational",
       "demand": 52.0,
@@ -820,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "espncricinfo score",
+      "keyword": "espncricinfo ipl",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -829,7 +820,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "espncricinfo ipl",
+      "keyword": "espncricinfo npl",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "espncricinfo live",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -975,15 +975,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jessica biel age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "jessica biel husband",
           "intent": "informational",
           "demand": 58.0,
@@ -993,7 +984,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jessica biel young",
+          "keyword": "jessica biel age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1002,7 +993,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jessica biel height",
+          "keyword": "jessica biel married",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "jessica biel young",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1022,10 +1022,10 @@
       ]
     },
     {
-      "pillar": "klystron 9 radar pinellas county today",
+      "pillar": "tornado warning near rock hill sc",
       "cluster": [
         {
-          "keyword": "klystron 9 radar pinellas county today",
+          "keyword": "tornado warning near rock hill sc",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1033,6 +1033,92 @@
           "learning_boost": 0.0,
           "learned_score": 70.0
         },
+        {
+          "keyword": "tornado warning near fort mill sc",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "tornado warning vs watch",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "tornado warning west des moines",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "tornado warning des moines",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning near me",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning charlotte nc",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning right now",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning fort mill",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tornado warning",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "klystron 9 county by county",
+      "cluster": [
         {
           "keyword": "klystron 9 county by county",
           "intent": "informational",
@@ -1043,16 +1129,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "klystron 9 radar citrus county",
+          "keyword": "klystron 9 weather radar",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 59.8
         },
         {
-          "keyword": "klystron 9 weather radar",
+          "keyword": "klystron 9 tropical weather",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1079,7 +1165,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "klystron 9 radar",
+          "keyword": "klystron 9 weather",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1088,7 +1174,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "klystron 9 weather",
+          "keyword": "klystron 9 radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1106,197 +1192,16 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "klystron 9 tropical",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "klystron 9",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "horoscope today christopher renstrom",
-      "cluster": [
-        {
-          "keyword": "horoscope today christopher renstrom",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "horoscope today scorpio",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today libra",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today cancer",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today taurus",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today virgo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today gemini",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today aries",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today leo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "horoscope today",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "tornado warning vs watch",
-      "cluster": [
-        {
-          "keyword": "tornado warning vs watch",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "tornado warning rock hill sc",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "tornado warning near me",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "tornado warning charlotte nc",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "tornado warning pasco county",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "tornado warning iowa",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warning missouri",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warning tampa",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warning florida",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tornado warning",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1346,7 +1251,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "dc weather this week",
+          "keyword": "dc weather in november",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dc weather in october",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dc weather in december",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1364,25 +1287,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "dc weather hourly",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "dc weather tomorrow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "dc weather radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1414,16 +1319,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "linda beall missing reddit",
+          "keyword": "linda beall who is she",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
         {
-          "keyword": "linda beall missing husband",
+          "keyword": "linda beall missing reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1441,13 +1346,22 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "linda beall husband age",
+          "keyword": "linda beall husband",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "linda beall update",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         },
         {
           "keyword": "linda beall missing",
@@ -1459,16 +1373,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "linda beall husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "linda beall update",
+          "keyword": "linda beall found",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1497,8 +1402,17 @@
       ]
     },
     {
-      "pillar": "sarasota weather tornado warning",
+      "pillar": "sarasota weather in january",
       "cluster": [
+        {
+          "keyword": "sarasota weather in january",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "sarasota weather tornado warning",
           "intent": "informational",
@@ -1518,24 +1432,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sarasota weather 10 day",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "sarasota weather in january",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "sarasota weather by month",
           "intent": "informational",
           "demand": 64.0,
@@ -1545,13 +1441,22 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sarasota weather radar",
+          "keyword": "sarasota weather in november",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "sarasota weather in february",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "sarasota weather forecast",
@@ -1563,7 +1468,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sarasota weather today",
+          "keyword": "sarasota weather radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1572,7 +1477,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sarasota weather tomorrow",
+          "keyword": "sarasota weather today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1592,26 +1497,8 @@
       ]
     },
     {
-      "pillar": "tampa weather this weekend",
+      "pillar": "tampa weather in december",
       "cluster": [
-        {
-          "keyword": "tampa weather this weekend",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "tampa weather 10 day",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
         {
           "keyword": "tampa weather in december",
           "intent": "informational",
@@ -1631,7 +1518,43 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "tampa weather radar",
+          "keyword": "tampa weather 10 day",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tampa weather this weekend",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tampa weather in november",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tampa weather in february",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "tampa weather today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1649,25 +1572,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tampa weather today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tampa weather tomorrow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tampa weather hourly",
+          "keyword": "tampa weather radar",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1699,15 +1604,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "espncricinfo com live cricket",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "espncricinfo live score",
           "intent": "informational",
           "demand": 58.0,
@@ -1717,13 +1613,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "espncricinfo cricket",
+          "keyword": "espncricinfo today match",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
           "keyword": "espncricinfo scorecard",
@@ -1753,7 +1649,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "espncricinfo score",
+          "keyword": "espncricinfo ipl",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1762,7 +1658,16 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "espncricinfo ipl",
+          "keyword": "espncricinfo npl",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "espncricinfo live",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1778,6 +1683,101 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "horoscope today scorpio",
+      "cluster": [
+        {
+          "keyword": "horoscope today scorpio",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today libra",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today cancer",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today taurus",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today pisces",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today virgo",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today sagittarius",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today aries",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today aquarius",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "horoscope today",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
