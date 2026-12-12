@@ -10,15 +10,6 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "gotye somebody that i used to know lyrics",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
-      "learning_boost": 0.0,
-      "learned_score": 76.0
-    },
-    {
       "keyword": "how did travis kelce react to taylor swift's star-studded suite crew at the chiefs game",
       "intent": "informational",
       "demand": 70.0,
@@ -82,6 +73,24 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "john david baker leaving ole miss",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "john david baker going to baylor",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "john david baker salary ole miss",
       "intent": "informational",
       "demand": 70.0,
@@ -136,15 +145,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "john david baker to baylor",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "john david baker ole miss",
       "intent": "informational",
       "demand": 70.0,
@@ -155,15 +155,6 @@
     },
     {
       "keyword": "john david baker coaching history",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "john david baker coaching career",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -190,6 +181,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "fifa world cup draw women",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "fifa world cup draw live",
       "intent": "informational",
       "demand": 70.0,
@@ -208,7 +208,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "fifa world cup draw women",
+      "keyword": "fifa world cup draw results",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,15 +244,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "fifa world cup drawing easy",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "udinese vs frosinone",
       "intent": "informational",
       "demand": 70.0,
@@ -280,6 +271,33 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "milwaukee islamic dawah center",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "john david baker baylor",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "john david baker coach",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "john david baker salary",
       "intent": "informational",
       "demand": 64.0,
@@ -298,25 +316,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "john david baker wife",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "john david baker family",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "udinese frosinone 1 0",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "deloitte us payroll breach",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -379,6 +388,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "milwaukee shooting today",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "milwaukee heated jacket",
       "intent": "informational",
       "demand": 58.0,
@@ -388,25 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "milwaukee brewers players",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "milwaukee bucks players",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "milwaukee frozen custard",
+      "keyword": "milwaukee islamic center",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,16 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "measles in virginia",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "measles cases virginia",
+      "keyword": "measles outbreak pa",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,6 +496,24 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "gotye sue doechii",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "gotye suing doechii",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "gotye net worth",
       "intent": "informational",
       "demand": 58.0,
@@ -514,16 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "gotye and kimbra",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "deloitte alexandria va",
+      "keyword": "deloitte cyber attack",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,16 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "inheritance tax maryland",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "inheritance tax virginia",
+      "keyword": "inheritance tax pa",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +559,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "inheritance tax federal",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "naval blockade",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "milwaukee shooting",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -595,16 +604,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "milwaukee packout",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "milwaukee wisconsin",
+      "keyword": "milwaukee news",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -622,7 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "measles outbreak",
+      "keyword": "measles rash",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -631,7 +631,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "measles rash",
+      "keyword": "measles outbreak",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -649,7 +649,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "measles maryland",
+      "keyword": "measles wisconsin",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "measles indiana",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -667,15 +676,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye songs",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "gotye doechii",
       "intent": "informational",
       "demand": 52.0,
@@ -685,7 +685,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye somebody",
+      "keyword": "gotye suing",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -694,7 +694,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye now",
+      "keyword": "gotye sues",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -703,7 +703,25 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye wife",
+      "keyword": "gotye lawsuit",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "gotye anxiety",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "deloitte hacked",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -721,7 +739,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "deloitte hack",
+      "keyword": "deloitte texas",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "deloitte california",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,34 +766,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "deloitte rosslyn",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "deloitte jobs",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "deloitte washington",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "deloitte cyber",
+      "keyword": "deloitte university",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,7 +793,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inheritance movie",
+      "keyword": "inheritance meaning",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inheritance meaning",
+      "keyword": "inheritance movie",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -886,101 +886,6 @@
           "ranking_probability": 76.0,
           "learning_boost": 0.0,
           "learned_score": 76.0
-        }
-      ]
-    },
-    {
-      "pillar": "gotye somebody that i used to know lyrics",
-      "cluster": [
-        {
-          "keyword": "gotye somebody that i used to know lyrics",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
-          "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "gotye somebody that i used to know",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "gotye net worth",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "gotye and kimbra",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "gotye songs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye doechii",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye somebody",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye now",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye wife",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     },
@@ -1085,6 +990,101 @@
       ]
     },
     {
+      "pillar": "gotye somebody that i used to know",
+      "cluster": [
+        {
+          "keyword": "gotye somebody that i used to know",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "gotye sue doechii",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "gotye suing doechii",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "gotye net worth",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "gotye doechii",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "gotye suing",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "gotye sues",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "gotye lawsuit",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "gotye anxiety",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "gotye",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
       "pillar": "fifa world cup drawing easy for kids",
       "cluster": [
         {
@@ -1098,6 +1098,15 @@
         },
         {
           "keyword": "fifa world cup draw 2027",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "fifa world cup draw women",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1124,7 +1133,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "fifa world cup draw women",
+          "keyword": "fifa world cup draw results",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1152,15 +1161,6 @@
         },
         {
           "keyword": "fifa world cup draw 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "fifa world cup drawing easy",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1212,10 +1212,10 @@
       ]
     },
     {
-      "pillar": "john david baker salary ole miss",
+      "pillar": "john david baker leaving ole miss",
       "cluster": [
         {
-          "keyword": "john david baker salary ole miss",
+          "keyword": "john david baker leaving ole miss",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1224,13 +1224,22 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "john david baker to baylor",
+          "keyword": "john david baker going to baylor",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "john david baker salary ole miss",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
         },
         {
           "keyword": "john david baker ole miss",
@@ -1251,13 +1260,22 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "john david baker coaching career",
+          "keyword": "john david baker baylor",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "john david baker coach",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "john david baker salary",
@@ -1270,24 +1288,6 @@
         },
         {
           "keyword": "john david baker age",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "john david baker wife",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "john david baker family",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1414,16 +1414,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "inheritance tax maryland",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "inheritance tax virginia",
+          "keyword": "inheritance tax pa",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1433,6 +1424,15 @@
         },
         {
           "keyword": "inheritance games series",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "inheritance tax federal",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1459,7 +1459,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inheritance movie",
+          "keyword": "inheritance meaning",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1468,7 +1468,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inheritance meaning",
+          "keyword": "inheritance movie",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1497,8 +1497,17 @@
       ]
     },
     {
-      "pillar": "milwaukee tools",
+      "pillar": "milwaukee islamic dawah center",
       "cluster": [
+        {
+          "keyword": "milwaukee islamic dawah center",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "milwaukee tools",
           "intent": "informational",
@@ -1507,6 +1516,15 @@
           "ranking_probability": 53.8,
           "learning_boost": 0.0,
           "learned_score": 53.8
+        },
+        {
+          "keyword": "milwaukee shooting today",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         },
         {
           "keyword": "milwaukee heated jacket",
@@ -1518,7 +1536,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "milwaukee brewers players",
+          "keyword": "milwaukee islamic center",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1527,22 +1545,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "milwaukee bucks players",
+          "keyword": "milwaukee shooting",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "milwaukee frozen custard",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 45.4
         },
         {
           "keyword": "milwaukee brewers",
@@ -1563,16 +1572,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "milwaukee packout",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "milwaukee wisconsin",
+          "keyword": "milwaukee news",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1582,6 +1582,101 @@
         },
         {
           "keyword": "milwaukee",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "deloitte us payroll breach",
+      "cluster": [
+        {
+          "keyword": "deloitte us payroll breach",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "deloitte cyber attack",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "deloitte data breach",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "deloitte hacked",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte careers",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte texas",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte california",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte news",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte university",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "deloitte",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1613,16 +1708,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "measles in virginia",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "measles cases virginia",
+          "keyword": "measles outbreak pa",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1640,7 +1726,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "measles outbreak",
+          "keyword": "measles rash",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1649,7 +1735,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "measles rash",
+          "keyword": "measles outbreak",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1667,7 +1753,16 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "measles maryland",
+          "keyword": "measles wisconsin",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "measles indiana",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1677,101 +1772,6 @@
         },
         {
           "keyword": "measles",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "deloitte alexandria va",
-      "cluster": [
-        {
-          "keyword": "deloitte alexandria va",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "deloitte data breach",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "deloitte careers",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte hack",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte news",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte rosslyn",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte jobs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte washington",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte cyber",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "deloitte",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
