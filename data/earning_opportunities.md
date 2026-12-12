@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-11T15:06:00.200428+00:00
+Generated: 2026-12-12T09:34:34.193281+00:00
 
 ## 1. Freelance Platforms Like Fiverr: 8 Alternatives - Shopify
 - Score: **18**
@@ -44,83 +44,83 @@ Generated: 2026-12-11T15:06:00.200428+00:00
 - Published: Wed, 14 Oct 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2c3QxNUpoVUc4Mi1yd0ZlcEQwZTlSSlkxRlczN0dYdUEyMGRmMEhQanRTTS1NNnJmd3lsYmJtQ0JIeENQbWpwZXpnRGVkNk45UkxlMlByeWZXQ2x0YTE5czRGbGFHWl83?oc=5
 
-## 8. Meet Harsha Chathuranga - CanvasRebel Magazine
-- Score: **14**
-- Source: CanvasRebel Magazine
-- Published: Wed, 11 Nov 2026 03:15:58 GMT
-- URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WN2tmZ3R6RDhkZzU1cWRIVjhxZWFfM09xWkpJNEJUcmJtSnRpcndYblZWVmduWG9xemlKWF9FTTBIT2w3WW1uWHZpWE9VWmphNGdaT04wVm1YdUpxMms0?oc=5
-
-## 9. 9 Best Online Jobs College Students Can Do To Earn Money in 2022 - TechJuice
+## 8. 9 Best Online Jobs College Students Can Do To Earn Money in 2022 - TechJuice
 - Score: **14**
 - Source: TechJuice
 - Published: Wed, 10 Aug 2022 08:12:51 GMT
 - URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3pENUVzc2xZeHhGeThQU1ZXeGM5VkhvdmdqYnVKM1JQRWI2NnFFWE1IVERfU3pLZF9uSVpXZnBlSkNRQXo4VzJjeElMRWRQRFNkNGdLU0VTRmFVSkpoMEl2T1labkVrX2hNZ3JBOEk5dmhHZlM1YUc4dzJweDJqTzFIOHBFcGhJZGp6Q01qNU9GT2RU?oc=5
 
-## 10. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
+## 9. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Wed, 09 Nov 2016 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE13MF9YUkdlcG1VN3hRa2F6ZFdVc0xXVjVhLVM3aFhza3dqdzZlT01CdmI4Rm04ZUM3U3ZNOHBpZ2hacVkxQjVXQjFIZFFWSmg1WlQxZEZLVEpHNm9uV2c?oc=5
 
-## 11. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
+## 10. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 04 Mar 2026 13:24:42 GMT
 - URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUdydUF3YkRoMDYybUdQa1BRM2FnOWl4eDRvbXdzelFUSkJ2bmREVjRtOVBjeHl1YnZkbXZHM29uMlVnQkRFOGdZeE8xcUozcDRsenk3eXExVDFabHFYWEZnVEFIZzhqbWtHZGpWbTZBdnIwQWZoX3FsaS1aQVRLNlpOUXNmVkpRSFRGalpPb1FRQnJoNE9YRzh5dmdlRllXSkVKN3VMMnFSeWV1OXBmdVh3R2FwV0du?oc=5
 
-## 12. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
+## 11. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 03 Apr 2024 14:45:32 GMT
 - URL: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXBqTGRyQ2tWeDRfQkg3VUw3RDBYSmNTcEV1eFd0NUtXQkJZNUJ4dUVvTUluWVlTSWdMbXRmSHltSlA1Vm0zdnZLVkxlTF8zUnFpWXNoMkhyUUpCRHFzSzlsZkV1YmR1OHRzMGg5VjdrS1RLTktlQTFJaHNIenFNenZJSUpfakNtaWxpQ0Z2S3BuTTk3TGJxelQ4blEwX3UtV2hFQXpxWUZ6Qi16dVNqdE1jVHF0VkoyX05Ha0ppVXF0eXliWkNUZA?oc=5
 
-## 13. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
+## 12. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
 - Score: **14**
 - Source: ProPakistani
 - Published: Tue, 29 Dec 2015 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzF0Y3hSZnBNVWw0T2t2U3B5Ukx1MmFxRm5Fbk1zc2FZT1RNaWhzU3Y2WnBTWDNqdTR1b095UmhpUGI2YjBEd3kwYkVtd3VlVGJ2R1Y4US11RnlVYTF6bTlGaGp6VUQtekQycnlxQjg0THZVcWZhX2NDM0FQdVBmOU9IS2hMU3RMV0FydDZJREZoSWstUXNIVXdRckJvR1ptTHhRTzdURllGdS1iSEtkc053Qk_SAboBQVVfeXFMTjZsZDRxQ0VIeUVFVHNRQmx6cVoxSkhwZ0xWcEVRV3gwUWVPSnZ1dVdsTUZoZnd1c0ZIZzhzUTRKVHNvcE1nbzFIaWtKa0NmN2tMTk5ZRUUyOFhqYUpqSzRZSkRWbjR0YnB3cW1yTGlCVm9rYl9mY25QZTl0Mnk4Z1ZPM1pmTTF2aE9XeHRqdFlBREU1V0VGNVhoN3M4NnVIQm4tR2lpUXlHcURLX05SQVJXNE5oWnRQYUR3?oc=5
 
-## 14. Toptal Review: Is It Worth Paying More Than Upwork and Fiverr? - Themeisle
+## 13. Toptal Review: Is It Worth Paying More Than Upwork and Fiverr? - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Tue, 28 Nov 2023 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiU0FVX3lxTE44cm5YeEpfa0doMWZDaWEzVElWTkp0QW1BS056dG5NajBxRVFQOEZPNkZEbWZ0TThIVVFKUF9ndGJ0NnRRcS1LLUJUbUpHYjBNRGZr?oc=5
 
-## 15. How much does website design cost in 2026? The complete pricing guide - Cybernews
+## 14. How much does website design cost in 2026? The complete pricing guide - Cybernews
 - Score: **14**
 - Source: Cybernews
 - Published: Tue, 23 Jun 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFBGMGhlU1lVQmxMcVZYbFJ2ckFiX1NBdHAteDdfVjA5UDBlNjRBejhZNHNlSi1YYzU1TTZrbUR4c1pET2dWVGJQeVdzQlFqdzZDLTZLeGFrMEl1UktmOXd0Nm5TdHZBZGoydkc0QUx6eTdwWEpDMmUwZ2pHNmJ5UjVXNXBfNk54Zmd1MEg3dnZnRHYwMzg4UUVwd3VfWFBjN2tsREVQZ19qTFlZ?oc=5
 
-## 16. Online Courses and Resources where Anyone can Learn to Code - Designmodo
+## 15. Online Courses and Resources where Anyone can Learn to Code - Designmodo
 - Score: **14**
 - Source: Designmodo
 - Published: Tue, 21 Jul 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JYXBBTWNBUmRxX0xlUTZvakMxaHRqVEJoSEhrbFpWV0Z6M2dfZ1FTcmxpZVJUeWFkaVNLM3lrWDA0YUpOWi16Z2ZncUxZNHFqaVRMWmtB?oc=5
 
-## 17. 25 web developer portfolio examples for your inspiration - Hostinger
+## 16. 25 web developer portfolio examples for your inspiration - Hostinger
 - Score: **14**
 - Source: Hostinger
 - Published: Tue, 10 Nov 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMicEFVX3lxTE1rVjBYOGl5Z2l6SndaMkx1c0FRSVluRTMxY2ViT0JsbHNadHZYN2g0eGUzYk5qbXYxSEg3MVprTzU4YzVJQzByWnZoSzVxLThBc2xqMWZ4LW5FNkY4UzZyMmFmQy1TYjZ1Y0FKNlE2SEI?oc=5
 
-## 18. How to Get a Remote Job After Online BCA Degree? - PW
+## 17. How to Get a Remote Job After Online BCA Degree? - PW
 - Score: **14**
 - Source: PW
 - Published: Tue, 08 Dec 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUlobW9nczdHY2RPWDZ0dVo4NkV5LUJJS3BIY2dRLWpwWHV2ckNSdDJIcGpxakVjb1dLaUMxNS1BS3pwWVFQelpSUmtWSzd5aWtEZGUzNFJrelFpNjBCWjlucHA2MHRiUnlvYW40VU5aTElEZHFFV3ltUTluNlRyOXFGdzQ?oc=5
 
-## 19. ADX : Industrial ATtiny1616 board, Arduino IDE Ready - Hackster.io
+## 18. ADX : Industrial ATtiny1616 board, Arduino IDE Ready - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Tue, 07 Apr 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnpXMUZqWDJSOFlaN3k0VjExUTVWeHdLYXNiNjhLVDlIRko3UHFGaGlmQzFoUFlZc1NndFlwVWJyVHR3OGhPS1o2MUhlWm1xZ0hlMW5VaEJQZDhxcVh4X3l0QzhzdGppYk5oZ2F5RUs5UEFzWV9PYmhVWXBscHZ5VklmZC1jbEtteERTTkVvS1ZpbUE?oc=5
 
-## 20. WordPress Site Builder Closes – Devs Forced To Rebuild Client Sites - Search Engine Journal
+## 19. WordPress Site Builder Closes – Devs Forced To Rebuild Client Sites - Search Engine Journal
 - Score: **14**
 - Source: Search Engine Journal
 - Published: Tue, 05 Mar 2024 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGhtVVJvMWUxQzhXVUNDeXdVMzlJcVN5d2N4YW5YNWdRaVYtcEhFVFJZNEg1Vkd1S2xFc09obmFmQ1dCRWcyNnp4dEdxX0VxNTNWQmtERXZiWS1qNlFtbThUeVJPX2NyZDBrUG1xODdVblZLaUxBYjBmd3VDTFA5MXAxQ0t6MWpGMlQxU2RhZDZIajc4anlOYnRmYzdsaVlfalUzRExHejRpOUFZMFE?oc=5
+
+## 20. 10 Best Free One-Page WordPress Themes in 2026 - Hostinger
+- Score: **14**
+- Source: Hostinger
+- Published: Tue, 01 Sep 2026 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiekFVX3lxTE5VVWt5YXU1VWxSemU5LXdFZktTSGt0b2V3WDFsNW5MSmFrR0VHQ3g5SUhyeGdQSExlc1d2QWZYSk1GWWp0aEplRjFoNEtPbWFCZHA4MFcweERtY3NkbWs5T3lKZHFoOUhGWU5oWEx1TUJXYm52WXNCYVdB?oc=5
 
 ## 21. Wix Studio Offers Freelancers & Agencies Way To Scale Business - Search Engine Journal
 - Score: **14**
@@ -146,11 +146,11 @@ Generated: 2026-12-11T15:06:00.200428+00:00
 - Published: Thu, 30 Oct 2025 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUIxZnkzcmtmcUdLeDFRQlIxVnZZZlBpTVFHTUVDbXJNWUphVXBQMkExLVROTlJIV1pkMmpGQXkxb1FSaEZrcW5MbXJ0a3FHdW1UdUpJcDdGNDRxY2ExNjFPYzUySy1vYnd5czZYTl9uRHJ4d1VZSTlFTUZrTjJiRXVFY0U?oc=5
 
-## 25. 4 platforms that teach coding online - Deccan Chronicle
+## 25. 4 platforms that teach coding online - The Asian Age
 - Score: **14**
-- Source: Deccan Chronicle
+- Source: The Asian Age
 - Published: Thu, 28 Nov 2019 08:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0owNVdud1V6MXhmbjVVYjNuamw3MnNnSzlCSWlMS2RhZnVkZ3hfRTJzdXVRT01WUXFlaVBVRjU3UnRUYkFCZS11SXRkX21MNExCQk9Tc3B3X3Z4dFUwWkdOZG42azNVZHdrMkljYkpwaExGNkJnZW1JUmdaMFpwNkdvOUt5b01rSmlpWGJIZnl5WDd0VlBvQ0xUVzhlb094NklIX3JRY0fSAa4BQVVfeXFMT1k5cVJsVGNaU3Fwb1JzNDNybGVLSi01SGtTMl9mOEhydjc3OFlIYnNLZF9JXzB1dXJXRmZnbjZaME5NVUd4XzV1NGJtN0dxNHRxUW5YdkN0LWRQLXc3aFBKMnlCZXFmZm13YXZtNU9icVRkYVdxOE9BcUdkQVJ4dzZPUHVlZXpBR2VkRG9SR19KcmxyOHZBZHk5Z2NZazdDMFJBT0dHZ3dOaGFSN2pB?oc=5
+- URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmQtRjBYb0NtczRBTEFqRU9IOWFDRmZHa2VsSUExVzdtWndKWmRaeGFyTjRKQkRTeC03WXpYRmdRcXlESWVxRThRbjdiZjB0ckZnaUhtNG1HUjlrRUpIbjRMY3R3dFBiR3p6OElIRE5wcnZaWXFURVJTSUVja0h2dXFkUE9kY1BtcmVQZWRjUy1MMlloUWNBbHZmV2VGRmvSAaQBQVVfeXFMTVFYSXVmb2pXNnUwNi1mX19mM1c4TUNjcFZHMTVpS1J6R2hhVm9BdThndXo1M3JMN1g4ZFJOT2dTaWJBNXdLTGE1TDFqQlB5ektNWWQ5SmJFb2lEa3kzMThJZ2tUQ0twQjdTUUVhRVRaOUFhYWlsZ0RkeVJycU9YeXFac3hXVmRrMENpS3NmNm5aQmhMa2NpblNZbFo0QVd6emppZnQ?oc=5
 
 ## 26. 30 best freelance websites to find work in 2026 - Hostinger
 - Score: **14**
