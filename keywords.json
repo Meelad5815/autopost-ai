@@ -226,7 +226,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "fifa world cup draw time",
+      "keyword": "fifa world cup draw 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -235,7 +235,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "fifa world cup draw 2026",
+      "keyword": "fifa world cup drawing easy",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -334,7 +334,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fifa world cup draw",
+      "keyword": "deloitte payroll data leak",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,13 +343,13 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "milwaukee tools",
+      "keyword": "fifa world cup draw",
       "intent": "informational",
       "demand": 64.0,
-      "competition": 70.0,
-      "ranking_probability": 53.8,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
       "learning_boost": 0.0,
-      "learned_score": 53.8
+      "learned_score": 59.8
     },
     {
       "keyword": "naval blockade iran",
@@ -388,6 +388,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "milwaukee mosque shooting",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "milwaukee shooting today",
       "intent": "informational",
       "demand": 58.0,
@@ -397,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "milwaukee mosque shooting",
+      "keyword": "measles outbreak mn",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -416,15 +425,6 @@
     },
     {
       "keyword": "measles outbreak map",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "measles outbreak mn",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,6 +496,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "gotye doechii anxiety",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "gotye net worth",
       "intent": "informational",
       "demand": 58.0,
@@ -514,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "gotye doechii anxiety",
+      "keyword": "gotye doechii lawsuit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,6 +622,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "milwaukee mosque",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "measles symptoms",
       "intent": "informational",
       "demand": 52.0,
@@ -694,15 +712,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye sues",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "gotye lawsuit",
       "intent": "informational",
       "demand": 52.0,
@@ -749,15 +758,6 @@
     },
     {
       "keyword": "deloitte news",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "deloitte university",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1011,6 +1011,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "gotye doechii anxiety",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "gotye net worth",
           "intent": "informational",
           "demand": 58.0,
@@ -1029,7 +1038,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "gotye doechii anxiety",
+          "keyword": "gotye doechii lawsuit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1048,15 +1057,6 @@
         },
         {
           "keyword": "gotye suing",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye sues",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1151,7 +1151,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "fifa world cup draw time",
+          "keyword": "fifa world cup draw 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1160,7 +1160,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "fifa world cup draw 2026",
+          "keyword": "fifa world cup drawing easy",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1423,16 +1423,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "milwaukee tools",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 70.0,
-          "ranking_probability": 53.8,
-          "learning_boost": 0.0,
-          "learned_score": 53.8
-        },
-        {
-          "keyword": "milwaukee shooting today",
+          "keyword": "milwaukee mosque shooting",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1441,7 +1432,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "milwaukee mosque shooting",
+          "keyword": "milwaukee shooting today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1486,6 +1477,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "milwaukee mosque",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "milwaukee",
           "intent": "informational",
           "demand": 46.0,
@@ -1501,6 +1501,15 @@
       "cluster": [
         {
           "keyword": "deloitte us payroll breach",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "deloitte payroll data leak",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1572,15 +1581,6 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "deloitte university",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
           "keyword": "deloitte",
           "intent": "informational",
           "demand": 46.0,
@@ -1592,8 +1592,17 @@
       ]
     },
     {
-      "pillar": "measles in spanish",
+      "pillar": "measles outbreak mn",
       "cluster": [
+        {
+          "keyword": "measles outbreak mn",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
         {
           "keyword": "measles in spanish",
           "intent": "informational",
@@ -1605,15 +1614,6 @@
         },
         {
           "keyword": "measles outbreak map",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "measles outbreak mn",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
