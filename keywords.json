@@ -163,7 +163,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "inheritance games books in order",
+      "keyword": "john david baker coaching career",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -271,6 +271,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "milwaukee islamic center shooting",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "milwaukee islamic dawah center",
       "intent": "informational",
       "demand": 64.0,
@@ -298,16 +307,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "john david baker salary",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "john david baker age",
+      "keyword": "john david baker reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,25 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "milwaukee heated jacket",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "milwaukee islamic center",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "measles outbreak map",
+      "keyword": "milwaukee mosque shooting",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +415,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "measles outbreak pa",
+      "keyword": "measles outbreak map",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "measles outbreak mn",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,15 +487,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "gotye sue doechii",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "gotye suing doechii",
       "intent": "informational",
       "demand": 58.0,
@@ -515,6 +497,24 @@
     },
     {
       "keyword": "gotye net worth",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "gotye sue doechii",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "gotye doechii anxiety",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +586,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "milwaukee brewers",
+      "keyword": "milwaukee bucks",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -595,7 +595,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "milwaukee bucks",
+      "keyword": "milwaukee brewers",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -712,15 +712,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "gotye anxiety",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "deloitte hacked",
       "intent": "informational",
       "demand": 52.0,
@@ -812,6 +803,15 @@
     },
     {
       "keyword": "inheritance cycle",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "inheritance definition",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1002,15 +1002,6 @@
           "learned_score": 73.0
         },
         {
-          "keyword": "gotye sue doechii",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "gotye suing doechii",
           "intent": "informational",
           "demand": 58.0,
@@ -1021,6 +1012,24 @@
         },
         {
           "keyword": "gotye net worth",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "gotye sue doechii",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "gotye doechii anxiety",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1057,15 +1066,6 @@
         },
         {
           "keyword": "gotye lawsuit",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "gotye anxiety",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1260,6 +1260,15 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "john david baker coaching career",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
           "keyword": "john david baker baylor",
           "intent": "informational",
           "demand": 64.0,
@@ -1278,16 +1287,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "john david baker salary",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "john david baker age",
+          "keyword": "john david baker reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1402,103 +1402,17 @@
       ]
     },
     {
-      "pillar": "inheritance games books in order",
+      "pillar": "milwaukee islamic center shooting",
       "cluster": [
         {
-          "keyword": "inheritance games books in order",
+          "keyword": "milwaukee islamic center shooting",
           "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 59.8
         },
-        {
-          "keyword": "inheritance tax pa",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "inheritance games series",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "inheritance tax federal",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "inheritance tax",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inheritance games",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inheritance meaning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inheritance movie",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inheritance cycle",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inheritance",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "milwaukee islamic dawah center",
-      "cluster": [
         {
           "keyword": "milwaukee islamic dawah center",
           "intent": "informational",
@@ -1527,16 +1441,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "milwaukee heated jacket",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "milwaukee islamic center",
+          "keyword": "milwaukee mosque shooting",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1554,7 +1459,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "milwaukee brewers",
+          "keyword": "milwaukee bucks",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1563,7 +1468,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "milwaukee bucks",
+          "keyword": "milwaukee brewers",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1687,17 +1592,8 @@
       ]
     },
     {
-      "pillar": "measles outbreak map",
+      "pillar": "measles in spanish",
       "cluster": [
-        {
-          "keyword": "measles outbreak map",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "measles in spanish",
           "intent": "informational",
@@ -1708,7 +1604,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "measles outbreak pa",
+          "keyword": "measles outbreak map",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "measles outbreak mn",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1772,6 +1677,101 @@
         },
         {
           "keyword": "measles",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "inheritance tax pa",
+      "cluster": [
+        {
+          "keyword": "inheritance tax pa",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "inheritance games series",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "inheritance tax federal",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "inheritance tax",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance games",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance meaning",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance movie",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance cycle",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance definition",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "inheritance",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
