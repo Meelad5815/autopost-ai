@@ -1,94 +1,13 @@
 {
   "keywords": [
     {
-      "keyword": "hawks vs trail blazers best bets",
-      "intent": "commercial",
-      "demand": 94.0,
-      "competition": 30.0,
-      "ranking_probability": 86.8,
-      "learning_boost": 0.0,
-      "learned_score": 86.8
-    },
-    {
-      "keyword": "predators vs kraken last 10 games",
+      "keyword": "brighton & hove albion f.c. vs everton f.c. standings",
       "intent": "informational",
       "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
+      "competition": 10.0,
+      "ranking_probability": 84.4,
       "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "predators vs kraken last 5 games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "canucks vs kings last 10 games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "canucks vs kings last 5 games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "joe pyfer vs bo nickal cancelled",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "hawks vs trail blazers last game",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "hawks vs trail blazers injury report",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "hawks vs trail blazers player props",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "hawks vs trail blazers more games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
+      "learned_score": 84.4
     },
     {
       "keyword": "how much does it cost to build a wordpress website",
@@ -100,7 +19,16 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "predators vs kraken last game",
+      "keyword": "torry holt best fantasy season",
+      "intent": "commercial",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texans vs commanders last game",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -109,7 +37,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "canucks vs kings last game",
+      "keyword": "texans vs commanders injury report",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -118,52 +46,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "joe pyfer vs bo nickal",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "hawks vs trail blazers prediction",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "hawks vs trail blazers channel",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "hawks vs trail blazers games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "hawks vs trail blazers odds",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "karl anthony towns vs heat",
+      "keyword": "texans vs commanders score prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -199,7 +82,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "knicks game tonight where to watch",
+      "keyword": "premier league table 1 to 20",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -208,7 +91,16 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "predators vs kraken prediction",
+      "keyword": "premier league table 1 to 10",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "texans vs commanders prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -217,7 +109,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "predators vs kraken tickets",
+      "keyword": "texans vs commanders weather",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -226,7 +118,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "predators vs kraken score",
+      "keyword": "texans vs commanders history",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -235,7 +127,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "predators vs kraken history",
+      "keyword": "texans vs commanders odds",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -244,7 +136,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "predators vs kraken 2025",
+      "keyword": "texans vs commanders 2026",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -253,79 +145,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "predators vs kraken 2024",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings prediction",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings tickets",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings score",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings history",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings highlights",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "canucks vs kings 2025",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "joe pyfer vs adesanya",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "hawks vs trail blazers",
+      "keyword": "texans vs commanders pickdawgz",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -343,7 +163,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "joe pyfer bo nickal cancelled",
+      "keyword": "2027 stock picks goldman sachs",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -352,7 +172,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "robert eggers romeo and juliet",
+      "keyword": "sophie cunningham new basketball career",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -361,7 +181,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "knicks game where to watch",
+      "keyword": "sophie cunningham maxim photo shoot",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -370,16 +190,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "karl anthony towns playing tonight",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "predators vs kraken",
+      "keyword": "texans vs commanders",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -388,16 +199,7 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "canucks vs kings",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 60.0,
-      "ranking_probability": 61.0,
-      "learning_boost": 0.0,
-      "learned_score": 61.0
-    },
-    {
-      "keyword": "espn nba injury report",
+      "keyword": "torry holt nc state",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +208,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "espn nba scores today",
+      "keyword": "torry holt net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,7 +217,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "espn nba power rankings",
+      "keyword": "dan crenshaw net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +226,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "anthony davis trade rumors",
+      "keyword": "dan crenshaw eye patch",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +235,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "anthony davis playing tonight",
+      "keyword": "dan crenshaw approval rating",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +244,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "joe pyfer bo nickal",
+      "keyword": "dan crenshaw shawn ryan",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -451,7 +253,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "joe pyfer fight cancelled",
+      "keyword": "dan crenshaw election results",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +262,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "joe pyfer next fight",
+      "keyword": "sophie cunningham maxim photos",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +271,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "robert eggers next movie",
+      "keyword": "sophie cunningham net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +280,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "knicks game last night",
+      "keyword": "premier league table today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,7 +289,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns stats",
+      "keyword": "premier league table 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -496,7 +298,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns injury",
+      "keyword": "premier league table 2026/27",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -505,7 +307,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns contract",
+      "keyword": "premier league table 25/26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +316,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns wife",
+      "keyword": "premier league table live",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,7 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns height",
+      "keyword": "premier league table 2025/26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -532,7 +334,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns trade",
+      "keyword": "premier league table 2025",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -541,16 +343,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "karl anthony towns mom",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "espn nba scores",
+      "keyword": "russian to english",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +352,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "espn nba schedule",
+      "keyword": "russian tea cakes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +361,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "espn nba standings",
+      "keyword": "russian sleep experiment",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +370,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "espn nba stats",
+      "keyword": "russian tea cookies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +379,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "espn nba cup",
+      "keyword": "russian last names",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +388,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "espn nba scoreboard",
+      "keyword": "torry holt finger",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "suriname on map",
+      "keyword": "torry holt hands",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis stats",
+      "keyword": "torry holt college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis trade",
+      "keyword": "torry holt draft",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis injury",
+      "keyword": "torry holt jersey",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis contract",
+      "keyword": "torry holt teams",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis age",
+      "keyword": "mariannette miller meeks",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis wife",
+      "keyword": "dan crenshaw eye",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -667,7 +460,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anthony davis height",
+      "keyword": "dan crenshaw wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +469,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "joe pyfer record",
+      "keyword": "dan crenshaw district",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +478,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "joe pyfer ufc",
+      "keyword": "dan crenshaw controversy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers movies",
+      "keyword": "sophie cunningham boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers wife",
+      "keyword": "sophie cunningham height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +505,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers werwulf",
+      "keyword": "sophie cunningham pointing",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers nosferatu",
+      "keyword": "sophie cunningham partner",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers werewulf",
+      "keyword": "sophie cunningham wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -739,7 +532,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers werewolf",
+      "keyword": "premier league table",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers reddit",
+      "keyword": "ndaa section 219",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -757,7 +550,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "knicks game tonight",
+      "keyword": "ndaa 2027 status",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -766,61 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "knicks game today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "knicks game schedule",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "knicks game channel",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "knicks game tickets",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "knicks game score",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "karl anthony towns",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "espn nba",
+      "keyword": "russian blue",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -829,7 +568,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname flag",
+      "keyword": "russian flag",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -838,7 +577,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname language",
+      "keyword": "russian manicure",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -847,7 +586,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname country",
+      "keyword": "russian alphabet",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -856,7 +595,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname pronunciation",
+      "keyword": "torry holt",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -865,7 +604,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname currency",
+      "keyword": "marianne bachmeier",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -874,7 +613,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname people",
+      "keyword": "marianne faithfull",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -883,7 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname population",
+      "keyword": "marianne gordon",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -892,7 +631,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "anthony davis",
+      "keyword": "marianne williamson",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -901,7 +640,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "joe pyfer",
+      "keyword": "marianne jean-baptiste",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -910,7 +649,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "robert eggers",
+      "keyword": "marianne cavill",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -919,7 +658,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "knicks game",
+      "keyword": "marianne ginther",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -928,7 +667,97 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "suriname",
+      "keyword": "marianne flippo",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "dan crenshaw",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "sophie cunningham",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa 2027",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa bill",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa status",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa compliant",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa vote",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa news",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa passed",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "russian",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -937,7 +766,16 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "surinamese",
+      "keyword": "marianne",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "ndaa",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -948,382 +786,16 @@
   ],
   "clusters": [
     {
-      "pillar": "hawks vs trail blazers best bets",
+      "pillar": "brighton & hove albion f.c. vs everton f.c. standings",
       "cluster": [
         {
-          "keyword": "hawks vs trail blazers best bets",
-          "intent": "commercial",
-          "demand": 94.0,
-          "competition": 30.0,
-          "ranking_probability": 86.8,
-          "learning_boost": 0.0,
-          "learned_score": 86.8
-        },
-        {
-          "keyword": "hawks vs trail blazers last game",
+          "keyword": "brighton & hove albion f.c. vs everton f.c. standings",
           "intent": "informational",
           "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
+          "competition": 10.0,
+          "ranking_probability": 84.4,
           "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "hawks vs trail blazers injury report",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "hawks vs trail blazers player props",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "hawks vs trail blazers more games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "hawks vs trail blazers prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "hawks vs trail blazers channel",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "hawks vs trail blazers games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "hawks vs trail blazers odds",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "hawks vs trail blazers",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        }
-      ]
-    },
-    {
-      "pillar": "predators vs kraken last 10 games",
-      "cluster": [
-        {
-          "keyword": "predators vs kraken last 10 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "predators vs kraken last 5 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "predators vs kraken last game",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "predators vs kraken prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken tickets",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken score",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken history",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken 2025",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken 2024",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "predators vs kraken",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        }
-      ]
-    },
-    {
-      "pillar": "canucks vs kings last 10 games",
-      "cluster": [
-        {
-          "keyword": "canucks vs kings last 10 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "canucks vs kings last 5 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "canucks vs kings last game",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "canucks vs kings prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings tickets",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings score",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings history",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings highlights",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings 2025",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "canucks vs kings",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        }
-      ]
-    },
-    {
-      "pillar": "joe pyfer vs bo nickal cancelled",
-      "cluster": [
-        {
-          "keyword": "joe pyfer vs bo nickal cancelled",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "joe pyfer vs bo nickal",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "joe pyfer vs adesanya",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "joe pyfer bo nickal cancelled",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "joe pyfer bo nickal",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "joe pyfer fight cancelled",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "joe pyfer next fight",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "joe pyfer record",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "joe pyfer ufc",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "joe pyfer",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 84.4
         }
       ]
     },
@@ -1342,10 +814,105 @@
       ]
     },
     {
-      "pillar": "karl anthony towns vs heat",
+      "pillar": "torry holt best fantasy season",
       "cluster": [
         {
-          "keyword": "karl anthony towns vs heat",
+          "keyword": "torry holt best fantasy season",
+          "intent": "commercial",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "torry holt nc state",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "torry holt net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "torry holt finger",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt hands",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt college",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt draft",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt jersey",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt teams",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "torry holt",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "texans vs commanders last game",
+      "cluster": [
+        {
+          "keyword": "texans vs commanders last game",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1354,85 +921,85 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "karl anthony towns playing tonight",
+          "keyword": "texans vs commanders injury report",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texans vs commanders score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texans vs commanders prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders weather",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders history",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders 2026",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders pickdawgz",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "karl anthony towns stats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns injury",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns contract",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns wife",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns height",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns trade",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns mom",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns",
-          "intent": "informational",
-          "demand": 58.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 61.0
         }
       ]
     },
@@ -1483,10 +1050,10 @@
       ]
     },
     {
-      "pillar": "knicks game tonight where to watch",
+      "pillar": "premier league table 1 to 20",
       "cluster": [
         {
-          "keyword": "knicks game tonight where to watch",
+          "keyword": "premier league table 1 to 20",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1495,7 +1062,107 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "knicks game where to watch",
+          "keyword": "premier league table 1 to 10",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "premier league table today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table 2026",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table 2026/27",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table 25/26",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table live",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table 2025/26",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table 2025",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "2027 stock picks goldman sachs",
+      "cluster": [
+        {
+          "keyword": "2027 stock picks goldman sachs",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        }
+      ]
+    },
+    {
+      "pillar": "sophie cunningham new basketball career",
+      "cluster": [
+        {
+          "keyword": "sophie cunningham new basketball career",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1504,84 +1171,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "knicks game last night",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "knicks game tonight",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game schedule",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game channel",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game tickets",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game score",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "knicks game",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "robert eggers romeo and juliet",
-      "cluster": [
-        {
-          "keyword": "robert eggers romeo and juliet",
+          "keyword": "sophie cunningham maxim photo shoot",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1590,7 +1180,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "robert eggers next movie",
+          "keyword": "sophie cunningham maxim photos",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1599,7 +1189,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "robert eggers movies",
+          "keyword": "sophie cunningham net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "sophie cunningham boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1608,7 +1207,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers wife",
+          "keyword": "sophie cunningham height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1617,7 +1216,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers werwulf",
+          "keyword": "sophie cunningham pointing",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1626,7 +1225,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers nosferatu",
+          "keyword": "sophie cunningham partner",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1635,7 +1234,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers werewulf",
+          "keyword": "sophie cunningham wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1644,25 +1243,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers werewolf",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "robert eggers reddit",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "robert eggers",
+          "keyword": "sophie cunningham",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1673,10 +1254,10 @@
       ]
     },
     {
-      "pillar": "espn nba injury report",
+      "pillar": "dan crenshaw net worth",
       "cluster": [
         {
-          "keyword": "espn nba injury report",
+          "keyword": "dan crenshaw net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1685,7 +1266,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "espn nba scores today",
+          "keyword": "dan crenshaw eye patch",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1694,7 +1275,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "espn nba power rankings",
+          "keyword": "dan crenshaw approval rating",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1703,7 +1284,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "espn nba scores",
+          "keyword": "dan crenshaw shawn ryan",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dan crenshaw election results",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "dan crenshaw eye",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1712,7 +1311,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "espn nba schedule",
+          "keyword": "dan crenshaw wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1721,7 +1320,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "espn nba standings",
+          "keyword": "dan crenshaw district",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1730,7 +1329,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "espn nba stats",
+          "keyword": "dan crenshaw controversy",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1739,25 +1338,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "espn nba cup",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "espn nba scoreboard",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "espn nba",
+          "keyword": "dan crenshaw",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1768,28 +1349,10 @@
       ]
     },
     {
-      "pillar": "anthony davis trade rumors",
+      "pillar": "russian to english",
       "cluster": [
         {
-          "keyword": "anthony davis trade rumors",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "anthony davis playing tonight",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "anthony davis stats",
+          "keyword": "russian to english",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1798,7 +1361,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "anthony davis trade",
+          "keyword": "russian tea cakes",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1807,7 +1370,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "anthony davis injury",
+          "keyword": "russian sleep experiment",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1816,7 +1379,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "anthony davis contract",
+          "keyword": "russian tea cookies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1825,7 +1388,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "anthony davis age",
+          "keyword": "russian last names",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1834,48 +1397,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "anthony davis wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "anthony davis height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "anthony davis",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "suriname on map",
-      "cluster": [
-        {
-          "keyword": "suriname on map",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "suriname flag",
+          "keyword": "russian blue",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1884,7 +1406,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "suriname language",
+          "keyword": "russian flag",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1893,7 +1415,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "suriname country",
+          "keyword": "russian manicure",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1902,7 +1424,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "suriname pronunciation",
+          "keyword": "russian alphabet",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1911,34 +1433,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "suriname currency",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "suriname people",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "suriname population",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "suriname",
+          "keyword": "russian",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1949,10 +1444,191 @@
       ]
     },
     {
-      "pillar": "surinamese",
+      "pillar": "mariannette miller meeks",
       "cluster": [
         {
-          "keyword": "surinamese",
+          "keyword": "mariannette miller meeks",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "ndaa section 219",
+      "cluster": [
+        {
+          "keyword": "ndaa section 219",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ndaa 2027 status",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ndaa 2027",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa bill",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa status",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa compliant",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa vote",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa news",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa passed",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "marianne bachmeier",
+      "cluster": [
+        {
+          "keyword": "marianne bachmeier",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne faithfull",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne gordon",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne williamson",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne jean-baptiste",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne cavill",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne ginther",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne flippo",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "marianne",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
