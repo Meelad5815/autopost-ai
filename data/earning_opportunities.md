@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-13T04:26:19.618048+00:00
+Generated: 2026-12-13T21:35:49.846851+00:00
 
 ## 1. Freelance Platforms Like Fiverr: 8 Alternatives - Shopify
 - Score: **18**
@@ -56,71 +56,71 @@ Generated: 2026-12-13T04:26:19.618048+00:00
 - Published: Wed, 09 Nov 2016 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE13MF9YUkdlcG1VN3hRa2F6ZFdVc0xXVjVhLVM3aFhza3dqdzZlT01CdmI4Rm04ZUM3U3ZNOHBpZ2hacVkxQjVXQjFIZFFWSmg1WlQxZEZLVEpHNm9uV2c?oc=5
 
-## 10. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
+## 10. Brad Touesnard Interview – The Founder of Delicious Brains - Themeisle
+- Score: **14**
+- Source: Themeisle
+- Published: Wed, 06 Sep 2017 07:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IWk5TWDhXNDlEZjd5U2czTDc1MmNoc3FCeFFZdXlDeGlGVG1iODQ3QnVtTmxuTXNSeHJFRWhjamx1VDNsWEs2ZUZ2LXhka08tNXhIaGJtQy0xOW5MSGVBSVBB?oc=5
+
+## 11. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 04 Mar 2026 13:24:42 GMT
 - URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUdydUF3YkRoMDYybUdQa1BRM2FnOWl4eDRvbXdzelFUSkJ2bmREVjRtOVBjeHl1YnZkbXZHM29uMlVnQkRFOGdZeE8xcUozcDRsenk3eXExVDFabHFYWEZnVEFIZzhqbWtHZGpWbTZBdnIwQWZoX3FsaS1aQVRLNlpOUXNmVkpRSFRGalpPb1FRQnJoNE9YRzh5dmdlRllXSkVKN3VMMnFSeWV1OXBmdVh3R2FwV0du?oc=5
 
-## 11. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
+## 12. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 03 Apr 2024 14:45:32 GMT
 - URL: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXBqTGRyQ2tWeDRfQkg3VUw3RDBYSmNTcEV1eFd0NUtXQkJZNUJ4dUVvTUluWVlTSWdMbXRmSHltSlA1Vm0zdnZLVkxlTF8zUnFpWXNoMkhyUUpCRHFzSzlsZkV1YmR1OHRzMGg5VjdrS1RLTktlQTFJaHNIenFNenZJSUpfakNtaWxpQ0Z2S3BuTTk3TGJxelQ4blEwX3UtV2hFQXpxWUZ6Qi16dVNqdE1jVHF0VkoyX05Ha0ppVXF0eXliWkNUZA?oc=5
 
-## 12. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
+## 13. Muhammad Haris Is the First Developer to Earn $10 Million on Envato Marketplace - ProPakistani
 - Score: **14**
 - Source: ProPakistani
 - Published: Tue, 29 Dec 2015 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzF0Y3hSZnBNVWw0T2t2U3B5Ukx1MmFxRm5Fbk1zc2FZT1RNaWhzU3Y2WnBTWDNqdTR1b095UmhpUGI2YjBEd3kwYkVtd3VlVGJ2R1Y4US11RnlVYTF6bTlGaGp6VUQtekQycnlxQjg0THZVcWZhX2NDM0FQdVBmOU9IS2hMU3RMV0FydDZJREZoSWstUXNIVXdRckJvR1ptTHhRTzdURllGdS1iSEtkc053Qk_SAboBQVVfeXFMTjZsZDRxQ0VIeUVFVHNRQmx6cVoxSkhwZ0xWcEVRV3gwUWVPSnZ1dVdsTUZoZnd1c0ZIZzhzUTRKVHNvcE1nbzFIaWtKa0NmN2tMTk5ZRUUyOFhqYUpqSzRZSkRWbjR0YnB3cW1yTGlCVm9rYl9mY25QZTl0Mnk4Z1ZPM1pmTTF2aE9XeHRqdFlBREU1V0VGNVhoN3M4NnVIQm4tR2lpUXlHcURLX05SQVJXNE5oWnRQYUR3?oc=5
 
-## 13. Toptal Review: Is It Worth Paying More Than Upwork and Fiverr? - Themeisle
+## 14. Toptal Review: Is It Worth Paying More Than Upwork and Fiverr? - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Tue, 28 Nov 2023 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiU0FVX3lxTE44cm5YeEpfa0doMWZDaWEzVElWTkp0QW1BS056dG5NajBxRVFQOEZPNkZEbWZ0TThIVVFKUF9ndGJ0NnRRcS1LLUJUbUpHYjBNRGZr?oc=5
 
-## 14. How much does website design cost in 2026? The complete pricing guide - Cybernews
+## 15. How much does website design cost in 2026? The complete pricing guide - Cybernews
 - Score: **14**
 - Source: Cybernews
 - Published: Tue, 23 Jun 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFBGMGhlU1lVQmxMcVZYbFJ2ckFiX1NBdHAteDdfVjA5UDBlNjRBejhZNHNlSi1YYzU1TTZrbUR4c1pET2dWVGJQeVdzQlFqdzZDLTZLeGFrMEl1UktmOXd0Nm5TdHZBZGoydkc0QUx6eTdwWEpDMmUwZ2pHNmJ5UjVXNXBfNk54Zmd1MEg3dnZnRHYwMzg4UUVwd3VfWFBjN2tsREVQZ19qTFlZ?oc=5
 
-## 15. Online Courses and Resources where Anyone can Learn to Code - Designmodo
+## 16. Online Courses and Resources where Anyone can Learn to Code - Designmodo
 - Score: **14**
 - Source: Designmodo
 - Published: Tue, 21 Jul 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JYXBBTWNBUmRxX0xlUTZvakMxaHRqVEJoSEhrbFpWV0Z6M2dfZ1FTcmxpZVJUeWFkaVNLM3lrWDA0YUpOWi16Z2ZncUxZNHFqaVRMWmtB?oc=5
 
-## 16. AI Displaces Freelancers: WordPress and PHP Jobs Drop by Nearly 60% - hi-Tech.ua
+## 17. AI Displaces Freelancers: WordPress and PHP Jobs Drop by Nearly 60% - hi-Tech.ua
 - Score: **14**
 - Source: hi-Tech.ua
 - Published: Tue, 20 Oct 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2M5NFFhdW9kWEhjdmQwaFBrS2RWejBCd0FybVo0Z2E5S0k0TWtqTTFMSHR0UnJ1U29udEhCd1dpVHBvRFlqcWlfNzV0SzFpZC1seUlfWFgwUG5sUWRwNEFHMmRCYWJyck1yQTJ2OHFsUFlyNUtqOVMyWThCU1c4eUxUd21xcURVRGp0SEpzNlNOZw?oc=5
 
-## 17. 25 web developer portfolio examples for your inspiration - Hostinger
+## 18. 25 web developer portfolio examples for your inspiration - Hostinger
 - Score: **14**
 - Source: Hostinger
 - Published: Tue, 10 Nov 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMicEFVX3lxTE1rVjBYOGl5Z2l6SndaMkx1c0FRSVluRTMxY2ViT0JsbHNadHZYN2g0eGUzYk5qbXYxSEg3MVprTzU4YzVJQzByWnZoSzVxLThBc2xqMWZ4LW5FNkY4UzZyMmFmQy1TYjZ1Y0FKNlE2SEI?oc=5
 
-## 18. How to Get a Remote Job After Online BCA Degree? - PW
+## 19. How to Get a Remote Job After Online BCA Degree? - PW
 - Score: **14**
 - Source: PW
 - Published: Tue, 08 Dec 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUlobW9nczdHY2RPWDZ0dVo4NkV5LUJJS3BIY2dRLWpwWHV2ckNSdDJIcGpxakVjb1dLaUMxNS1BS3pwWVFQelpSUmtWSzd5aWtEZGUzNFJrelFpNjBCWjlucHA2MHRiUnlvYW40VU5aTElEZHFFV3ltUTluNlRyOXFGdzQ?oc=5
 
-## 19. ADX : Industrial ATtiny1616 board, Arduino IDE Ready - Hackster.io
+## 20. ADX : Industrial ATtiny1616 board, Arduino IDE Ready - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Tue, 07 Apr 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnpXMUZqWDJSOFlaN3k0VjExUTVWeHdLYXNiNjhLVDlIRko3UHFGaGlmQzFoUFlZc1NndFlwVWJyVHR3OGhPS1o2MUhlWm1xZ0hlMW5VaEJQZDhxcVh4X3l0QzhzdGppYk5oZ2F5RUs5UEFzWV9PYmhVWXBscHZ5VklmZC1jbEtteERTTkVvS1ZpbUE?oc=5
-
-## 20. WordPress Site Builder Closes – Devs Forced To Rebuild Client Sites - Search Engine Journal
-- Score: **14**
-- Source: Search Engine Journal
-- Published: Tue, 05 Mar 2024 08:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGhtVVJvMWUxQzhXVUNDeXdVMzlJcVN5d2N4YW5YNWdRaVYtcEhFVFJZNEg1Vkd1S2xFc09obmFmQ1dCRWcyNnp4dEdxX0VxNTNWQmtERXZiWS1qNlFtbThUeVJPX2NyZDBrUG1xODdVblZLaUxBYjBmd3VDTFA5MXAxQ0t6MWpGMlQxU2RhZDZIajc4anlOYnRmYzdsaVlfalUzRExHejRpOUFZMFE?oc=5
 
 ## 21. 10 Best Free One-Page WordPress Themes in 2026 - Hostinger
 - Score: **14**
