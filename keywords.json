@@ -10,6 +10,15 @@
       "learned_score": 84.4
     },
     {
+      "keyword": "texans vs commanders where to watch",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -29,15 +38,6 @@
     },
     {
       "keyword": "texans vs commanders last game",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "texans vs commanders injury report",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -127,7 +127,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "texans vs commanders odds",
+      "keyword": "texans vs commanders 2026",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -136,7 +136,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "texans vs commanders 2026",
+      "keyword": "texans vs commanders odds",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -155,6 +155,15 @@
     },
     {
       "keyword": "wordpress website price in pakistan",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "torry holt hall of fame",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -200,15 +209,6 @@
     },
     {
       "keyword": "torry holt nc state",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "torry holt net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -316,7 +316,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table live",
+      "keyword": "premier league table 2025/26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table 2025/26",
+      "keyword": "premier league table live",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -370,7 +370,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "russian tea cookies",
+      "keyword": "russian ukraine war",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -800,6 +800,101 @@
       ]
     },
     {
+      "pillar": "texans vs commanders where to watch",
+      "cluster": [
+        {
+          "keyword": "texans vs commanders where to watch",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "texans vs commanders last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texans vs commanders score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texans vs commanders prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders weather",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders history",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders 2026",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders pickdawgz",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs commanders",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
         {
@@ -826,16 +921,16 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "torry holt nc state",
+          "keyword": "torry holt hall of fame",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
         {
-          "keyword": "torry holt net worth",
+          "keyword": "torry holt nc state",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -905,101 +1000,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "texans vs commanders last game",
-      "cluster": [
-        {
-          "keyword": "texans vs commanders last game",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "texans vs commanders injury report",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "texans vs commanders score prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "texans vs commanders prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders weather",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders history",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders odds",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders 2026",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders pickdawgz",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "texans vs commanders",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
         }
       ]
     },
@@ -1107,7 +1107,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table live",
+          "keyword": "premier league table 2025/26",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1116,7 +1116,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table 2025/26",
+          "keyword": "premier league table live",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1379,7 +1379,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "russian tea cookies",
+          "keyword": "russian ukraine war",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
