@@ -46,7 +46,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texans vs commanders score prediction",
+      "keyword": "texans vs commanders injury report",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -127,7 +127,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "texans vs commanders 2026",
+      "keyword": "texans vs commanders channel",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -217,6 +217,24 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "mariannette miller-meeks net worth",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "mariannette miller-meeks voting record",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "dan crenshaw net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -271,15 +289,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "sophie cunningham net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "premier league table today",
       "intent": "informational",
       "demand": 64.0,
@@ -316,7 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table 2025/26",
+      "keyword": "premier league table live",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +334,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table live",
+      "keyword": "premier league table 2025/26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -379,24 +388,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "russian last names",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "torry holt finger",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "torry holt hands",
       "intent": "informational",
       "demand": 58.0,
@@ -415,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "torry holt draft",
+      "keyword": "torry holt finger",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -424,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "torry holt jersey",
+      "keyword": "torry holt draft",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +433,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "torry holt jersey",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "mariannette miller meeks",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "mariannette miller-meeks height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +478,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "dan crenshaw district",
+      "keyword": "dan crenshaw controversy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "dan crenshaw controversy",
+      "keyword": "dan crenshaw primary",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,15 +505,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sophie cunningham height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "sophie cunningham pointing",
       "intent": "informational",
       "demand": 58.0,
@@ -514,7 +514,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sophie cunningham partner",
+      "keyword": "sophie cunningham height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "sophie cunningham shoes",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -524,6 +533,15 @@
     },
     {
       "keyword": "sophie cunningham wife",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "sophie cunningham partner",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -542,6 +560,15 @@
     },
     {
       "keyword": "ndaa section 219",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "ndaa compliant drones",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,6 +604,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "russian alphabet",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "russian manicure",
       "intent": "informational",
       "demand": 52.0,
@@ -586,7 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "russian alphabet",
+      "keyword": "russian cursive",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -640,34 +676,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "marianne jean-baptiste",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "marianne cavill",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "marianne ginther",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "marianne flippo",
+      "keyword": "marianne fons",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -712,15 +721,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "ndaa status",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "ndaa compliant",
       "intent": "informational",
       "demand": 52.0,
@@ -739,7 +739,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "ndaa news",
+      "keyword": "ndaa passed",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -748,7 +748,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "ndaa passed",
+      "keyword": "ndaa status",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -821,7 +821,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texans vs commanders score prediction",
+          "keyword": "texans vs commanders injury report",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -857,7 +857,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "texans vs commanders 2026",
+          "keyword": "texans vs commanders channel",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -939,15 +939,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "torry holt finger",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "torry holt hands",
           "intent": "informational",
           "demand": 58.0,
@@ -966,6 +957,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "torry holt finger",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "torry holt draft",
           "intent": "informational",
           "demand": 58.0,
@@ -975,7 +975,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "torry holt jersey",
+          "keyword": "torry holt teams",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -984,7 +984,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "torry holt teams",
+          "keyword": "torry holt jersey",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1107,7 +1107,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table 2025/26",
+          "keyword": "premier league table live",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1116,7 +1116,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table live",
+          "keyword": "premier league table 2025/26",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1189,25 +1189,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sophie cunningham net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "sophie cunningham boyfriend",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sophie cunningham height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1225,7 +1207,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sophie cunningham partner",
+          "keyword": "sophie cunningham height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "sophie cunningham shoes",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1243,6 +1234,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "sophie cunningham partner",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "sophie cunningham",
           "intent": "informational",
           "demand": 52.0,
@@ -1250,6 +1250,47 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "mariannette miller-meeks net worth",
+      "cluster": [
+        {
+          "keyword": "mariannette miller-meeks net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "mariannette miller-meeks voting record",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "mariannette miller meeks",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mariannette miller-meeks height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         }
       ]
     },
@@ -1320,7 +1361,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "dan crenshaw district",
+          "keyword": "dan crenshaw controversy",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1329,7 +1370,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "dan crenshaw controversy",
+          "keyword": "dan crenshaw primary",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1388,15 +1429,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "russian last names",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "russian blue",
           "intent": "informational",
           "demand": 52.0,
@@ -1415,6 +1447,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "russian alphabet",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "russian manicure",
           "intent": "informational",
           "demand": 52.0,
@@ -1424,7 +1465,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "russian alphabet",
+          "keyword": "russian cursive",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1444,24 +1485,19 @@
       ]
     },
     {
-      "pillar": "mariannette miller meeks",
+      "pillar": "ndaa section 219",
       "cluster": [
         {
-          "keyword": "mariannette miller meeks",
+          "keyword": "ndaa section 219",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "ndaa section 219",
-      "cluster": [
+        },
         {
-          "keyword": "ndaa section 219",
+          "keyword": "ndaa compliant drones",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1497,15 +1533,6 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "ndaa status",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
           "keyword": "ndaa compliant",
           "intent": "informational",
           "demand": 52.0,
@@ -1524,7 +1551,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "ndaa news",
+          "keyword": "ndaa passed",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1533,7 +1560,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "ndaa passed",
+          "keyword": "ndaa status",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1592,34 +1619,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "marianne jean-baptiste",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "marianne cavill",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "marianne ginther",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "marianne flippo",
+          "keyword": "marianne fons",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
