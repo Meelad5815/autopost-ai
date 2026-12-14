@@ -91,15 +91,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "premier league table 1 to 10",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "texans vs commanders prediction",
       "intent": "informational",
       "demand": 76.0,
@@ -127,7 +118,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "texans vs commanders channel",
+      "keyword": "texans vs commanders score",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -208,25 +199,25 @@
       "learned_score": 61.0
     },
     {
+      "keyword": "russian school of math",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "russian gulch state park",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "torry holt nc state",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "mariannette miller-meeks net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "mariannette miller-meeks voting record",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -289,6 +280,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "sophie cunningham net worth",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "premier league table today",
       "intent": "informational",
       "demand": 64.0,
@@ -316,7 +316,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table 25/26",
+      "keyword": "premier league table live",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +325,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table live",
+      "keyword": "premier league table 25/26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,7 +343,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "premier league table 2025",
+      "keyword": "premier league table 26/27",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "premier league table calculator",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -370,16 +379,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "russian sleep experiment",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "russian ukraine war",
+      "keyword": "torry holt finger",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "torry holt finger",
+      "keyword": "torry holt career",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +433,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "torry holt jersey",
+      "keyword": "marianne's ice cream",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "marianne's avocado oil",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -443,15 +452,6 @@
     },
     {
       "keyword": "mariannette miller meeks",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mariannette miller-meeks height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,15 +505,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sophie cunningham pointing",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "sophie cunningham height",
       "intent": "informational",
       "demand": 58.0,
@@ -523,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sophie cunningham shoes",
+      "keyword": "sophie cunningham pointing",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,15 +559,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ndaa compliant drones",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "ndaa 2027 status",
       "intent": "informational",
       "demand": 58.0,
@@ -586,25 +568,16 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "russian river",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "russian blue",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "russian flag",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "russian alphabet",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -622,7 +595,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "russian cursive",
+      "keyword": "russian flag",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "russian hill",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -649,6 +631,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "marianne williamson",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "marianne faithfull",
       "intent": "informational",
       "demand": 52.0,
@@ -667,7 +658,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "marianne williamson",
+      "keyword": "marianne's sf",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -676,7 +667,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "marianne fons",
+      "keyword": "marianne flippo",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -730,6 +721,24 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "ndaa compliance",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ndaa israel",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "ndaa vote",
       "intent": "informational",
       "demand": 52.0,
@@ -740,15 +749,6 @@
     },
     {
       "keyword": "ndaa passed",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "ndaa status",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -857,7 +857,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "texans vs commanders channel",
+          "keyword": "texans vs commanders score",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -939,6 +939,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "torry holt finger",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "torry holt hands",
           "intent": "informational",
           "demand": 58.0,
@@ -957,7 +966,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "torry holt finger",
+          "keyword": "torry holt career",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -976,15 +985,6 @@
         },
         {
           "keyword": "torry holt teams",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "torry holt jersey",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1062,15 +1062,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "premier league table 1 to 10",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
           "keyword": "premier league table today",
           "intent": "informational",
           "demand": 64.0,
@@ -1098,7 +1089,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table 25/26",
+          "keyword": "premier league table live",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1107,7 +1098,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table live",
+          "keyword": "premier league table 25/26",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1125,7 +1116,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "premier league table 2025",
+          "keyword": "premier league table 26/27",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "premier league table calculator",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1189,16 +1189,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sophie cunningham boyfriend",
+          "keyword": "sophie cunningham net worth",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 59.8
         },
         {
-          "keyword": "sophie cunningham pointing",
+          "keyword": "sophie cunningham boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1216,7 +1216,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sophie cunningham shoes",
+          "keyword": "sophie cunningham pointing",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1254,10 +1254,10 @@
       ]
     },
     {
-      "pillar": "mariannette miller-meeks net worth",
+      "pillar": "russian school of math",
       "cluster": [
         {
-          "keyword": "mariannette miller-meeks net worth",
+          "keyword": "russian school of math",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1266,7 +1266,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mariannette miller-meeks voting record",
+          "keyword": "russian gulch state park",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1275,7 +1275,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mariannette miller meeks",
+          "keyword": "russian to english",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1284,13 +1284,67 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mariannette miller-meeks height",
+          "keyword": "russian tea cakes",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        },
+        {
+          "keyword": "russian river",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "russian blue",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "russian manicure",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "russian flag",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "russian hill",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "russian",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
         }
       ]
     },
@@ -1390,10 +1444,10 @@
       ]
     },
     {
-      "pillar": "russian to english",
+      "pillar": "marianne's ice cream",
       "cluster": [
         {
-          "keyword": "russian to english",
+          "keyword": "marianne's ice cream",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1402,7 +1456,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "russian tea cakes",
+          "keyword": "marianne's avocado oil",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1411,76 +1465,27 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "russian sleep experiment",
+          "keyword": "marianne's sf",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "mariannette miller meeks",
+      "cluster": [
+        {
+          "keyword": "mariannette miller meeks",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        },
-        {
-          "keyword": "russian ukraine war",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "russian blue",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "russian flag",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "russian alphabet",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "russian manicure",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "russian cursive",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "russian",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     },
@@ -1489,15 +1494,6 @@
       "cluster": [
         {
           "keyword": "ndaa section 219",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ndaa compliant drones",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1542,6 +1538,24 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "ndaa compliance",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ndaa israel",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "ndaa vote",
           "intent": "informational",
           "demand": 52.0,
@@ -1552,15 +1566,6 @@
         },
         {
           "keyword": "ndaa passed",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "ndaa status",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1592,6 +1597,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "marianne williamson",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "marianne faithfull",
           "intent": "informational",
           "demand": 52.0,
@@ -1610,16 +1624,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "marianne williamson",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "marianne fons",
+          "keyword": "marianne flippo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
