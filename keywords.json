@@ -10,16 +10,16 @@
       "learned_score": 84.4
     },
     {
-      "keyword": "new orleans pelicans vs sacramento kings prediction",
+      "keyword": "new orleans pelicans vs sacramento kings last game",
       "intent": "informational",
       "demand": 82.0,
-      "competition": 20.0,
-      "ranking_probability": 81.4,
+      "competition": 10.0,
+      "ranking_probability": 84.4,
       "learning_boost": 0.0,
-      "learned_score": 81.4
+      "learned_score": 84.4
     },
     {
-      "keyword": "new orleans pelicans vs sacramento kings live",
+      "keyword": "new orleans pelicans vs sacramento kings prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 20.0,
@@ -37,7 +37,7 @@
       "learned_score": 81.4
     },
     {
-      "keyword": "new orleans pelicans vs sacramento kings stats",
+      "keyword": "new orleans pelicans vs sacramento kings match",
       "intent": "informational",
       "demand": 82.0,
       "competition": 20.0,
@@ -46,7 +46,7 @@
       "learned_score": 81.4
     },
     {
-      "keyword": "new orleans pelicans vs sacramento kings match",
+      "keyword": "new orleans pelicans vs sacramento kings stats",
       "intent": "informational",
       "demand": 82.0,
       "competition": 20.0,
@@ -136,15 +136,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "avengers endgame encore post credit scene",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "instagram crashes when i open reels",
       "intent": "informational",
       "demand": 70.0,
@@ -190,6 +181,24 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "internet outage san antonio today",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "kickapoo traditional tribe of texas",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "avengers endgame encore tickets",
       "intent": "informational",
       "demand": 64.0,
@@ -208,7 +217,34 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "avengers endgame encore (2026)",
+      "keyword": "avengers endgame encore showtimes",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "avengers endgame re release",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "internet outage san antonio",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "internet outage new braunfels",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -289,15 +325,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "instagram crashing when searching",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "willer ditta fc 26",
       "intent": "informational",
       "demand": 64.0,
@@ -334,6 +361,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "tarkov maintenance compensation",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "tarkov maintenance time",
       "intent": "informational",
       "demand": 58.0,
@@ -361,7 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tarkov maintenance status",
+      "keyword": "tarkov maintenance timer",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -370,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tarkov maintenance timer",
+      "keyword": "tarkov maintenance status",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -389,15 +425,6 @@
     },
     {
       "keyword": "tarkov maintenance website",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "reddit tarkov maintenance",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,16 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "internet outage texas",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "internet outage california",
+      "keyword": "internet outages today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,15 +505,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "internet outages today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "internet outage spectrum",
       "intent": "informational",
       "demand": 58.0,
@@ -505,16 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "internet outage now",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "internet outage news",
+      "keyword": "internet outage texas",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,15 +559,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "trump news yahoo",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "trump news fox",
       "intent": "informational",
       "demand": 58.0,
@@ -577,7 +568,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "trump news youtube",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "instagram crashing today",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "instagram crashing reddit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,25 +649,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "willer ditta esposa",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "willer ditta colombia",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "willer ditta height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "willer ditta lesion",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "willer ditta wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,7 +739,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jordan carrillo teams",
+      "keyword": "jordan carrillo estatura",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,6 +784,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "xqc cache",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "xqc stream",
       "intent": "informational",
       "demand": 52.0,
@@ -793,16 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "xqc cache",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "xqc live",
+      "keyword": "xqc claude",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -820,16 +829,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "kickback jacks",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "kickin it",
+      "keyword": "kickapoo casino",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -847,25 +847,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "kickin crab",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "kicks crew",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "kick buttowski",
+      "keyword": "kickin it",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -937,7 +919,25 @@
       "learned_score": 38.2
     },
     {
+      "keyword": "kickapoo",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
       "keyword": "kickoff",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "kicker",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -960,16 +960,16 @@
           "learned_score": 84.4
         },
         {
-          "keyword": "new orleans pelicans vs sacramento kings prediction",
+          "keyword": "new orleans pelicans vs sacramento kings last game",
           "intent": "informational",
           "demand": 82.0,
-          "competition": 20.0,
-          "ranking_probability": 81.4,
+          "competition": 10.0,
+          "ranking_probability": 84.4,
           "learning_boost": 0.0,
-          "learned_score": 81.4
+          "learned_score": 84.4
         },
         {
-          "keyword": "new orleans pelicans vs sacramento kings live",
+          "keyword": "new orleans pelicans vs sacramento kings prediction",
           "intent": "informational",
           "demand": 82.0,
           "competition": 20.0,
@@ -987,7 +987,7 @@
           "learned_score": 81.4
         },
         {
-          "keyword": "new orleans pelicans vs sacramento kings stats",
+          "keyword": "new orleans pelicans vs sacramento kings match",
           "intent": "informational",
           "demand": 82.0,
           "competition": 20.0,
@@ -996,7 +996,7 @@
           "learned_score": 81.4
         },
         {
-          "keyword": "new orleans pelicans vs sacramento kings match",
+          "keyword": "new orleans pelicans vs sacramento kings stats",
           "intent": "informational",
           "demand": 82.0,
           "competition": 20.0,
@@ -1119,16 +1119,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "instagram crashing when searching",
+          "keyword": "instagram crashing today",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
         {
-          "keyword": "instagram crashing today",
+          "keyword": "instagram crashing reddit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1198,17 +1198,8 @@
       ]
     },
     {
-      "pillar": "avengers endgame encore post credit scene",
+      "pillar": "avengers endgame encore release date",
       "cluster": [
-        {
-          "keyword": "avengers endgame encore post credit scene",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
         {
           "keyword": "avengers endgame encore release date",
           "intent": "informational",
@@ -1246,7 +1237,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "avengers endgame encore (2026)",
+          "keyword": "avengers endgame encore showtimes",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "avengers endgame re release",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1305,6 +1305,33 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "internet outage san antonio today",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "internet outage san antonio",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "internet outage new braunfels",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "internet outage near me",
           "intent": "informational",
           "demand": 64.0,
@@ -1314,16 +1341,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "internet outage texas",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "internet outage california",
+          "keyword": "internet outages today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1341,15 +1359,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "internet outages today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "internet outage spectrum",
           "intent": "informational",
           "demand": 58.0,
@@ -1359,16 +1368,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "internet outage now",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "internet outage news",
+          "keyword": "internet outage texas",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1384,6 +1384,38 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "kickapoo traditional tribe of texas",
+      "cluster": [
+        {
+          "keyword": "kickapoo traditional tribe of texas",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "kickapoo casino",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "kickapoo",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
         }
       ]
     },
@@ -1454,7 +1486,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "trump news yahoo",
+          "keyword": "trump news fox",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1463,7 +1495,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "trump news fox",
+          "keyword": "trump news youtube",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1540,25 +1572,25 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "willer ditta esposa",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willer ditta colombia",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "willer ditta height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willer ditta lesion",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willer ditta wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1653,7 +1685,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jordan carrillo teams",
+          "keyword": "jordan carrillo estatura",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1677,6 +1709,15 @@
       "cluster": [
         {
           "keyword": "tarkov maintenance today",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "tarkov maintenance compensation",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1712,7 +1753,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tarkov maintenance status",
+          "keyword": "tarkov maintenance timer",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1721,7 +1762,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tarkov maintenance timer",
+          "keyword": "tarkov maintenance status",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1755,20 +1796,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "reddit tarkov maintenance",
-      "cluster": [
-        {
-          "keyword": "reddit tarkov maintenance",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         }
       ]
     },
@@ -1821,6 +1848,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "xqc cache",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "xqc stream",
           "intent": "informational",
           "demand": 52.0,
@@ -1839,16 +1875,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "xqc cache",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "xqc live",
+          "keyword": "xqc claude",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1882,56 +1909,10 @@
       ]
     },
     {
-      "pillar": "kickback jacks",
-      "cluster": [
-        {
-          "keyword": "kickback jacks",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "kickin it",
-      "cluster": [
-        {
-          "keyword": "kickin it",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "kickin crab",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "kick streaming",
       "cluster": [
         {
           "keyword": "kick streaming",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "kick buttowski",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1951,10 +1932,10 @@
       ]
     },
     {
-      "pillar": "kicks crew",
+      "pillar": "kickin it",
       "cluster": [
         {
-          "keyword": "kicks crew",
+          "keyword": "kickin it",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1983,6 +1964,20 @@
       "cluster": [
         {
           "keyword": "kickoff",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "kicker",
+      "cluster": [
+        {
+          "keyword": "kicker",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
