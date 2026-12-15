@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "karl anthony towns stats vs rockets",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "how much does it cost to build a wordpress website",
       "intent": "informational",
       "demand": 70.0,
@@ -100,7 +91,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "only murders in london next episode",
+      "keyword": "only murders in london release date",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -109,7 +100,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "only murders in london season 1",
+      "keyword": "only murders in london next episode",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -137,6 +128,15 @@
     },
     {
       "keyword": "zilla fatu and jacob fatu",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "chris hemsworth daughter in thor",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -289,6 +289,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "karl anthony towns age",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "kevin feige net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -326,6 +335,15 @@
     },
     {
       "keyword": "kendal grey nxt champion",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "kendal grey wwe husband",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chris hemsworth wife",
+      "keyword": "chris hemsworth daughter",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chris hemsworth daughter",
+      "keyword": "chris hemsworth wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,15 +505,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chris hemsworth children",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "chris evans movies",
       "intent": "informational",
       "demand": 58.0,
@@ -532,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chris evans ransom",
+      "keyword": "chris evans doomsday",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -542,24 +551,6 @@
     },
     {
       "keyword": "chris evans kids",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "immigration lawyer texas",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "immigration lawyer california",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,15 +676,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kendal grey bf",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "kendal grey youtuber",
       "intent": "informational",
       "demand": 58.0,
@@ -712,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wren sinclair boyfriend",
+      "keyword": "wren sinclair ethnicity",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wren sinclair ethnicity",
+      "keyword": "wren sinclair boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -874,6 +856,24 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "immigration seattle",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "immigration portland",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "immigration lawyer",
       "intent": "informational",
       "demand": 52.0,
@@ -947,101 +947,6 @@
     }
   ],
   "clusters": [
-    {
-      "pillar": "karl anthony towns stats vs rockets",
-      "cluster": [
-        {
-          "keyword": "karl anthony towns stats vs rockets",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "karl anthony towns vs rockets",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "karl anthony towns knicks future",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "karl anthony towns stats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns injury",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns contract",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns height",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns wife",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns trade",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "karl anthony towns",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
     {
       "pillar": "how much does it cost to build a wordpress website",
       "cluster": [
@@ -1191,7 +1096,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "only murders in london next episode",
+          "keyword": "only murders in london release date",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1200,7 +1105,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "only murders in london season 1",
+          "keyword": "only murders in london next episode",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1243,6 +1148,101 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "karl anthony towns vs rockets",
+      "cluster": [
+        {
+          "keyword": "karl anthony towns vs rockets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "karl anthony towns knicks future",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "karl anthony towns stats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns injury",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns contract",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns height",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns wife",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns trade",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns age",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "karl anthony towns",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         }
       ]
     },
@@ -1388,10 +1388,10 @@
       ]
     },
     {
-      "pillar": "kendal grey and wren sinclair",
+      "pillar": "chris hemsworth daughter in thor",
       "cluster": [
         {
-          "keyword": "kendal grey and wren sinclair",
+          "keyword": "chris hemsworth daughter in thor",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1399,83 +1399,6 @@
           "learning_boost": 0.0,
           "learned_score": 67.0
         },
-        {
-          "keyword": "kendal grey nxt champion",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kendal grey nxt",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey wrestler",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey injury",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey cagematch",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey bf",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey youtuber",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kendal grey",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "chris hemsworth net worth",
-      "cluster": [
         {
           "keyword": "chris hemsworth net worth",
           "intent": "informational",
@@ -1513,7 +1436,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "chris hemsworth wife",
+          "keyword": "chris hemsworth daughter",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1522,7 +1445,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chris hemsworth daughter",
+          "keyword": "chris hemsworth wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1576,15 +1499,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chris hemsworth children",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "chris evans movies",
           "intent": "informational",
           "demand": 58.0,
@@ -1621,7 +1535,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chris evans ransom",
+          "keyword": "chris evans doomsday",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1649,6 +1563,92 @@
         },
         {
           "keyword": "chris evans",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "kendal grey and wren sinclair",
+      "cluster": [
+        {
+          "keyword": "kendal grey and wren sinclair",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "kendal grey nxt champion",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kendal grey wwe husband",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kendal grey nxt",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kendal grey wrestler",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kendal grey injury",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kendal grey cagematch",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kendal grey youtuber",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kendal grey",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1775,7 +1775,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wren sinclair boyfriend",
+          "keyword": "wren sinclair ethnicity",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1784,7 +1784,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wren sinclair ethnicity",
+          "keyword": "wren sinclair boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1849,26 +1849,8 @@
       ]
     },
     {
-      "pillar": "immigration lawyer texas",
+      "pillar": "immigration reform news",
       "cluster": [
-        {
-          "keyword": "immigration lawyer texas",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "immigration lawyer california",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "immigration reform news",
           "intent": "informational",
@@ -1898,6 +1880,24 @@
         },
         {
           "keyword": "immigration reform",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "immigration seattle",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "immigration portland",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
