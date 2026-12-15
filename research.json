@@ -1,94 +1,98 @@
 {
-  "generated_at": "2026-12-14T06:46:57.433359+00:00",
+  "generated_at": "2026-12-15T03:19:47.648892+00:00",
   "feed_count": 8,
-  "item_count": 160,
+  "item_count": 40,
   "items": [
     {
-      "title": "tarkov maintenance",
+      "title": "zilla fatu",
       "source": "google_trends_us"
     },
     {
-      "title": "avengers endgame",
+      "title": "chris hemsworth",
       "source": "google_trends_us"
     },
     {
-      "title": "xqc",
+      "title": "chris evans",
       "source": "google_trends_us"
     },
     {
-      "title": "internet outage",
+      "title": "only murders in london",
       "source": "google_trends_us"
     },
     {
-      "title": "kick",
+      "title": "immigration",
       "source": "google_trends_us"
     },
     {
-      "title": "trump news",
+      "title": "karl anthony towns",
       "source": "google_trends_us"
     },
     {
-      "title": "new orleans pelicans vs sacramento kings",
+      "title": "kevin feige",
       "source": "google_trends_us"
     },
     {
-      "title": "instagram crash",
+      "title": "kendal grey",
       "source": "google_trends_us"
     },
     {
-      "title": "willer ditta",
+      "title": "wren sinclair",
       "source": "google_trends_us"
     },
     {
-      "title": "jordan carrillo",
+      "title": "owen wilson",
       "source": "google_trends_us"
     },
     {
-      "title": "binance",
+      "title": "new zealand vs bangladesh",
       "source": "google_trends_pk"
     },
     {
-      "title": "news",
+      "title": "multan sultans",
       "source": "google_trends_pk"
     },
     {
-      "title": "email",
+      "title": "aditi rao hydari",
       "source": "google_trends_pk"
     },
     {
-      "title": "waseem mukhtar",
+      "title": "harry brook",
       "source": "google_trends_pk"
     },
     {
-      "title": "cars",
+      "title": "g20",
       "source": "google_trends_pk"
     },
     {
-      "title": "ahaan panday",
+      "title": "momina iqbal",
       "source": "google_trends_pk"
     },
     {
-      "title": "cbd route 47 electric tram",
+      "title": "birthday wishes",
       "source": "google_trends_pk"
     },
     {
-      "title": "برق",
+      "title": "پنجاب",
       "source": "google_trends_pk"
     },
     {
-      "title": "jer vs nam",
+      "title": "پاکستان",
       "source": "google_trends_pk"
     },
     {
-      "title": "whatsapp down",
+      "title": "silver palace codes",
       "source": "google_trends_pk"
     },
     {
-      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "title": "Tuning evaluation metrics to your agent's domain",
       "source": "google_developers"
     },
     {
-      "title": "What's new in TensorFlow 2.22",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "source": "google_developers"
+    },
+    {
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
       "source": "google_developers"
     },
     {
@@ -96,7 +100,7 @@
       "source": "google_developers"
     },
     {
-      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "title": "What's new in TensorFlow 2.22",
       "source": "google_developers"
     },
     {
@@ -104,11 +108,15 @@
       "source": "google_developers"
     },
     {
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "source": "google_developers"
+    },
+    {
       "title": "Bringing Health AI to the Edge with MedGemma 2",
       "source": "google_developers"
     },
     {
-      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "title": "On-device structured decisions in Google AI Edge Gallery",
       "source": "google_developers"
     },
     {
@@ -116,19 +124,19 @@
       "source": "google_developers"
     },
     {
-      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-      "source": "google_developers"
-    },
-    {
       "title": "Catch token misuse with Agent Anomaly Detection",
       "source": "google_developers"
     },
     {
-      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "source": "google_developers"
     },
     {
       "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+      "source": "google_developers"
+    },
+    {
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
       "source": "google_developers"
     },
     {
@@ -154,341 +162,11 @@
     {
       "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
       "source": "google_developers"
-    },
-    {
-      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-      "source": "google_developers"
-    },
-    {
-      "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-      "source": "google_developers"
-    },
-    {
-      "title": "electrocatalysis research through a human–AI–automation framework - Nature",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations - Pulse 2.0",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Top-Expert-Dominating AI Accelerates Toward 2028: Securing Infrastructure, APIs, and Endpoints Against Autonomous White-Collar Automation + Video - Howl.Link",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI Supply Chain Talent: Why Entry-Level Roles Matter - Supply &amp; Demand Chain Executive",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Focus on stores, AI and automation sees Ikea land in RTIH and 3D Cloud's Retailers of the Year series - Retail Technology Innovation Hub",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Use Decision-Making to Bring AI Agents to Supply Chain - Material Handling &amp; Logistics",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Rising Construction Bankruptcies Put Cash Flow and AI Automation in Focus - For Construction Pros",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Anthropic warns that AI research automation risks are becoming harder to assess - Security Affairs",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Sphere Closes 2026 With Six Industry Awards in AI, Automation and Construction - The Columbus Dispatch",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Emerson expands Aspen Unified with industrial AI, automation &amp; risk analysis tools - Indian Chemical News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "When not to automate workflows: An enterprise guide - TechTarget",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Zocks Joins Anthropic Claude Marketplace to Scale AI Automation for Wealth Management - FF News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "If AI Saved 80% of Your Accounting Team’s Time, What Would the Team Look Like? - CPA Practice Advisor",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "China Popcast: Returnee grads, AI automation and China's new workplace - CGTN",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Understanding the acceleration in AI capabilities - Anthropic",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "How Technology, Geopolitics, and Energy Could Redraw the Global Manufacturing Map - Boston Consulting Group",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Nventr: Interview With Jito Chadha About Agentic AI Workflows And Enterprise Automation - Pulse 2.0",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Balancing AI, Automation, and Human Intervention in Live Linear Streaming - Streaming Media",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Job postings show early signs of AI automation impact - Federal Reserve Bank of Dallas",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Top 3 Automation Stocks With Earnings Growth Over 49% To Watch - Yahoo Finance",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI automation for legacy systems and existing workflows - TechTarget",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces - Semiconductor Engineering",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Artificial intelligence and complex workplace automation - KarloBag.eu",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Google Integrates Gemini AI Agents Into Workspace With New Minis And Enterprise Automation Tools - Pulse 2.0",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Broadcom’s Paul Miller: AI, Automation Could Help SOCs Counter Automated Cyberattacks - GovCon Wire",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Why we should prepare for the AI layoff trap - The Daily Star",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Mouser Expands its Distribution Business by Increasing Inventory in Industrial Automation to Support Smart Factories, AI and Robotics - The Manila Times",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Is Rockwell Automation (ROK) Fully Valued On Its New NVIDIA AI Integration? - Simply Wall St",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Google’s Year In Search, A Fast Spam Update &amp; AI Slop Signals – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Analytics adds Search Generative AI report - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Updates Guidance On AI SEO With More Actionable Advice - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google's New Search Data Is Revealing the Winners and Losers of AI - Business Insider",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Acutis SEO Expands Google and AI Search Service for Businesses Across Ireland - Yahoo Finance",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Should You Hire an AI SEO Agency? - Business.com",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "AI for SEO: How to Show Up Everywhere Your Customers Search - Social Media Examiner",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "What Is LLM SEO and How to Do It (2026) - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Adds AI Clicks, Shares 5 Tips: DesignRush SEO Roundup - DesignRush",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Why SEO must earn the trust of buyers’ AI agents - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites SEO Docs - Search Engine Roundtable",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Create &amp; capture demand in the AI Search era - Think with Google US - Google Business Profile",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "How To Rank Higher on Google: 9 SEO Tactics - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google search quality raters guidelines updated for multipart queries - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months - Search Engine Roundtable",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Rank for Google Near Me for Retailers and Win Visits (2026) - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Announces December 2026 Spam Update - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Local SEO Tips: 7 Tactics To Rank Higher (2026) - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Old Pages Can Still Rate High, Google’s Rater Guidelines Say - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "How Long Does SEO Take? Month-by-Month Results Timeline (2026) - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Prime local SEO tips and tricks that impact organic and AI search - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Hotel SEO: The Complete Guide to Better Rankings in 2026 - By Linda Pashaj - Hotel News Resource",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Reveals AI Click Data &amp; How It Picks Sources – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Rater Guidelines Update: Old Pages and Fake Dates - Digital Boom",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Social Media SEO: Tips for Search Visibility (2027) - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Leipzig-Webdesign’s Marcus Lux Reports 166.5% More Google AI Search Impressions - The Detroit News",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "How To Run an SEO Campaign in 2027: Step-by-Step Guide - Shopify",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google’s Expansion Of Personal Intelligence Will Change SEO - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Adds API For Search Console AI Performance Data &amp; Platform Properties - Search Engine Roundtable",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Search Console API gains AI performance data and platform properties support - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Sitetrail outlines its AI roadmap for WordPress and Google Workspace - USA Today",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "12 Best WordPress Speed Optimization Plugins Tested - Search Engine Journal",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Automattic Acquires Miles–a WordPress Design AI Agent - Automattic",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet - wiz.io",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins - BleepingComputer",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress - TechCrunch",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year - Search Engine Journal",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "The short life of the “Christmas Society,” a Gilded Age charity for poor children led by a society scion - Ephemeral New York",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress pricing in 2026 – how much does a WordPress website cost? - Hostinger",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Why is my WordPress site so slow? 7 reasons and fixes - One.com",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress MCP Adapter: Setup, Limits, and When a Plugin Is Easier - Themeisle",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Why WordPress developer certification matters for agencies - Automattic",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Open-sourcing Machine Translation, our second WordPress plugin - Rest of World",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress Kubio Plugin Supply Chain Attack Creates Rogue Admins: Check Sites Now - Rescana",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "5 Best WordPress MCP Server Plugins in 2026 (Honest Comparison) - Themeisle",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "How to use WordPress: A complete guide to building a WordPress website - Hostinger",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Moving from WordPress.com to WordPress.org: a complete guide - Hostinger",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching - SecurityWeek",
-      "source": "google_news_wordpress"
     }
   ],
   "improvement_queue": [
     "Review local-AI prompts and AI-tool topics for freshness.",
-    "Review SEO/content rules against current Google Search guidance.",
-    "Refresh Shopify topic clusters.",
-    "Refresh WordPress topic clusters."
+    "Review SEO/content rules against current Google Search guidance."
   ],
   "policy": {
     "public_google_feeds_only": true,
