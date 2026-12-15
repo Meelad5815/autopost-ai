@@ -28,15 +28,6 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "karl anthony towns vs rockets",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -109,6 +100,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "karl anthony towns double double streak",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "owen wilson movies and tv shows",
       "intent": "informational",
       "demand": 70.0,
@@ -172,7 +172,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "karl anthony towns knicks future",
+      "keyword": "karl anthony towns open market",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -188,15 +188,6 @@
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
-    },
-    {
-      "keyword": "chris hemsworth net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
     },
     {
       "keyword": "chris evans kai cenat",
@@ -316,7 +307,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin feige miles morales",
+      "keyword": "kevin feige james gunn",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +316,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kevin feige admits mistake",
+      "keyword": "kevin feige miles morales",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "zilla fatu mom",
+      "keyword": "zilla fatu girlfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -497,6 +488,15 @@
     },
     {
       "keyword": "chris hemsworth brother",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "chris hemsworth children",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wren sinclair ethnicity",
+      "keyword": "wren sinclair boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "wren sinclair boyfriend",
+      "keyword": "wren sinclair ethnicity",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -856,7 +856,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "immigration seattle",
+      "keyword": "immigration houston",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -865,7 +865,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "immigration portland",
+      "keyword": "immigration dallas",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1037,7 +1037,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "zilla fatu mom",
+          "keyword": "zilla fatu girlfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1152,19 +1152,65 @@
       ]
     },
     {
-      "pillar": "karl anthony towns vs rockets",
+      "pillar": "what is the price of website development",
       "cluster": [
         {
-          "keyword": "karl anthony towns vs rockets",
+          "keyword": "what is the price of website development",
           "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
           "learning_boost": 0.0,
-          "learned_score": 75.4
+          "learned_score": 73.0
+        }
+      ]
+    },
+    {
+      "pillar": "wordpress website development price in pakistan",
+      "cluster": [
+        {
+          "keyword": "wordpress website development price in pakistan",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
         },
         {
-          "keyword": "karl anthony towns knicks future",
+          "keyword": "wordpress website development cost in india",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "wordpress website price in pakistan",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        }
+      ]
+    },
+    {
+      "pillar": "karl anthony towns double double streak",
+      "cluster": [
+        {
+          "keyword": "karl anthony towns double double streak",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "karl anthony towns open market",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1243,52 +1289,6 @@
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "what is the price of website development",
-      "cluster": [
-        {
-          "keyword": "what is the price of website development",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "wordpress website development price in pakistan",
-      "cluster": [
-        {
-          "keyword": "wordpress website development price in pakistan",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "wordpress website development cost in india",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "wordpress website price in pakistan",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
         }
       ]
     },
@@ -1400,15 +1400,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "chris hemsworth net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "chris evans kai cenat",
           "intent": "informational",
           "demand": 64.0,
@@ -1491,6 +1482,15 @@
         },
         {
           "keyword": "chris hemsworth brother",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "chris hemsworth children",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1680,7 +1680,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin feige miles morales",
+          "keyword": "kevin feige james gunn",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1689,7 +1689,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kevin feige admits mistake",
+          "keyword": "kevin feige miles morales",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1775,7 +1775,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wren sinclair ethnicity",
+          "keyword": "wren sinclair boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1784,7 +1784,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "wren sinclair boyfriend",
+          "keyword": "wren sinclair ethnicity",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1888,7 +1888,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "immigration seattle",
+          "keyword": "immigration houston",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1897,7 +1897,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "immigration portland",
+          "keyword": "immigration dallas",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
