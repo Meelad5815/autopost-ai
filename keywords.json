@@ -10,6 +10,15 @@
       "learned_score": 84.4
     },
     {
+      "keyword": "india vs south africa today match live",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 20.0,
+      "ranking_probability": 81.4,
+      "learning_boost": 0.0,
+      "learned_score": 81.4
+    },
+    {
       "keyword": "india vs south africa women test",
       "intent": "informational",
       "demand": 82.0,
@@ -29,15 +38,6 @@
     },
     {
       "keyword": "india vs south africa t20 2026",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "india vs south africa test series",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -163,15 +163,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "school closings and delays defiance ohio",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "nyt spelling bee 12 15 26",
       "intent": "informational",
       "demand": 70.0,
@@ -227,6 +218,15 @@
     },
     {
       "keyword": "school closings and delays today",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "school closings and delays cincinnati",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -316,7 +316,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "week 15 defense rankings 2026",
+      "keyword": "week 15 defense rankings roto",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -334,7 +334,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "week 15 defense rankings roto",
+      "keyword": "week 15 defense rankings 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -503,15 +503,6 @@
       "ranking_probability": 59.8,
       "learning_boost": 0.0,
       "learned_score": 59.8
-    },
-    {
-      "keyword": "haiti vs",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 70.0,
-      "ranking_probability": 53.8,
-      "learning_boost": 0.0,
-      "learned_score": 53.8
     },
     {
       "keyword": "housing market recession",
@@ -811,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "espncricinfo ipl",
+      "keyword": "espncricinfo live",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -820,7 +811,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "espncricinfo live",
+      "keyword": "espncricinfo ipl",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -901,6 +892,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "haitian flag",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "wkyt",
       "intent": "informational",
       "demand": 46.0,
@@ -960,6 +960,15 @@
           "learned_score": 84.4
         },
         {
+          "keyword": "india vs south africa today match live",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 20.0,
+          "ranking_probability": 81.4,
+          "learning_boost": 0.0,
+          "learned_score": 81.4
+        },
+        {
           "keyword": "india vs south africa women test",
           "intent": "informational",
           "demand": 82.0,
@@ -979,15 +988,6 @@
         },
         {
           "keyword": "india vs south africa t20 2026",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "india vs south africa test series",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -1119,16 +1119,16 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "school closings and delays defiance ohio",
+          "keyword": "school closings and delays today",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 70.0
+          "learned_score": 67.0
         },
         {
-          "keyword": "school closings and delays today",
+          "keyword": "school closings and delays cincinnati",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1350,7 +1350,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "week 15 defense rankings 2026",
+          "keyword": "week 15 defense rankings roto",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1368,7 +1368,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "week 15 defense rankings roto",
+          "keyword": "week 15 defense rankings 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1398,15 +1398,6 @@
           "ranking_probability": 68.2,
           "learning_boost": 0.0,
           "learned_score": 68.2
-        },
-        {
-          "keyword": "haiti vs",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 70.0,
-          "ranking_probability": 53.8,
-          "learning_boost": 0.0,
-          "learned_score": 53.8
         },
         {
           "keyword": "haiti news",
@@ -1753,7 +1744,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "espncricinfo ipl",
+          "keyword": "espncricinfo live",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1762,7 +1753,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "espncricinfo live",
+          "keyword": "espncricinfo ipl",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1849,6 +1840,15 @@
         },
         {
           "keyword": "haitian food",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "haitian flag",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
