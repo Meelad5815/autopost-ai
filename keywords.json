@@ -82,15 +82,6 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "hurricanes vs blue jackets game log",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "flames vs sabres last 10 games",
       "intent": "informational",
       "demand": 82.0,
@@ -119,15 +110,6 @@
     },
     {
       "keyword": "panthers vs bruins last game",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "panthers vs bruins game tonight",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -182,6 +164,15 @@
     },
     {
       "keyword": "hurricanes vs blue jackets live",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs blue jackets game",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -280,7 +271,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "panthers vs bruins today",
+      "keyword": "panthers vs bruins live",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -289,7 +280,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "panthers vs bruins live",
+      "keyword": "panthers vs bruins today",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -308,6 +299,15 @@
     },
     {
       "keyword": "panthers vs bruins tonight",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "panthers vs bruins tv",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -478,6 +478,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "isabel may movies and shows",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "house defense bill vote fails",
       "intent": "informational",
       "demand": 70.0,
@@ -559,25 +568,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "isabel may young sheldon",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "sunshine protection act blocked",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "valerie bertinelli tv shows",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -595,6 +586,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "valerie bertinelli tv shows",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "valerie bertinelli weight loss",
       "intent": "informational",
       "demand": 64.0,
@@ -604,7 +604,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "isabel may age",
+      "keyword": "isabel may boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may boyfriend",
+      "keyword": "isabel may age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may movies",
+      "keyword": "isabel may instagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may instagram",
+      "keyword": "isabel may movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -789,15 +789,6 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "hurricanes vs blue jackets game log",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
           "keyword": "hurricanes vs blue jackets prediction",
           "intent": "informational",
           "demand": 82.0,
@@ -808,6 +799,15 @@
         },
         {
           "keyword": "hurricanes vs blue jackets live",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "hurricanes vs blue jackets game",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -866,15 +866,6 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "panthers vs bruins game tonight",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
           "keyword": "panthers vs bruins prediction",
           "intent": "informational",
           "demand": 76.0,
@@ -893,7 +884,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "panthers vs bruins today",
+          "keyword": "panthers vs bruins live",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -902,7 +893,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "panthers vs bruins live",
+          "keyword": "panthers vs bruins today",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -921,6 +912,15 @@
         },
         {
           "keyword": "panthers vs bruins tonight",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins tv",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1297,7 +1297,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "valerie bertinelli tv shows",
+          "keyword": "valerie bertinelli net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1306,7 +1306,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "valerie bertinelli net worth",
+          "keyword": "valerie bertinelli tv shows",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1394,6 +1394,101 @@
       ]
     },
     {
+      "pillar": "isabel may movies and shows",
+      "cluster": [
+        {
+          "keyword": "isabel may movies and shows",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "isabel may mr irrelevant",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "isabel may boyfriend",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may husband",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may instagram",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may movies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may parents",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "house defense bill vote fails",
       "cluster": [
         {
@@ -1450,101 +1545,6 @@
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "isabel may mr irrelevant",
-      "cluster": [
-        {
-          "keyword": "isabel may mr irrelevant",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "isabel may young sheldon",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "isabel may age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may boyfriend",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may instagram",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may parents",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "isabel may",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
