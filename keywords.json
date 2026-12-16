@@ -28,15 +28,6 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "lightning vs penguins last 10 games",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
       "keyword": "lightning vs penguins last 5 games",
       "intent": "informational",
       "demand": 82.0,
@@ -137,15 +128,6 @@
     },
     {
       "keyword": "rangers vs devils prediction today",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "rangers vs devils score prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -298,15 +280,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "panthers vs bruins tonight",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "panthers vs bruins tv",
       "intent": "informational",
       "demand": 76.0,
@@ -316,7 +289,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "lightning vs penguins prediction",
+      "keyword": "panthers vs bruins highlights",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -325,7 +298,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "lightning vs penguins live",
+      "keyword": "lightning vs penguins prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -344,6 +317,24 @@
     },
     {
       "keyword": "lightning vs penguins score",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "lightning vs penguins live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "lightning vs penguins game",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -398,6 +389,15 @@
     },
     {
       "keyword": "rangers vs devils game",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "rangers vs devils today",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -478,7 +478,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "isabel may movies and shows",
+      "keyword": "isabel may signs representation deal",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -911,7 +911,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "panthers vs bruins tonight",
+          "keyword": "panthers vs bruins tv",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -920,7 +920,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "panthers vs bruins tv",
+          "keyword": "panthers vs bruins highlights",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -940,17 +940,8 @@
       ]
     },
     {
-      "pillar": "lightning vs penguins last 10 games",
+      "pillar": "lightning vs penguins last 5 games",
       "cluster": [
-        {
-          "keyword": "lightning vs penguins last 10 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
         {
           "keyword": "lightning vs penguins last 5 games",
           "intent": "informational",
@@ -979,15 +970,6 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "lightning vs penguins live",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
           "keyword": "lightning vs penguins stats",
           "intent": "informational",
           "demand": 76.0,
@@ -998,6 +980,24 @@
         },
         {
           "keyword": "lightning vs penguins score",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "lightning vs penguins live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "lightning vs penguins game",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1074,15 +1074,6 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "rangers vs devils score prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
           "keyword": "rangers vs devils prediction",
           "intent": "informational",
           "demand": 76.0,
@@ -1111,6 +1102,15 @@
         },
         {
           "keyword": "rangers vs devils game",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "rangers vs devils today",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1394,10 +1394,10 @@
       ]
     },
     {
-      "pillar": "isabel may movies and shows",
+      "pillar": "isabel may signs representation deal",
       "cluster": [
         {
-          "keyword": "isabel may movies and shows",
+          "keyword": "isabel may signs representation deal",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
