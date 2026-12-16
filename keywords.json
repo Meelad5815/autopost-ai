@@ -1,6 +1,15 @@
 {
   "keywords": [
     {
+      "keyword": "hurricanes vs blue jackets best bets",
+      "intent": "commercial",
+      "demand": 94.0,
+      "competition": 30.0,
+      "ranking_probability": 86.8,
+      "learning_boost": 0.0,
+      "learned_score": 86.8
+    },
+    {
       "keyword": "hurricanes vs blue jackets where to watch",
       "intent": "informational",
       "demand": 82.0,
@@ -19,13 +28,13 @@
       "learned_score": 81.4
     },
     {
-      "keyword": "hurricanes vs blue jackets last 5 games",
+      "keyword": "panthers vs bruins last 10 games",
       "intent": "informational",
       "demand": 82.0,
-      "competition": 20.0,
-      "ranking_probability": 81.4,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
       "learning_boost": 0.0,
-      "learned_score": 81.4
+      "learned_score": 78.4
     },
     {
       "keyword": "lightning vs penguins last 10 games",
@@ -110,15 +119,6 @@
     },
     {
       "keyword": "panthers vs bruins penalty minutes",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "panthers vs bruins last 5",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -262,6 +262,24 @@
       "learned_score": 68.2
     },
     {
+      "keyword": "panthers vs bruins live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "panthers vs bruins today",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "panthers vs bruins tickets",
       "intent": "informational",
       "demand": 76.0,
@@ -289,24 +307,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "panthers vs bruins history",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "panthers vs bruins record",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "lightning vs penguins prediction",
       "intent": "informational",
       "demand": 76.0,
@@ -316,7 +316,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "lightning vs penguins scores",
+      "keyword": "lightning vs penguins live",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -334,25 +334,25 @@
       "learned_score": 68.2
     },
     {
+      "keyword": "lightning vs penguins score",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "lightning vs penguins odds",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "lightning vs penguins tickets",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "lightning vs penguins game",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "lightning vs penguins history",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -379,15 +379,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "rangers vs devils odds",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "rangers vs devils tickets",
       "intent": "informational",
       "demand": 76.0,
@@ -397,7 +388,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "rangers vs devils 2026",
+      "keyword": "rangers vs devils odds",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -406,7 +397,16 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "rangers vs devils fight",
+      "keyword": "rangers vs devils nhl",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "rangers vs devils schedule",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -416,6 +416,15 @@
     },
     {
       "keyword": "hurricanes vs blue jackets",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "flames vs sabres live",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -469,15 +478,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "flames vs sabres pickdawgz",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "wordpress website price in pakistan",
       "intent": "informational",
       "demand": 70.0,
@@ -488,6 +488,15 @@
     },
     {
       "keyword": "isabel may movies and shows",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "house defense bill vote fails",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -577,15 +586,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "valerie bertinelli tv shows",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "valerie bertinelli net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -595,7 +595,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "isabel may age",
+      "keyword": "valerie bertinelli tv shows",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "valerie bertinelli weight loss",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "isabel may boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may boyfriend",
+      "keyword": "isabel may age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may movies",
+      "keyword": "isabel may instagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "isabel may instagram",
+      "keyword": "isabel may movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,15 +712,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "valerie bertinelli today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "negatives of ai",
       "intent": "informational",
       "demand": 58.0,
@@ -741,8 +750,17 @@
   ],
   "clusters": [
     {
-      "pillar": "hurricanes vs blue jackets where to watch",
+      "pillar": "hurricanes vs blue jackets best bets",
       "cluster": [
+        {
+          "keyword": "hurricanes vs blue jackets best bets",
+          "intent": "commercial",
+          "demand": 94.0,
+          "competition": 30.0,
+          "ranking_probability": 86.8,
+          "learning_boost": 0.0,
+          "learned_score": 86.8
+        },
         {
           "keyword": "hurricanes vs blue jackets where to watch",
           "intent": "informational",
@@ -754,15 +772,6 @@
         },
         {
           "keyword": "hurricanes vs blue jackets last 10 games",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 20.0,
-          "ranking_probability": 81.4,
-          "learning_boost": 0.0,
-          "learned_score": 81.4
-        },
-        {
-          "keyword": "hurricanes vs blue jackets last 5 games",
           "intent": "informational",
           "demand": 82.0,
           "competition": 20.0,
@@ -836,6 +845,101 @@
       ]
     },
     {
+      "pillar": "panthers vs bruins last 10 games",
+      "cluster": [
+        {
+          "keyword": "panthers vs bruins last 10 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "panthers vs bruins last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "panthers vs bruins penalty minutes",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "panthers vs bruins prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins today",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins tickets",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins watch",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins channel",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "panthers vs bruins",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
       "pillar": "lightning vs penguins last 10 games",
       "cluster": [
         {
@@ -875,7 +979,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "lightning vs penguins scores",
+          "keyword": "lightning vs penguins live",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -893,25 +997,25 @@
           "learned_score": 68.2
         },
         {
+          "keyword": "lightning vs penguins score",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "lightning vs penguins odds",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
           "keyword": "lightning vs penguins tickets",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "lightning vs penguins game",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "lightning vs penguins history",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -961,6 +1065,15 @@
           "learned_score": 75.4
         },
         {
+          "keyword": "flames vs sabres live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
           "keyword": "flames vs sabres prediction",
           "intent": "informational",
           "demand": 76.0,
@@ -997,15 +1110,6 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "flames vs sabres pickdawgz",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
           "keyword": "flames vs sabres",
           "intent": "informational",
           "demand": 70.0,
@@ -1027,101 +1131,6 @@
           "ranking_probability": 76.0,
           "learning_boost": 0.0,
           "learned_score": 76.0
-        }
-      ]
-    },
-    {
-      "pillar": "panthers vs bruins last game",
-      "cluster": [
-        {
-          "keyword": "panthers vs bruins last game",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "panthers vs bruins penalty minutes",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "panthers vs bruins last 5",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "panthers vs bruins prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins tickets",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins watch",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins channel",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins history",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins record",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "panthers vs bruins",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
         }
       ]
     },
@@ -1174,15 +1183,6 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "rangers vs devils odds",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
           "keyword": "rangers vs devils tickets",
           "intent": "informational",
           "demand": 76.0,
@@ -1192,7 +1192,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "rangers vs devils 2026",
+          "keyword": "rangers vs devils odds",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1201,7 +1201,16 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "rangers vs devils fight",
+          "keyword": "rangers vs devils nhl",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "rangers vs devils schedule",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1306,7 +1315,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "isabel may age",
+          "keyword": "isabel may boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1315,7 +1324,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "isabel may boyfriend",
+          "keyword": "isabel may age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1333,7 +1342,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "isabel may movies",
+          "keyword": "isabel may instagram",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1351,7 +1360,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "isabel may instagram",
+          "keyword": "isabel may movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1383,6 +1392,15 @@
           "learned_score": 70.0
         },
         {
+          "keyword": "valerie bertinelli net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "valerie bertinelli tv shows",
           "intent": "informational",
           "demand": 64.0,
@@ -1392,7 +1410,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "valerie bertinelli net worth",
+          "keyword": "valerie bertinelli weight loss",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1446,15 +1464,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "valerie bertinelli today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "valerie bertinelli",
           "intent": "informational",
           "demand": 52.0,
@@ -1476,6 +1485,20 @@
           "ranking_probability": 68.2,
           "learning_boost": 0.0,
           "learned_score": 68.2
+        }
+      ]
+    },
+    {
+      "pillar": "house defense bill vote fails",
+      "cluster": [
+        {
+          "keyword": "house defense bill vote fails",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
         }
       ]
     },
