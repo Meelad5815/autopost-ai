@@ -5086,3 +5086,19 @@
 2026-12-16T20:12:09.276076 | Update-only attempt=2
 2026-12-16T20:12:13.357268 | Update-only attempt=3
 2026-12-16T20:12:17.593383 | update_result ok=False
+2026-12-16T21:28:09.044238 | Run post attempt=1 language=en topic=Mobile and laptop software troubleshooting
+2026-12-16T21:28:17.758607 | Run post attempt=2 language=en topic=Mobile and laptop software troubleshooting
+2026-12-16T21:28:22.493003 | Run post attempt=3 language=en topic=Mobile and laptop software troubleshooting
+2026-12-16T21:28:27.420404 | post_result ok=False language=en topic=Mobile and laptop software troubleshooting
+2026-12-16T21:28:27.422155 | Run post attempt=1 language=ur topic=AI tools that can run locally without paid APIs
+2026-12-16T21:28:32.331420 | Run post attempt=2 language=ur topic=AI tools that can run locally without paid APIs
+2026-12-16T21:28:37.173262 | Run post attempt=3 language=ur topic=AI tools that can run locally without paid APIs
+2026-12-16T21:28:41.996187 | post_result ok=False language=ur topic=AI tools that can run locally without paid APIs
+2026-12-16T21:28:41.998165 | Run post attempt=1 language=roman topic=Website SEO and Google-friendly content practices
+2026-12-16T21:28:46.688366 | Run post attempt=2 language=roman topic=Website SEO and Google-friendly content practices
+2026-12-16T21:28:51.428127 | Run post attempt=3 language=roman topic=Website SEO and Google-friendly content practices
+2026-12-16T21:28:56.194416 | post_result ok=False language=roman topic=Website SEO and Google-friendly content practices
+2026-12-16T21:28:56.196348 | Update-only attempt=1
+2026-12-16T21:29:00.877027 | Update-only attempt=2
+2026-12-16T21:29:05.837265 | Update-only attempt=3
+2026-12-16T21:29:10.551734 | update_result ok=False
