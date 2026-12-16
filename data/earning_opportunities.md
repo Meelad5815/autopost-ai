@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-16T08:33:29.970415+00:00
+Generated: 2026-12-16T21:03:56.482964+00:00
 
 ## 1. Best Website Design Companies: 10 Agencies (2026) - Shopify
 - Score: **18**
@@ -8,77 +8,77 @@ Generated: 2026-12-16T08:33:29.970415+00:00
 - Published: Tue, 01 Dec 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMibkFVX3lxTE0wZ2ZYeW1ETnpvSTNqRVVEUHBwQy02YTYxb0hCMTRMQ0ExX1d2NEtmOVhrVEpSWjAxNzdKYUpmbTM0QW5xLUgwM3hrTUV5RF9PUkJINzlaRm1WeEZfNF9ybU1vX2w4UDBPWUJTVTRR?oc=5
 
-## 2. Freelance Platforms Like Fiverr: 8 Alternatives - Shopify
-- Score: **18**
-- Source: Shopify
-- Published: Mon, 24 Nov 2025 08:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAteDctSE9QUFhmWEwydjJhZy1FTmJNakktV3pDaEdwX1k2SjlPQklUQlcxdGVVaVNINmJNT0VwN2c3dGczV1NDV2Z2TlBQbUtOTDh2YnRDZWZPOF94WmlBcQ?oc=5
-
-## 3. The Top 10 Websites for Freelance Web Developers to Land Remote Jobs - MakeUseOf
+## 2. The Top 10 Websites for Freelance Web Developers to Land Remote Jobs - MakeUseOf
 - Score: **18**
 - Source: MakeUseOf
 - Published: Mon, 03 Apr 2023 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMic0FVX3lxTE5HN2RLSEZWQkExb0JVRXpDMGQ5dTF1eDE1VnRtbjl4NGV3ZTZSc0FkdUJFTFhNZnFMMEFvYlhhWmplemVQeVBKRXEtRWZESGxBNmRWLUszaGtrdDMzazRMc3A1ZWROdVhZR1dtYzV2WjVRYWM?oc=5
 
-## 4. How an India-Based Web Developer Quit His Day Job and Built an Agency - Shopify
+## 3. How an India-Based Web Developer Quit His Day Job and Built an Agency - Shopify
 - Score: **18**
 - Source: Shopify
 - Published: Fri, 18 Aug 2017 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnNiWmJadm5lN2tLV0FnbWRiQm1NUjZwM19RX1FIdzdHNndIOFpRWDZKUnUzQVh1d19tSFRIbEJhVlc4aW5famtiWnlBQ1ZkZjdXWHUzcFpaaFkzZzVPRlMyRk9NMWt3LTk3aWd5aHpwekZjM2tVal9KUVI1aXlCZ1JiYzQ0ZlFsSVVvUElBb3VGUGtmQ2J6Yzh3UXhiYTdiQTVCOTBac01Qa1E?oc=5
 
-## 5. 10 Best Platforms for Remote Freelance Jobs in 2026, Ranked - Techloy
+## 4. 10 Best Platforms for Remote Freelance Jobs in 2026, Ranked - Techloy
 - Score: **16**
 - Source: Techloy
 - Published: Tue, 20 Jan 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFNVdk5MQ1JBb3FDSVY3MVAzZWMwOFRvZHBZRk5kc0VMcU5sLTlCc19EM0Vta21SbEdlTHplR0ZGRGhYZlhvNXBrM0VfQmNTa29ZcktteFh2eERzb2VWN0JMdzVzSVYxS2tla2Q3SHJXTE1LVDlDUWI1QTlCRzRlZWdFcXhvcmVZX2pZ?oc=5
 
-## 6. How to Get a Remote Job After Online BCA Degree? - PW
+## 5. How to Get a Remote Job After Online BCA Degree? - PW
 - Score: **16**
 - Source: PW
 - Published: Tue, 08 Dec 2026 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUlobW9nczdHY2RPWDZ0dVo4NkV5LUJJS3BIY2dRLWpwWHV2ckNSdDJIcGpxakVjb1dLaUMxNS1BS3pwWVFQelpSUmtWSzd5aWtEZGUzNFJrelFpNjBCWjlucHA2MHRiUnlvYW40VU5aTElEZHFFV3ltUTluNlRyOXFGdzQ?oc=5
 
-## 7. 9 Remote Freelance Jobs That Can Turn into Full-Time Work from Home Careers - Vocal
+## 6. 9 Remote Freelance Jobs That Can Turn into Full-Time Work from Home Careers - Vocal
 - Score: **16**
 - Source: Vocal
 - Published: Thu, 24 Apr 2025 11:33:57 GMT
 - URL: https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1FOZTdRYzFzbDIyMXh6OUpGTXg0cm5OYUFhRG42V2I3aGJYRFU1b0RIS2ZQLVRCZW5wY1ZKZnZHak1ieGRLczlXdTZjRl9rZHR5RjFxU3BNX0w4YVdqQXpMYXBkLUM3cGNwRW5jaGJhbTB0YVhaSDJXdEYxZGFFbktwaXpROEU2WWVzVm5CVmVzZ0t4WkxleUdHeG5XNGZzRUZhTl93?oc=5
 
-## 8. 23 great examples of WordPress websites - Creative Bloq
+## 7. 23 great examples of WordPress websites - Creative Bloq
 - Score: **14**
 - Source: Creative Bloq
 - Published: Wed, 20 Nov 2019 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMidkFVX3lxTE9wZFFuQ1VHczJUajRWRkRDelR3OU93LU8tbXFBNWJnSUJTT0s0bmJ6SnluNWI1NFVuc0hiTXBjcG5wMEIzeU9nMkxDRlRWTmhYQXBaOVVoamF2LUlvZV9hMkluSEN2Yms4YlNtYXpLdTFyWnNWV3c?oc=5
 
-## 9. Is WordPress free? An overview of contributing factors - Hostinger
+## 8. Is WordPress free? An overview of contributing factors - Hostinger
 - Score: **14**
 - Source: Hostinger
 - Published: Wed, 14 Oct 2026 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2c3QxNUpoVUc4Mi1yd0ZlcEQwZTlSSlkxRlczN0dYdUEyMGRmMEhQanRTTS1NNnJmd3lsYmJtQ0JIeENQbWpwZXpnRGVkNk45UkxlMlByeWZXQ2x0YTE5czRGbGFHWl83?oc=5
 
-## 10. Meet Harsha Chathuranga - CanvasRebel Magazine
+## 9. Meet Harsha Chathuranga - CanvasRebel Magazine
 - Score: **14**
 - Source: CanvasRebel Magazine
 - Published: Wed, 11 Nov 2026 03:15:58 GMT
 - URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WN2tmZ3R6RDhkZzU1cWRIVjhxZWFfM09xWkpJNEJUcmJtSnRpcndYblZWVmduWG9xemlKWF9FTTBIT2w3WW1uWHZpWE9VWmphNGdaT04wVm1YdUpxMms0?oc=5
 
-## 11. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
+## 10. Ahmad Awais Interview – WordPress Core Contributor, Front-End Fanatic - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Wed, 09 Nov 2016 08:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE13MF9YUkdlcG1VN3hRa2F6ZFdVc0xXVjVhLVM3aFhza3dqdzZlT01CdmI4Rm04ZUM3U3ZNOHBpZ2hacVkxQjVXQjFIZFFWSmg1WlQxZEZLVEpHNm9uV2c?oc=5
 
-## 12. Brad Touesnard Interview – The Founder of Delicious Brains - Themeisle
+## 11. Brad Touesnard Interview – The Founder of Delicious Brains - Themeisle
 - Score: **14**
 - Source: Themeisle
 - Published: Wed, 06 Sep 2017 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IWk5TWDhXNDlEZjd5U2czTDc1MmNoc3FCeFFZdXlDeGlGVG1iODQ3QnVtTmxuTXNSeHJFRWhjamx1VDNsWEs2ZUZ2LXhka08tNXhIaGJtQy0xOW5MSGVBSVBB?oc=5
 
-## 13. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
+## 12. Arduino Brings Modbus TCP Over-The-Air Updates to the Arduino PLC IDE 1.1.0 - Hackster.io
 - Score: **14**
 - Source: Hackster.io
 - Published: Wed, 04 Mar 2026 13:24:42 GMT
 - URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUdydUF3YkRoMDYybUdQa1BRM2FnOWl4eDRvbXdzelFUSkJ2bmREVjRtOVBjeHl1YnZkbXZHM29uMlVnQkRFOGdZeE8xcUozcDRsenk3eXExVDFabHFYWEZnVEFIZzhqbWtHZGpWbTZBdnIwQWZoX3FsaS1aQVRLNlpOUXNmVkpRSFRGalpPb1FRQnJoNE9YRzh5dmdlRllXSkVKN3VMMnFSeWV1OXBmdVh3R2FwV0du?oc=5
+
+## 13. Beyond Upwork: How Bangladeshi freelancers are building agencies in 2026 - The Business Standard
+- Score: **14**
+- Source: The Business Standard
+- Published: Wed, 04 Mar 2026 08:00:00 GMT
+- URL: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0VrbFZ6NmZLeVYzVzV5TEtfQ3UxWHVfdWF4Q1NPYXRGU2hHa2RqUXQ4NHNiZ1ZDQ0tnWGwwTG9Ba1A1VzAtZU9iVmd6eDUxUklTa3AyVXJTWnR6N0dvTEphS2ZRbmhTc2RvTTJ2aUJBb1QtS3NOaWNDb3U1eUN0YVREbmhPODlMSlNXRkVKRUZXNWNtdGhNZnRhcmFEYkRneTJWOHd5NWQ?oc=5
 
 ## 14. Arduino Targets Industrial Automation Education with Its New Opta-Based PLC Starter Kit - Hackster.io
 - Score: **14**
@@ -164,11 +164,11 @@ Generated: 2026-12-16T08:33:29.970415+00:00
 - Published: Thu, 30 Oct 2025 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUIxZnkzcmtmcUdLeDFRQlIxVnZZZlBpTVFHTUVDbXJNWUphVXBQMkExLVROTlJIV1pkMmpGQXkxb1FSaEZrcW5MbXJ0a3FHdW1UdUpJcDdGNDRxY2ExNjFPYzUySy1vYnd5czZYTl9uRHJ4d1VZSTlFTUZrTjJiRXVFY0U?oc=5
 
-## 28. 4 platforms that teach coding online - The Asian Age
+## 28. 4 platforms that teach coding online - Deccan Chronicle
 - Score: **14**
-- Source: The Asian Age
+- Source: Deccan Chronicle
 - Published: Thu, 28 Nov 2019 08:00:00 GMT
-- URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmQtRjBYb0NtczRBTEFqRU9IOWFDRmZHa2VsSUExVzdtWndKWmRaeGFyTjRKQkRTeC03WXpYRmdRcXlESWVxRThRbjdiZjB0ckZnaUhtNG1HUjlrRUpIbjRMY3R3dFBiR3p6OElIRE5wcnZaWXFURVJTSUVja0h2dXFkUE9kY1BtcmVQZWRjUy1MMlloUWNBbHZmV2VGRmvSAaQBQVVfeXFMTVFYSXVmb2pXNnUwNi1mX19mM1c4TUNjcFZHMTVpS1J6R2hhVm9BdThndXo1M3JMN1g4ZFJOT2dTaWJBNXdLTGE1TDFqQlB5ektNWWQ5SmJFb2lEa3kzMThJZ2tUQ0twQjdTUUVhRVRaOUFhYWlsZ0RkeVJycU9YeXFac3hXVmRrMENpS3NmNm5aQmhMa2NpblNZbFo0QVd6emppZnQ?oc=5
+- URL: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0owNVdud1V6MXhmbjVVYjNuamw3MnNnSzlCSWlMS2RhZnVkZ3hfRTJzdXVRT01WUXFlaVBVRjU3UnRUYkFCZS11SXRkX21MNExCQk9Tc3B3X3Z4dFUwWkdOZG42azNVZHdrMkljYkpwaExGNkJnZW1JUmdaMFpwNkdvOUt5b01rSmlpWGJIZnl5WDd0VlBvQ0xUVzhlb094NklIX3JRY0fSAa4BQVVfeXFMT1k5cVJsVGNaU3Fwb1JzNDNybGVLSi01SGtTMl9mOEhydjc3OFlIYnNLZF9JXzB1dXJXRmZnbjZaME5NVUd4XzV1NGJtN0dxNHRxUW5YdkN0LWRQLXc3aFBKMnlCZXFmZm13YXZtNU9icVRkYVdxOE9BcUdkQVJ4dzZPUHVlZXpBR2VkRG9SR19KcmxyOHZBZHk5Z2NZazdDMFJBT0dHZ3dOaGFSN2pB?oc=5
 
 ## 29. 6 Sites to Hire WordPress Freelancers if You Need a Helping Hand - Themeisle
 - Score: **14**
