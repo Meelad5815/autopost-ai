@@ -127,6 +127,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "stratospheric warming forecast january 2027 usa",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "tim scott senator from south carolina",
       "intent": "informational",
       "demand": 70.0,
@@ -208,15 +217,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "tim scott senator phone number",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "tim scott senator election results",
       "intent": "informational",
       "demand": 70.0,
@@ -226,7 +226,34 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "tim scott senator phone number",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "tim scott senator email address",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "ree drummond chicken pot pie",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "willem dafoe looking up meme",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -262,24 +289,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hauss hejny injury update",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "hauss hejny nil deal",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "hauss hejny colorado state",
       "intent": "informational",
       "demand": 64.0,
@@ -289,7 +298,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hauss hejny 40 time",
+      "keyword": "hauss hejny injury update",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "hauss hejny cfb 27",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,15 +433,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ree drummond mashed potatoes",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "willem dafoe looking up",
       "intent": "informational",
       "demand": 64.0,
@@ -460,15 +469,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hauss hejny injury",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "hauss hejny stats",
       "intent": "informational",
       "demand": 58.0,
@@ -478,7 +478,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "hauss hejny injury",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "hauss hejny portal",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hauss hejny on3",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,15 +694,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "willem dafoe height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "robert eggers movies",
       "intent": "informational",
       "demand": 58.0,
@@ -712,7 +721,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers werewolf",
+      "keyword": "robert eggers ama",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert eggers ama",
+      "keyword": "robert eggers werewolf",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -811,7 +820,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "disney+ perks",
+      "keyword": "disney+ login",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -820,7 +829,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "disney+ login",
+      "keyword": "disney+ perks",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1108,6 +1117,29 @@
       ]
     },
     {
+      "pillar": "stratospheric warming forecast january 2027 usa",
+      "cluster": [
+        {
+          "keyword": "stratospheric warming forecast january 2027 usa",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "stratospheric warming forecast january 2027",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        }
+      ]
+    },
+    {
       "pillar": "tim scott senator from south carolina",
       "cluster": [
         {
@@ -1129,7 +1161,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "tim scott senator phone number",
+          "keyword": "tim scott senator election results",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1138,7 +1170,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "tim scott senator election results",
+          "keyword": "tim scott senator phone number",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1203,20 +1235,6 @@
       ]
     },
     {
-      "pillar": "stratospheric warming forecast january 2027",
-      "cluster": [
-        {
-          "keyword": "stratospheric warming forecast january 2027",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        }
-      ]
-    },
-    {
       "pillar": "does climate change affect winter",
       "cluster": [
         {
@@ -1227,6 +1245,196 @@
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        }
+      ]
+    },
+    {
+      "pillar": "ree drummond chicken pot pie",
+      "cluster": [
+        {
+          "keyword": "ree drummond chicken pot pie",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "ree drummond net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ree drummond pot roast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ree drummond chili recipe",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ree drummond chicken spaghetti",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ree drummond kids",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ree drummond husband",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ree drummond grandchildren",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ree drummond recipes",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ree drummond",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "willem dafoe looking up meme",
+      "cluster": [
+        {
+          "keyword": "willem dafoe looking up meme",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "willem dafoe looking up",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "willem dafoe movies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe pose",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe photoshoot",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe meme",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe young",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe wife",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "willem dafoe",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1288,7 +1496,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers werewolf",
+          "keyword": "robert eggers ama",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1297,7 +1505,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert eggers ama",
+          "keyword": "robert eggers werewolf",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1365,7 +1573,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "disney+ perks",
+          "keyword": "disney+ login",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1374,7 +1582,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "disney+ login",
+          "keyword": "disney+ perks",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1433,24 +1641,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "hauss hejny injury update",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "hauss hejny nil deal",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "hauss hejny colorado state",
           "intent": "informational",
           "demand": 64.0,
@@ -1460,7 +1650,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "hauss hejny 40 time",
+          "keyword": "hauss hejny injury update",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1469,13 +1659,13 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "hauss hejny injury",
+          "keyword": "hauss hejny cfb 27",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 59.8
         },
         {
           "keyword": "hauss hejny stats",
@@ -1487,7 +1677,25 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "hauss hejny injury",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "hauss hejny portal",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hauss hejny on3",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1601,196 +1809,6 @@
         },
         {
           "keyword": "cbc kids",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "ree drummond net worth",
-      "cluster": [
-        {
-          "keyword": "ree drummond net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ree drummond pot roast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ree drummond chili recipe",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ree drummond chicken spaghetti",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ree drummond mashed potatoes",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ree drummond kids",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ree drummond husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ree drummond grandchildren",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ree drummond recipes",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ree drummond",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "willem dafoe looking up",
-      "cluster": [
-        {
-          "keyword": "willem dafoe looking up",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "willem dafoe movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe pose",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe photoshoot",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe meme",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe young",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "willem dafoe",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
