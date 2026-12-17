@@ -37,15 +37,6 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "jessika ponchet vs anna lena",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -146,6 +137,15 @@
     },
     {
       "keyword": "jessika ponchet vs friedsam",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "jessika ponchet vs daria",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -281,6 +281,15 @@
     },
     {
       "keyword": "hauss hejny colorado state",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "hauss hejny 40 time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,15 +487,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hauss hejny highlights",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "hauss hejny 247",
       "intent": "informational",
       "demand": 58.0,
@@ -586,7 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ree drummond grandchildren",
+      "keyword": "ree drummond husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ree drummond husband",
+      "keyword": "ree drummond grandchildren",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -897,16 +897,16 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "jessika ponchet vs anna lena",
+          "keyword": "jessika ponchet vs friedsam",
           "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
           "learning_boost": 0.0,
-          "learned_score": 75.4
+          "learned_score": 68.2
         },
         {
-          "keyword": "jessika ponchet vs friedsam",
+          "keyword": "jessika ponchet vs daria",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1460,6 +1460,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "hauss hejny 40 time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "hauss hejny injury",
           "intent": "informational",
           "demand": 58.0,
@@ -1479,15 +1488,6 @@
         },
         {
           "keyword": "hauss hejny portal",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "hauss hejny highlights",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1668,7 +1668,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ree drummond grandchildren",
+          "keyword": "ree drummond husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1677,7 +1677,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ree drummond husband",
+          "keyword": "ree drummond grandchildren",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
