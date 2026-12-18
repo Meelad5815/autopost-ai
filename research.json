@@ -1,47 +1,71 @@
 {
-  "generated_at": "2026-12-18T19:49:34.708904+00:00",
+  "generated_at": "2026-12-18T23:25:46.553356+00:00",
   "feed_count": 8,
-  "item_count": 158,
+  "item_count": 160,
   "items": [
     {
-      "title": "cfb playoffs",
+      "title": "warriors vs raptors",
       "source": "google_trends_us"
     },
     {
-      "title": "jon scheyer",
+      "title": "thunder vs hornets",
       "source": "google_trends_us"
+    },
+    {
+      "title": "red wings vs flyers",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "predators vs rangers",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "kraken vs penguins",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "high point basketball",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "knicks vs wizards",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "college football today",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "mizzou basketball",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "florida basketball",
+      "source": "google_trends_us"
+    },
+    {
+      "title": "bayern munich vs sv werder bremen standings",
+      "source": "google_trends_pk"
+    },
+    {
+      "title": "national t20 cup live",
+      "source": "google_trends_pk"
+    },
+    {
+      "title": "elizabeth holmes theranos",
+      "source": "google_trends_pk"
+    },
+    {
+      "title": "serie a",
+      "source": "google_trends_pk"
     },
     {
       "title": "lecce vs inter",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "lecce - inter",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "astartes 2",
-      "source": "google_trends_us"
+      "source": "google_trends_pk"
     },
     {
       "title": "bayern vs werder",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "trey hendrickson",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "bear alexander",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "cincinnati vs alabama",
-      "source": "google_trends_us"
-    },
-    {
-      "title": "madison brooks",
-      "source": "google_trends_us"
+      "source": "google_trends_pk"
     },
     {
       "title": "frosinone vs lazio",
@@ -60,20 +84,8 @@
       "source": "google_trends_pk"
     },
     {
-      "title": "وضعیت هوای فردا",
-      "source": "google_trends_pk"
-    },
-    {
-      "title": "chess",
-      "source": "google_trends_pk"
-    },
-    {
-      "title": "kick",
-      "source": "google_trends_pk"
-    },
-    {
-      "title": "travis head psl",
-      "source": "google_trends_pk"
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "source": "google_developers"
     },
     {
       "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
@@ -81,10 +93,6 @@
     },
     {
       "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-      "source": "google_developers"
-    },
-    {
-      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
       "source": "google_developers"
     },
     {
@@ -156,10 +164,6 @@
       "source": "google_developers"
     },
     {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day - The GitHub Blog",
-      "source": "google_news_ai"
-    },
-    {
       "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation - TechCrunch",
       "source": "google_news_ai"
     },
@@ -172,11 +176,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE",
+      "title": "EU AI Scientific Panel Publishes Opinion on AI R&amp;D Automation and Recursive Self-Improvement - HPCwire",
       "source": "google_news_ai"
     },
     {
-      "title": "EU AI Scientific Panel Publishes Opinion on AI R&amp;D Automation and Recursive Self-Improvement - HPCwire",
+      "title": "Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE",
       "source": "google_news_ai"
     },
     {
@@ -196,11 +200,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "AI in Hospital Pharmacy: Automation and Risk Reduction - HealthTech Magazine",
+      "title": "Future of Industrial Connectivity in Automation, AI, &amp; Advanced Manufacturing - Design News",
       "source": "google_news_ai"
     },
     {
-      "title": "For Coral AI, HME’s next frontier is business intelligence - HME News",
+      "title": "AI in Hospital Pharmacy: Automation and Risk Reduction - HealthTech Magazine",
       "source": "google_news_ai"
     },
     {
@@ -208,11 +212,15 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Future of Industrial Connectivity in Automation, AI, &amp; Advanced Manufacturing - Design News",
+      "title": "For Coral AI, HME’s next frontier is business intelligence - HME News",
       "source": "google_news_ai"
     },
     {
-      "title": "Automate It or Ask AI? Why Smart Small Businesses Put Automation on the Routine and AI on the \"Why\" - BUCKSCO.Today",
+      "title": "Automate It or Ask AI? Why Smart Small Businesses Put Automation on the Routine and AI on the \"Why\" - DELCO.Today",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Punchlines, slide decks, human connection: What not to count on AI for, according to marketers - Marketing Brew",
       "source": "google_news_ai"
     },
     {
@@ -220,19 +228,15 @@
       "source": "google_news_ai"
     },
     {
+      "title": "Will Process Automation Growth Change Honeywell (HON) Stock Narrative - Yahoo Finance",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "15 Artificial Intelligence Companies in Barcelona - Built In",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Hear That? A Q&amp;A On Acoustic Simulation, Robotics And Voice AI - Automation World",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Inside AI automation: How embodied intelligence is shaping the future of robotics - Digital Journal",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "From automation to autonomy: how AI could make mobile networks more resilient - GSMA Intelligence",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "How layoffs may be hiding AI’s quieter job-market impact - Business Insider",
       "source": "google_news_ai"
     },
     {
@@ -240,7 +244,15 @@
       "source": "google_news_ai"
     },
     {
-      "title": "A Physician’s View: In a clinic, AI should automate existing systems, not add another app - Health Data Management",
+      "title": "How layoffs may be hiding AI’s quieter job-market impact - Business Insider",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "AI won’t fix broken DevOps -- why observability comes first - TechTarget",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Inside AI automation: How embodied intelligence is shaping the future of robotics - Digital Journal",
       "source": "google_news_ai"
     },
     {
@@ -252,11 +264,7 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts - Hong Kong Free Press HKFP",
+      "title": "A Physician’s View: In a clinic, AI should automate existing systems, not add another app - Health Data Management",
       "source": "google_news_ai"
     },
     {
@@ -264,15 +272,15 @@
       "source": "google_news_ai"
     },
     {
+      "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation - Benzinga",
+      "source": "google_news_ai"
+    },
+    {
       "title": "AI automation for legacy systems and existing workflows - TechTarget",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "EU AI panel urges global limits on automated AI research - CASRAI",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "aetherAI: AI-enabled pathology expands from cloud slide review to microscope automation and global reach - TradingView",
       "source": "google_news_ai"
     },
     {
@@ -288,15 +296,11 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google Now Shows Only 3 Search Pages Unless You Sign In - CNET",
+      "title": "Google Now Limits Your Search Results to 3 Pages Unless You Sign In - CNET",
       "source": "google_news_seo"
     },
     {
       "title": "Google on Discover traffic losses: ‘We need to adapt’ - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
@@ -308,11 +312,15 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google Announces January Core Update With December’s Still Rolling Out - Search Engine Journal",
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
       "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company - Search Engine Journal",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google Announces January Core Update With December’s Still Rolling Out - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
@@ -324,7 +332,15 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Google December 2026 core update rollout is now complete - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
       "title": "Google December 2026 core update began rolling out on Dec. 2 - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Certified SEO Analyzes Data on Contrasting AI vs Google Search Volume - FinancialContent",
       "source": "google_news_seo"
     },
     {
@@ -332,11 +348,11 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google Search Now Forces Sign-In After 3 Pages: Dev Impact - shattered.io",
+      "title": "Google Puts Search Results Beyond Page Three Behind a Sign-In Wall - Arageek",
       "source": "google_news_seo"
     },
     {
-      "title": "Ironclad Alpha Digital Brings Local SEO and PPC Management to Fort Collins With a Fixed-Price SEO Action Plan - LoudounNow.com",
+      "title": "Google Just Put a Limit on How Freely You Can Search, Even in Incognito - All About Cookies",
       "source": "google_news_seo"
     },
     {
@@ -344,19 +360,11 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Google Search Now Forces Sign-In After 3 Pages: Dev Impact - shattered.io",
+      "source": "google_news_seo"
+    },
+    {
       "title": "Google says Search sign-in wall protects it 'from spam and abuse' - The Next Web",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Search Engine People Launches Free SEO Audit Tool Covering Google and AI Search Optimization - EIN Presswire",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google is limiting Search results for users who aren’t signed in - The Verge",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Certified SEO Analyzes Data on Contrasting AI vs Google Search Volume - PR Underground",
       "source": "google_news_seo"
     },
     {
@@ -372,7 +380,11 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four... - Search Engine Roundtable",
+      "title": "Google’s Year In Search, A Fast Spam Update &amp; AI Slop Signals – SEO Pulse - Search Engine Journal",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google, Bing &amp; ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
@@ -380,19 +392,15 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google December 2026 core update rollout is now complete - Search Engine Land",
+      "title": "Ironclad Alpha Digital Brings Local SEO and PPC Management to Fort Collins With a Fixed-Price SEO Action Plan - LoudounNow.com",
       "source": "google_news_seo"
     },
     {
-      "title": "No Google Account? Search Engine Now Limits You To 30 Results On Desktop - NDTV Profit",
+      "title": "Search Engine People Launches Free SEO Audit Tool Covering Google and AI Search Optimization - EIN Presswire",
       "source": "google_news_seo"
     },
     {
       "title": "What 121 search industry leaders predict for SEO in 2027 - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites SEO Docs - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
@@ -408,15 +416,11 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "Automattic Acquires Miles–a WordPress Design AI Agent - Automattic",
       "source": "google_news_wordpress"
     },
     {
-      "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks - CyberSecurityNews",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts - The Hacker News",
       "source": "google_news_wordpress"
     },
     {
@@ -448,10 +452,6 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "REVIEW: Shetland (S11 E6/6) - The Killing Times",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "Why is my WordPress site so slow? 7 reasons and fixes - One.com",
       "source": "google_news_wordpress"
     },
@@ -460,15 +460,19 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "5 ways to password protect your WordPress website and pages - One.com",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "Apple TV renews Nocturne for a second season - The Killing Times",
       "source": "google_news_wordpress"
     },
     {
+      "title": "5 ways to password protect your WordPress website and pages - One.com",
+      "source": "google_news_wordpress"
+    },
+    {
       "title": "WordPress pricing in 2026 – how much does a WordPress website cost? - Hostinger",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "REVIEW: Shetland (S11 E6/6) - The Killing Times",
       "source": "google_news_wordpress"
     },
     {
@@ -477,10 +481,6 @@
     },
     {
       "title": "REPORT: Vera returning for origin series - The Killing Times",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "How to change the font in WordPress and its colour - One.com",
       "source": "google_news_wordpress"
     }
   ],
