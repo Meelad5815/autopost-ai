@@ -10,6 +10,15 @@
       "learned_score": 78.4
     },
     {
+      "keyword": "is marlo thomas still married to phil donahue",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 10.0,
+      "ranking_probability": 76.0,
+      "learning_boost": 0.0,
+      "learned_score": 76.0
+    },
+    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -29,6 +38,15 @@
     },
     {
       "keyword": "pokemon 30th celebration etb deal pre order",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "phil donahue and marlo thomas age difference",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -109,7 +127,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "pokemon 30th celebration etb deal msrp",
+      "keyword": "marlo thomas moves after phil donahue",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -163,7 +181,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "richard allen delphi appeal update",
+      "keyword": "richard allen preparatory charter school",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -172,7 +190,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "richard allen innocence project website",
+      "keyword": "apple settlement claim iphone 16",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -199,15 +217,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "apple settlement claim iphone 16",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "apple settlement claim form online",
       "intent": "informational",
       "demand": 70.0,
@@ -226,25 +235,16 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "marvel avengers doomsday box office",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "marvel avengers doomsday movie cast",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "today show steals and deals",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "today show shopping deals today",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -308,6 +308,15 @@
     },
     {
       "keyword": "pltr stock price prediction",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "30th celebration etb deal",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +433,25 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "marvel avengers doomsday cast",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "marvel avengers doomsday deaths",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "marvel avengers doomsday showtimes",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -505,15 +532,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pltr price target",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "richard allen delphi",
       "intent": "informational",
       "demand": 58.0,
@@ -541,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "richard allen trial",
+      "keyword": "richard allen projects",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,7 +568,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "richard allen case",
+      "keyword": "richard allen schools",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "richard allen ame",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nick cannon movies",
+      "keyword": "nick cannon age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nick cannon age",
+      "keyword": "nick cannon movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "today show hosts",
+      "keyword": "today show deals",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "today show deals",
+      "keyword": "today show hosts",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,15 +721,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "today show live",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "egotistical meaning",
       "intent": "informational",
       "demand": 52.0,
@@ -722,6 +740,15 @@
     },
     {
       "keyword": "egot meaning",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "egot davis",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,6 +793,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "pltr stocktwits",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "richard allen",
       "intent": "informational",
       "demand": 52.0,
@@ -793,7 +829,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "egotistical",
+      "keyword": "egot",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -802,7 +838,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "egot",
+      "keyword": "egotistical",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -821,15 +857,6 @@
     },
     {
       "keyword": "egotism",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
-      "keyword": "egotist",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -924,15 +951,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "pokemon 30th celebration etb deal msrp",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
           "keyword": "pokemon 30th celebration etb deal",
           "intent": "informational",
           "demand": 70.0,
@@ -944,10 +962,38 @@
       ]
     },
     {
+      "pillar": "is marlo thomas still married to phil donahue",
+      "cluster": [
+        {
+          "keyword": "is marlo thomas still married to phil donahue",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        }
+      ]
+    },
+    {
       "pillar": "what is the price of website development",
       "cluster": [
         {
           "keyword": "what is the price of website development",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        }
+      ]
+    },
+    {
+      "pillar": "phil donahue and marlo thomas age difference",
+      "cluster": [
+        {
+          "keyword": "phil donahue and marlo thomas age difference",
           "intent": "informational",
           "demand": 70.0,
           "competition": 20.0,
@@ -1085,6 +1131,20 @@
       ]
     },
     {
+      "pillar": "marlo thomas moves after phil donahue",
+      "cluster": [
+        {
+          "keyword": "marlo thomas moves after phil donahue",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        }
+      ]
+    },
+    {
       "pillar": "marvel avengers doomsday post credit scene",
       "cluster": [
         {
@@ -1107,24 +1167,6 @@
         },
         {
           "keyword": "marvel avengers doomsday release date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "marvel avengers doomsday box office",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "marvel avengers doomsday movie cast",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1160,7 +1202,25 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "marvel avengers doomsday cast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "marvel avengers doomsday deaths",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "marvel avengers doomsday showtimes",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1201,7 +1261,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "today show hosts",
+          "keyword": "today show shopping deals today",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "today show deals",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1210,7 +1279,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "today show deals",
+          "keyword": "today show hosts",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1255,15 +1324,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "today show live",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "today show",
           "intent": "informational",
           "demand": 52.0,
@@ -1275,19 +1335,10 @@
       ]
     },
     {
-      "pillar": "richard allen delphi appeal update",
+      "pillar": "richard allen preparatory charter school",
       "cluster": [
         {
-          "keyword": "richard allen delphi appeal update",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "richard allen innocence project website",
+          "keyword": "richard allen preparatory charter school",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1341,7 +1392,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "richard allen trial",
+          "keyword": "richard allen projects",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1350,7 +1401,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "richard allen case",
+          "keyword": "richard allen schools",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "richard allen ame",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1370,8 +1430,17 @@
       ]
     },
     {
-      "pillar": "apple settlement claim iphone 15",
+      "pillar": "apple settlement claim iphone 16",
       "cluster": [
+        {
+          "keyword": "apple settlement claim iphone 16",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
         {
           "keyword": "apple settlement claim iphone 15",
           "intent": "informational",
@@ -1383,15 +1452,6 @@
         },
         {
           "keyword": "apple settlement claim form 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "apple settlement claim iphone 16",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1495,6 +1555,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "egot davis",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "egot",
           "intent": "informational",
           "demand": 46.0,
@@ -1554,15 +1623,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pltr price target",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "pltr stock",
           "intent": "informational",
           "demand": 52.0,
@@ -1590,6 +1650,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "pltr stocktwits",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "pltr",
           "intent": "informational",
           "demand": 46.0,
@@ -1597,6 +1666,20 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "30th celebration etb deal",
+      "cluster": [
+        {
+          "keyword": "30th celebration etb deal",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         }
       ]
     },
@@ -1667,7 +1750,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nick cannon movies",
+          "keyword": "nick cannon age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1676,7 +1759,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nick cannon age",
+          "keyword": "nick cannon movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1751,20 +1834,6 @@
       "cluster": [
         {
           "keyword": "egotism",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "egotist",
-      "cluster": [
-        {
-          "keyword": "egotist",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
