@@ -1,90 +1,94 @@
 {
-  "generated_at": "2026-12-18T15:13:42.456925+00:00",
+  "generated_at": "2026-12-18T19:49:34.708904+00:00",
   "feed_count": 8,
-  "item_count": 160,
+  "item_count": 158,
   "items": [
     {
-      "title": "egot",
+      "title": "cfb playoffs",
       "source": "google_trends_us"
     },
     {
-      "title": "sydney sweeney",
+      "title": "jon scheyer",
       "source": "google_trends_us"
     },
     {
-      "title": "pltr",
+      "title": "lecce vs inter",
       "source": "google_trends_us"
     },
     {
-      "title": "30th celebration etb deal",
+      "title": "lecce - inter",
       "source": "google_trends_us"
     },
     {
-      "title": "richard allen",
+      "title": "astartes 2",
       "source": "google_trends_us"
     },
     {
-      "title": "nick cannon",
+      "title": "bayern vs werder",
       "source": "google_trends_us"
     },
     {
-      "title": "marlo thomas moves after phil donahue",
+      "title": "trey hendrickson",
       "source": "google_trends_us"
     },
     {
-      "title": "apple settlement claim",
+      "title": "bear alexander",
       "source": "google_trends_us"
     },
     {
-      "title": "marvel avengers doomsday",
+      "title": "cincinnati vs alabama",
       "source": "google_trends_us"
     },
     {
-      "title": "today show",
+      "title": "madison brooks",
       "source": "google_trends_us"
     },
     {
-      "title": "پاکستان",
+      "title": "frosinone vs lazio",
       "source": "google_trends_pk"
     },
     {
-      "title": "beast games",
+      "title": "canadian passport",
       "source": "google_trends_pk"
     },
     {
-      "title": "john leguizamo",
+      "title": "rehan ahmed",
       "source": "google_trends_pk"
     },
     {
-      "title": "ہانیہ عامر",
+      "title": "asa tribe cricketer",
       "source": "google_trends_pk"
     },
     {
-      "title": "sri lanka national cricket team",
+      "title": "وضعیت هوای فردا",
       "source": "google_trends_pk"
     },
     {
-      "title": "one",
+      "title": "chess",
       "source": "google_trends_pk"
     },
     {
-      "title": "خیبر پختونخوا",
+      "title": "kick",
       "source": "google_trends_pk"
     },
     {
-      "title": "roblox replay",
+      "title": "travis head psl",
       "source": "google_trends_pk"
     },
     {
-      "title": "temperature",
-      "source": "google_trends_pk"
-    },
-    {
-      "title": "hassan khan ilt20",
-      "source": "google_trends_pk"
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "source": "google_developers"
     },
     {
       "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "source": "google_developers"
+    },
+    {
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "source": "google_developers"
+    },
+    {
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "source": "google_developers"
     },
     {
@@ -96,11 +100,11 @@
       "source": "google_developers"
     },
     {
-      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
       "source": "google_developers"
     },
     {
-      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "source": "google_developers"
     },
     {
@@ -108,11 +112,11 @@
       "source": "google_developers"
     },
     {
-      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "title": "Tuning evaluation metrics to your agent's domain",
       "source": "google_developers"
     },
     {
-      "title": "Tuning evaluation metrics to your agent's domain",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
       "source": "google_developers"
     },
     {
@@ -132,6 +136,10 @@
       "source": "google_developers"
     },
     {
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "source": "google_developers"
+    },
+    {
       "title": "Bringing Health AI to the Edge with MedGemma 2",
       "source": "google_developers"
     },
@@ -140,27 +148,11 @@
       "source": "google_developers"
     },
     {
-      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
-      "source": "google_developers"
-    },
-    {
       "title": "Longitudinal simulations for evaluating AI health agents",
       "source": "google_developers"
     },
     {
       "title": "Catch token misuse with Agent Anomaly Detection",
-      "source": "google_developers"
-    },
-    {
-      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-      "source": "google_developers"
-    },
-    {
-      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-      "source": "google_developers"
-    },
-    {
-      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
       "source": "google_developers"
     },
     {
@@ -180,11 +172,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Tech news: Coupa adds AI agents for back office - Accounting Today",
+      "title": "Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE",
       "source": "google_news_ai"
     },
     {
-      "title": "Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE",
+      "title": "EU AI Scientific Panel Publishes Opinion on AI R&amp;D Automation and Recursive Self-Improvement - HPCwire",
       "source": "google_news_ai"
     },
     {
@@ -196,15 +188,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Tech investor says workers who went through ‘college conveyor belt’ are at risk of AI automation - Fortune",
-      "source": "google_news_ai"
-    },
-    {
       "title": "In February 2026, Microsoft AI CEO Mustafa Suleyman predicted that all white-collar jobs will be automat - The Times of India",
       "source": "google_news_ai"
     },
     {
-      "title": "Automate It or Ask AI? Why Smart Small Businesses Put Automation on the Routine and AI on the \"Why\" - BUCKSCO.Today",
+      "title": "Tech investor says workers who went through ‘college conveyor belt’ are at risk of AI automation - Fortune",
       "source": "google_news_ai"
     },
     {
@@ -212,11 +200,19 @@
       "source": "google_news_ai"
     },
     {
+      "title": "For Coral AI, HME’s next frontier is business intelligence - HME News",
+      "source": "google_news_ai"
+    },
+    {
       "title": "If AI Rapidly Automates Production Tasks, Expensing Will Grow the Economy Even More - Tax Foundation",
       "source": "google_news_ai"
     },
     {
-      "title": "Hear That? A Q&amp;A On Acoustic Simulation, Robotics And Voice AI - Automation World",
+      "title": "Future of Industrial Connectivity in Automation, AI, &amp; Advanced Manufacturing - Design News",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Automate It or Ask AI? Why Smart Small Businesses Put Automation on the Routine and AI on the \"Why\" - BUCKSCO.Today",
       "source": "google_news_ai"
     },
     {
@@ -224,15 +220,11 @@
       "source": "google_news_ai"
     },
     {
+      "title": "Hear That? A Q&amp;A On Acoustic Simulation, Robotics And Voice AI - Automation World",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Inside AI automation: How embodied intelligence is shaping the future of robotics - Digital Journal",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "How layoffs may be hiding AI’s quieter job-market impact - Business Insider",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "A Physician’s View: In a clinic, AI should automate existing systems, not add another app - Health Data Management",
       "source": "google_news_ai"
     },
     {
@@ -240,7 +232,39 @@
       "source": "google_news_ai"
     },
     {
+      "title": "How layoffs may be hiding AI’s quieter job-market impact - Business Insider",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Nvidia's Nemotron Decision Model Targets Cheaper AI Automation - Distilled Post",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "A Physician’s View: In a clinic, AI should automate existing systems, not add another app - Health Data Management",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Huawei Details Stellar AI Automation for Enterprise Networks - Unite.AI",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Anthropic Economic Index Understanding AI’s effects on the economy - Anthropic",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts - Hong Kong Free Press HKFP",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Turnstone – AI Agent Workspace, Shared Memory &amp; Multi-Model Task Automation - Quasa.io",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "AI automation for legacy systems and existing workflows - TechTarget",
       "source": "google_news_ai"
     },
     {
@@ -252,39 +276,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "AI Automation Agency Meetup: builders demo AI automations - Superpower Daily",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI Intake for Law Firms: How Automation Helps Legal Teams Win More Cases - Legal Reader",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts - Hong Kong Free Press HKFP",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Anthropic Economic Index Understanding AI’s effects on the economy - Anthropic",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Huawei Details Stellar AI Automation for Enterprise Networks - Unite.AI",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation - Benzinga",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Customable.ai Introduces an AI-Powered Sales Suite to Automate Key Sales Operations - Akron Beacon Journal",
-      "source": "google_news_ai"
-    },
-    {
       "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Why the three pillars of SEO are no longer enough - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -296,7 +292,7 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Situation-led SEO: Optimizing for the why behind the search - Search Engine Land",
+      "title": "Google on Discover traffic losses: ‘We need to adapt’ - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -304,15 +300,23 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Situation-led SEO: Optimizing for the why behind the search - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
       "title": "We’re now paying out your bonus in CTR &amp; impressions - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Why the three pillars of SEO are no longer enough - Search Engine Land",
+      "title": "Google Announces January Core Update With December’s Still Rolling Out - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Announces January Core Update With December’s Still Rolling Out - Search Engine Journal",
+      "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company - Search Engine Journal",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "11 predictions for SEO, search, and AI in 2027 - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -324,6 +328,10 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Google now requires users to sign in past page 3 of search results, disrupting SEO rank trackers - Marketing4eCommerce",
+      "source": "google_news_seo"
+    },
+    {
       "title": "Google Search Now Forces Sign-In After 3 Pages: Dev Impact - shattered.io",
       "source": "google_news_seo"
     },
@@ -332,15 +340,15 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google says Search sign-in wall protects it 'from spam and abuse' - The Next Web",
-      "source": "google_news_seo"
-    },
-    {
       "title": "Google AI Click Data, 28-Hour Spam Sweep: DesignRush SEO Roundup - DesignRush",
       "source": "google_news_seo"
     },
     {
-      "title": "No Google Account? Search Engine Now Limits You To 30 Results On Desktop - NDTV Profit",
+      "title": "Google says Search sign-in wall protects it 'from spam and abuse' - The Next Web",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Search Engine People Launches Free SEO Audit Tool Covering Google and AI Search Optimization - EIN Presswire",
       "source": "google_news_seo"
     },
     {
@@ -348,19 +356,27 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Certified SEO Analyzes Data on Contrasting AI vs Google Search Volume - PR Underground",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Martin Splitt has left the Google Search team - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
       "title": "Google drops lawsuit against SerpApi - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s December 2026 Core Update Finishes Rolling Out - Search Engine Journal",
+      "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four... - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
-      "title": "Video: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four And More - Search Engine Roundtable",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company - Search Engine Journal",
+      "title": "Google to introduce standalone Commerce Audiences advertising policy - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -368,19 +384,7 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google on Discover traffic losses: ‘We need to adapt’ - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites SEO Docs - Search Engine Roundtable",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Why falling organic traffic doesn’t mean SEO is failing - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Search Profiles Go Worldwide – How To Claim Yours &amp; Track Social Posts In Search Console - Search Engine Journal",
+      "title": "No Google Account? Search Engine Now Limits You To 30 Results On Desktop - NDTV Profit",
       "source": "google_news_seo"
     },
     {
@@ -388,19 +392,7 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google Search Without Signing In: On Desktop, Results End After Page 3 - Basic Tutorials",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "SEO and GEO scorecards for B2B marketers - ContentGrip",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Updates Guidance On AI SEO With More Actionable Advice - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Google Is Putting a Sign-In Wall Behind Page Three of Search Results - Gadget Review",
+      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites SEO Docs - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
@@ -448,11 +440,11 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "WordPress Popup Maker Supply Chain Attack Plants Backdoor Plugin: Update Outside wp-admin - Rescana",
+      "title": "How to use WordPress: A complete guide to building a WordPress website - Hostinger",
       "source": "google_news_wordpress"
     },
     {
-      "title": "How to use WordPress: A complete guide to building a WordPress website - Hostinger",
+      "title": "WordPress Popup Maker Supply Chain Attack Plants Backdoor Plugin: Update Outside wp-admin - Rescana",
       "source": "google_news_wordpress"
     },
     {
@@ -480,7 +472,15 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "Channel 4 confirms transmission date for season 3 of Patience - The Killing Times",
+      "title": "Move your blog from Blogger to WordPress, step by step - One.com",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "REPORT: Vera returning for origin series - The Killing Times",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "How to change the font in WordPress and its colour - One.com",
       "source": "google_news_wordpress"
     }
   ],
