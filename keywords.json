@@ -82,15 +82,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "11am est to arizona time",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "florence pugh east of eden",
       "intent": "informational",
       "demand": 70.0,
@@ -190,7 +181,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "owen wilson new movie",
+      "keyword": "owen wilson golf movie",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -226,7 +217,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hugh jackman sutton foster",
+      "keyword": "andrew garfield war movie",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -235,7 +226,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hugh jackman net worth",
+      "keyword": "hugh jackman sutton foster",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -280,7 +271,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "sicario 3 release date",
+      "keyword": "11th ave cafe yakima",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,6 +388,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "owen wilson doomsday",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "owen wilson son",
       "intent": "informational",
       "demand": 58.0,
@@ -407,15 +407,6 @@
     },
     {
       "keyword": "owen wilson brother",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "owen wilson doomsday",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "owen wilson daughter",
+      "keyword": "owen wilson loki",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,15 +487,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "andrew garfield height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "hugh jackman movies",
       "intent": "informational",
       "demand": 58.0,
@@ -523,15 +505,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hugh jackman wife",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "hugh jackman height",
       "intent": "informational",
       "demand": 58.0,
@@ -541,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hugh jackman meme",
+      "keyword": "hugh jackman wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -560,6 +533,24 @@
     },
     {
       "keyword": "hugh jackman wolverine",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hugh jackman meme",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hugh jackman latest",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +604,25 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "cillian murphy kids",
+      "keyword": "cillian murphy series",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "11th ave cafe",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "11th ave clinic",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,34 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "1111 angel number",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "11 11 club",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "florence pugh movies",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "florence pugh age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "florence pugh boyfriend",
+      "keyword": "florence pugh age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "florence pugh height",
+      "keyword": "florence pugh boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,6 +694,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "florence pugh height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "florence pugh marvel",
       "intent": "informational",
       "demand": 58.0,
@@ -721,7 +712,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sicario 2 cast",
+      "keyword": "sicario 2 streaming",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -884,6 +875,15 @@
     },
     {
       "keyword": "sicario cast",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "sicario netflix",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1155,7 +1155,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "cillian murphy kids",
+          "keyword": "cillian murphy series",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1270,20 +1270,6 @@
       ]
     },
     {
-      "pillar": "11am est to arizona time",
-      "cluster": [
-        {
-          "keyword": "11am est to arizona time",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        }
-      ]
-    },
-    {
       "pillar": "florence pugh east of eden",
       "cluster": [
         {
@@ -1297,15 +1283,6 @@
         },
         {
           "keyword": "florence pugh movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "florence pugh age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1332,6 +1309,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "florence pugh age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "florence pugh boyfriend",
           "intent": "informational",
           "demand": 58.0,
@@ -1341,7 +1327,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "florence pugh height",
+          "keyword": "florence pugh oppenheimer",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1350,7 +1336,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "florence pugh oppenheimer",
+          "keyword": "florence pugh height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1391,15 +1377,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "sicario 3 release date",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "sicario where to watch",
           "intent": "informational",
           "demand": 64.0,
@@ -1409,7 +1386,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "sicario 2 cast",
+          "keyword": "sicario 2 streaming",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1463,6 +1440,15 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "sicario netflix",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "sicario",
           "intent": "informational",
           "demand": 46.0,
@@ -1474,10 +1460,10 @@
       ]
     },
     {
-      "pillar": "owen wilson new movie",
+      "pillar": "owen wilson golf movie",
       "cluster": [
         {
-          "keyword": "owen wilson new movie",
+          "keyword": "owen wilson golf movie",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1504,6 +1490,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "owen wilson doomsday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "owen wilson son",
           "intent": "informational",
           "demand": 58.0,
@@ -1514,15 +1509,6 @@
         },
         {
           "keyword": "owen wilson brother",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "owen wilson doomsday",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1549,7 +1535,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "owen wilson daughter",
+          "keyword": "owen wilson loki",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1591,6 +1577,15 @@
         },
         {
           "keyword": "andrew garfield ai movie",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "andrew garfield war movie",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1644,15 +1639,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "andrew garfield height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "andrew garfield",
           "intent": "informational",
           "demand": 52.0,
@@ -1668,15 +1654,6 @@
       "cluster": [
         {
           "keyword": "hugh jackman sutton foster",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "hugh jackman net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1703,15 +1680,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hugh jackman wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "hugh jackman height",
           "intent": "informational",
           "demand": 58.0,
@@ -1721,7 +1689,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hugh jackman meme",
+          "keyword": "hugh jackman wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1740,6 +1708,24 @@
         },
         {
           "keyword": "hugh jackman wolverine",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hugh jackman meme",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hugh jackman latest",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1803,7 +1789,30 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "1111 angel number",
+          "keyword": "1111",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "11th ave cafe yakima",
+      "cluster": [
+        {
+          "keyword": "11th ave cafe yakima",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "11th ave cafe",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1812,13 +1821,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "1111",
+          "keyword": "11th ave clinic",
           "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 38.2
+          "learned_score": 52.6
         }
       ]
     },
@@ -1918,17 +1927,8 @@
       ]
     },
     {
-      "pillar": "11 11 club",
+      "pillar": "11 labs",
       "cluster": [
-        {
-          "keyword": "11 11 club",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "11 labs",
           "intent": "informational",
