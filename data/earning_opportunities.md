@@ -1,6 +1,6 @@
 # MRK Earning Opportunities
 
-Generated: 2026-12-18T05:23:18.065575+00:00
+Generated: 2026-12-18T12:45:25.798319+00:00
 
 ## 1. Best Website Design Companies: 10 Agencies (2026) - Shopify
 - Score: **18**
@@ -170,9 +170,9 @@ Generated: 2026-12-18T05:23:18.065575+00:00
 - Published: Thu, 31 Aug 2023 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMiekFVX3lxTFBVcVlNLXVZbVNWcU9iZXJhdUJZLTl3YWh5NTRIQkpJTVVfdklaM0NQU2VkWTY3TG55a0xEMUZySnp6NV9IQ0pBbjhBMXV5ckNvQ0t3N052cUpHb18tbUxwTE9NM0M5X1pIXzhBWkplczNuMzNEWDlEYnlR?oc=5
 
-## 29. Hidden Gems: Meet Joshua Rystedt of R Creative - Voyage ATL
+## 29. Hidden Gems: Meet Joshua Rystedt of R Creative - Voyage ATL Magazine
 - Score: **14**
-- Source: Voyage ATL
+- Source: Voyage ATL Magazine
 - Published: Thu, 30 Oct 2025 07:00:00 GMT
 - URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUIxZnkzcmtmcUdLeDFRQlIxVnZZZlBpTVFHTUVDbXJNWUphVXBQMkExLVROTlJIV1pkMmpGQXkxb1FSaEZrcW5MbXJ0a3FHdW1UdUpJcDdGNDRxY2ExNjFPYzUySy1vYnd5czZYTl9uRHJ4d1VZSTlFTUZrTjJiRXVFY0U?oc=5
 
