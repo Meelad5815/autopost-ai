@@ -1,7 +1,133 @@
 {
   "keywords": [
     {
-      "keyword": "ind vs sl 3rd odi",
+      "keyword": "man city vs hull city head to head",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 10.0,
+      "ranking_probability": 84.4,
+      "learning_boost": 0.0,
+      "learned_score": 84.4
+    },
+    {
+      "keyword": "man city vs hull city last match",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 20.0,
+      "ranking_probability": 81.4,
+      "learning_boost": 0.0,
+      "learned_score": 81.4
+    },
+    {
+      "keyword": "man city vs hull city standings",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull city stats",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull city lineups",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull city tickets",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull city matches",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "bournemouth vs coventry head to head",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "bournemouth vs coventry prediction sports mole",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "texas vs boise state game time",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "texas vs boise state prediction pickdawgz",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "texas vs boise state score prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt player ratings",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "valencia cf rcd espanyol vs",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -10,7 +136,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "ind vs sl 2nd odi",
+      "keyword": "man city vs hull city",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -19,7 +145,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "ind vs sl odi 2",
+      "keyword": "man city vs hull prediction",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -28,7 +154,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "ind vs sl 1st odi",
+      "keyword": "bournemouth vs coventry last match",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -37,7 +163,178 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "brisbane bullets vs adelaide 36ers",
+      "keyword": "bournemouth vs coventry city prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "bournemouth vs coventry last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "bournemouth vs coventry score prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leeds vs fulham last match",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leeds vs fulham score prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leeds vs fulham sports mole",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state tickets",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state spread",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state football",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state line",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "texas vs boise state odds",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt stats",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt matches",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt standings",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt lineups",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt tickets",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt timeline",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt women",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -47,33 +344,6 @@
     },
     {
       "keyword": "what is the price of website development",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "jjk season 4 release date part 2",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "jjk season 4 release date and time",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
-      "learning_boost": 0.0,
-      "learned_score": 73.0
-    },
-    {
-      "keyword": "jjk season 4 release date part 1",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -100,7 +370,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "snow storm weather forecast near me",
+      "keyword": "valencia cf rcd espanyol donde ver",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -109,106 +379,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "snow storm weather forecast colorado springs",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "pedro pascal movies and tv shows",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date crunchyroll",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date reddit",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date netflix",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date trailer",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date estimate",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jjk season 4 release date announcement",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "mardi gras 2027 dates new orleans",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "mardi gras 2027 mobile al schedule",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "jenna ortega movies and tv shows",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "ind vs sl odi",
+      "keyword": "bournemouth vs coventry prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -217,7 +388,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl t20",
+      "keyword": "bournemouth vs coventry city",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -226,7 +397,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl live",
+      "keyword": "bournemouth vs coventry h2h",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -235,7 +406,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl scorecard",
+      "keyword": "leeds vs fulham prediction",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -244,7 +415,61 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl highlights",
+      "keyword": "leeds vs fulham tickets",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "leeds vs fulham results",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "leeds vs fulham h2h",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "leeds vs fulham 4-3",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "leeds vs fulham forebet",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "texas vs boise state",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -262,7 +487,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast texas",
+      "keyword": "student loan news save plan",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -271,7 +496,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast california",
+      "keyword": "student loan news today reddit",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -280,7 +505,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast nj",
+      "keyword": "valencia cf rcd espanyol barcelona",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -289,7 +514,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast nyc",
+      "keyword": "valencia cf rcd espanyol barc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -298,7 +523,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast michigan",
+      "keyword": "rcd espanyol valencia c f",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -307,7 +532,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast colorado",
+      "keyword": "valencia cf rcd espanyol pronóstico",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -316,7 +541,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast virginia",
+      "keyword": "philadelphia weather 15 day forecast",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -325,70 +550,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "moon phase today los angeles",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "jjk season 4 release date",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "mardi gras 2027 parade schedule",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "mardi gras 2027 new orleans",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "mardi gras 2027 mobile al",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "mardi gras 2027 st louis",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "jenna ortega movies and shows",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ind vs sl",
+      "keyword": "bournemouth vs coventry",
       "intent": "informational",
       "demand": 70.0,
       "competition": 60.0,
@@ -397,7 +559,16 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "snow storm weather forecast",
+      "keyword": "leeds vs fulham",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "student loan news update",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +577,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today texas",
+      "keyword": "student loan news reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -415,7 +586,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today california",
+      "keyword": "student loan news pslf",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,7 +595,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today nyc",
+      "keyword": "student loan news democrats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +604,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today meaning",
+      "keyword": "student loan news 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +613,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today seattle",
+      "keyword": "student loan news save",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -451,7 +622,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today houston",
+      "keyword": "student loan news trump",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +631,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today astrology",
+      "keyword": "valencia cf rcd espanyol",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +640,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today chicago",
+      "keyword": "philadelphia weather 10 day",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +649,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "snowfall the drop cast",
+      "keyword": "philadelphia weather this weekend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,7 +658,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "brisbane bullets last game",
+      "keyword": "philadelphia weather in december",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -496,7 +667,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "hila klein gum graft",
+      "keyword": "philadelphia weather in november",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -505,7 +676,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mardi gras 2027 date",
+      "keyword": "bears bills injury report",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +685,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mardi gras 2027 galveston",
+      "keyword": "matias fernandez-pardo fc 26",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,7 +694,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mardi gras 2027 schedule",
+      "keyword": "matias fernandez-pardo fc 27",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -532,7 +703,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jenna ortega weight loss",
+      "keyword": "matias fernandez-pardo shin guards",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -541,16 +712,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jenna ortega net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "pedro pascal wife",
+      "keyword": "student loan news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +721,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal boyfriend",
+      "keyword": "valencia cf rivals",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal movies",
+      "keyword": "philadelphia weather today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +739,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal sexuality",
+      "keyword": "philadelphia weather tomorrow",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +748,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal age",
+      "keyword": "philadelphia weather forecast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal partner",
+      "keyword": "philadelphia weather hourly",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +766,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal doomsday",
+      "keyword": "bears bills game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal height",
+      "keyword": "bears bills odds",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +784,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "moon phase today",
+      "keyword": "bears bills prediction",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +793,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "snowfall the drop",
+      "keyword": "bears bills line",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +802,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "snowfall tv series",
+      "keyword": "bears bills spread",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +811,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "snowfall saga cast",
+      "keyword": "bears bills tickets",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +820,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets basketball",
+      "keyword": "bears bills 2026",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -667,7 +829,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets roster",
+      "keyword": "bears bills weather",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +838,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets score",
+      "keyword": "matias fernandez-pardo stats",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +847,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets schedule",
+      "keyword": "matias fernandez-pardo parents",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +856,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets record",
+      "keyword": "matias fernandez-pardo ethnicity",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,7 +865,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets flashscore",
+      "keyword": "matias fernandez-pardo injury",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +874,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets game",
+      "keyword": "matias fernandez-pardo transfermarkt",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +883,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hila klein idf",
+      "keyword": "matias fernandez-pardo reddit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,124 +892,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hila klein age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein kids",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein instagram",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein young",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein brother",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein tattoo",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "hila klein teeth",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mardi gras 2027",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "jenna ortega now",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "jenna ortega age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "jenna ortega movies",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "jenna ortega height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "jenna ortega 2026",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "pedro pascal",
+      "keyword": "philadelphia weather",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -856,7 +901,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "snowfall spinoff",
+      "keyword": "bears bills",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -865,84 +910,93 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "snowfall cast",
+      "keyword": "matias fernandez-pardo",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
       "ranking_probability": 45.4,
       "learning_boost": 0.0,
       "learned_score": 45.4
-    },
-    {
-      "keyword": "snowfall saga",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "snowfall show",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "snowfall movie",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "brisbane bullets",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hila klein",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "jenna ortega",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "snowfall",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
     }
   ],
   "clusters": [
     {
-      "pillar": "ind vs sl 3rd odi",
+      "pillar": "man city vs hull city head to head",
       "cluster": [
         {
-          "keyword": "ind vs sl 3rd odi",
+          "keyword": "man city vs hull city head to head",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 10.0,
+          "ranking_probability": 84.4,
+          "learning_boost": 0.0,
+          "learned_score": 84.4
+        },
+        {
+          "keyword": "man city vs hull city last match",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 20.0,
+          "ranking_probability": 81.4,
+          "learning_boost": 0.0,
+          "learned_score": 81.4
+        },
+        {
+          "keyword": "man city vs hull city standings",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city stats",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city lineups",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city tickets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city matches",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -951,7 +1005,39 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "ind vs sl 2nd odi",
+          "keyword": "man city vs hull prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        }
+      ]
+    },
+    {
+      "pillar": "bournemouth vs coventry head to head",
+      "cluster": [
+        {
+          "keyword": "bournemouth vs coventry head to head",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "bournemouth vs coventry prediction sports mole",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "bournemouth vs coventry last match",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -960,7 +1046,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "ind vs sl odi 2",
+          "keyword": "bournemouth vs coventry city prediction",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -969,7 +1055,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "ind vs sl 1st odi",
+          "keyword": "bournemouth vs coventry last game",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -978,7 +1064,16 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "ind vs sl odi",
+          "keyword": "bournemouth vs coventry score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "bournemouth vs coventry prediction",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -987,7 +1082,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "ind vs sl t20",
+          "keyword": "bournemouth vs coventry city",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -996,7 +1091,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "ind vs sl live",
+          "keyword": "bournemouth vs coventry h2h",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1005,25 +1100,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "ind vs sl scorecard",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "ind vs sl highlights",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "ind vs sl",
+          "keyword": "bournemouth vs coventry",
           "intent": "informational",
           "demand": 70.0,
           "competition": 60.0,
@@ -1034,10 +1111,37 @@
       ]
     },
     {
-      "pillar": "brisbane bullets vs adelaide 36ers",
+      "pillar": "texas vs boise state game time",
       "cluster": [
         {
-          "keyword": "brisbane bullets vs adelaide 36ers",
+          "keyword": "texas vs boise state game time",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "texas vs boise state prediction pickdawgz",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "texas vs boise state score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "texas vs boise state prediction",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1046,7 +1150,206 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "brisbane bullets last game",
+          "keyword": "texas vs boise state tickets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state spread",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state football",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state line",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state odds",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        }
+      ]
+    },
+    {
+      "pillar": "leverkusen vs eintracht frankfurt player ratings",
+      "cluster": [
+        {
+          "keyword": "leverkusen vs eintracht frankfurt player ratings",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt stats",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt matches",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt standings",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt lineups",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt tickets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt timeline",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt women",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leverkusen vs eintracht frankfurt",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        }
+      ]
+    },
+    {
+      "pillar": "valencia cf rcd espanyol vs",
+      "cluster": [
+        {
+          "keyword": "valencia cf rcd espanyol vs",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "valencia cf rcd espanyol donde ver",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "valencia cf rcd espanyol barcelona",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "valencia cf rcd espanyol barc",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "valencia cf rcd espanyol pronóstico",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "valencia cf rcd espanyol",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1055,76 +1358,108 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "brisbane bullets basketball",
+          "keyword": "valencia cf rivals",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "leeds vs fulham last match",
+      "cluster": [
+        {
+          "keyword": "leeds vs fulham last match",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
         },
         {
-          "keyword": "brisbane bullets roster",
+          "keyword": "leeds vs fulham score prediction",
           "intent": "informational",
-          "demand": 58.0,
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham sports mole",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham tickets",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham results",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham h2h",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham 4-3",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham forebet",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham",
+          "intent": "informational",
+          "demand": 70.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets score",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets schedule",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets record",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets flashscore",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets game",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "brisbane bullets",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 61.0
         }
       ]
     },
@@ -1139,101 +1474,6 @@
           "ranking_probability": 73.0,
           "learning_boost": 0.0,
           "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "jjk season 4 release date part 2",
-      "cluster": [
-        {
-          "keyword": "jjk season 4 release date part 2",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "jjk season 4 release date and time",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "jjk season 4 release date part 1",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "jjk season 4 release date crunchyroll",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date reddit",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date netflix",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date trailer",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date estimate",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date announcement",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jjk season 4 release date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
         }
       ]
     },
@@ -1270,28 +1510,10 @@
       ]
     },
     {
-      "pillar": "snow storm weather forecast near me",
+      "pillar": "student loan news save plan",
       "cluster": [
         {
-          "keyword": "snow storm weather forecast near me",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "snow storm weather forecast colorado springs",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "snow storm weather forecast texas",
+          "keyword": "student loan news save plan",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1300,7 +1522,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "snow storm weather forecast california",
+          "keyword": "student loan news today reddit",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1309,215 +1531,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "snow storm weather forecast nj",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast nyc",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast michigan",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast colorado",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast virginia",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "pedro pascal movies and tv shows",
-      "cluster": [
-        {
-          "keyword": "pedro pascal movies and tv shows",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "pedro pascal wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal boyfriend",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal sexuality",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal partner",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal doomsday",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "pedro pascal",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "mardi gras 2027 dates new orleans",
-      "cluster": [
-        {
-          "keyword": "mardi gras 2027 dates new orleans",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "mardi gras 2027 mobile al schedule",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "mardi gras 2027 parade schedule",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "mardi gras 2027 new orleans",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "mardi gras 2027 mobile al",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "mardi gras 2027 st louis",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "mardi gras 2027 date",
+          "keyword": "student loan news update",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1526,7 +1540,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mardi gras 2027 galveston",
+          "keyword": "student loan news reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1535,7 +1549,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mardi gras 2027 schedule",
+          "keyword": "student loan news pslf",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1544,7 +1558,43 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mardi gras 2027",
+          "keyword": "student loan news democrats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news 2026",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news save",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news trump",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1555,19 +1605,24 @@
       ]
     },
     {
-      "pillar": "jenna ortega movies and tv shows",
+      "pillar": "rcd espanyol valencia c f",
       "cluster": [
         {
-          "keyword": "jenna ortega movies and tv shows",
+          "keyword": "rcd espanyol valencia c f",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
+          "learned_score": 67.0
+        }
+      ]
+    },
+    {
+      "pillar": "philadelphia weather 15 day forecast",
+      "cluster": [
         {
-          "keyword": "jenna ortega movies and shows",
+          "keyword": "philadelphia weather 15 day forecast",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1576,7 +1631,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "jenna ortega weight loss",
+          "keyword": "philadelphia weather 10 day",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1585,7 +1640,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "jenna ortega net worth",
+          "keyword": "philadelphia weather this weekend",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1594,7 +1649,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "jenna ortega now",
+          "keyword": "philadelphia weather in december",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "philadelphia weather in november",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "philadelphia weather today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1603,7 +1676,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jenna ortega age",
+          "keyword": "philadelphia weather tomorrow",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1612,7 +1685,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jenna ortega movies",
+          "keyword": "philadelphia weather forecast",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1621,7 +1694,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jenna ortega height",
+          "keyword": "philadelphia weather hourly",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1630,16 +1703,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jenna ortega 2026",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jenna ortega",
+          "keyword": "philadelphia weather",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1650,19 +1714,10 @@
       ]
     },
     {
-      "pillar": "moon phase today los angeles",
+      "pillar": "bears bills injury report",
       "cluster": [
         {
-          "keyword": "moon phase today los angeles",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "moon phase today texas",
+          "keyword": "bears bills injury report",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1671,84 +1726,93 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "moon phase today california",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today nyc",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today meaning",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today seattle",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today houston",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today astrology",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today chicago",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today",
+          "keyword": "bears bills game",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills odds",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills prediction",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills line",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills spread",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills tickets",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills 2026",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills weather",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
     {
-      "pillar": "snowfall the drop cast",
+      "pillar": "matias fernandez-pardo fc 26",
       "cluster": [
         {
-          "keyword": "snowfall the drop cast",
+          "keyword": "matias fernandez-pardo fc 26",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1757,93 +1821,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "snowfall the drop",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall tv series",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall saga cast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall spinoff",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall cast",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall saga",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall show",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall movie",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "hila klein gum graft",
-      "cluster": [
-        {
-          "keyword": "hila klein gum graft",
+          "keyword": "matias fernandez-pardo fc 27",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1852,7 +1830,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "hila klein idf",
+          "keyword": "matias fernandez-pardo shin guards",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "matias fernandez-pardo stats",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1861,7 +1848,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein age",
+          "keyword": "matias fernandez-pardo parents",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1870,7 +1857,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein kids",
+          "keyword": "matias fernandez-pardo ethnicity",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1879,7 +1866,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein instagram",
+          "keyword": "matias fernandez-pardo injury",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1888,7 +1875,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein young",
+          "keyword": "matias fernandez-pardo transfermarkt",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1897,7 +1884,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein brother",
+          "keyword": "matias fernandez-pardo reddit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1906,25 +1893,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein tattoo",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "hila klein teeth",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "hila klein",
+          "keyword": "matias fernandez-pardo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
