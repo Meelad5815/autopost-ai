@@ -37,15 +37,6 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "ind vs sl toss time",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "brisbane bullets vs adelaide 36ers",
       "intent": "informational",
       "demand": 82.0,
@@ -64,7 +55,7 @@
       "learned_score": 73.0
     },
     {
-      "keyword": "jjk season 4 release date and time",
+      "keyword": "jjk season 4 release date part 2",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -73,7 +64,7 @@
       "learned_score": 73.0
     },
     {
-      "keyword": "jjk season 4 release date part 2",
+      "keyword": "jjk season 4 release date and time",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -128,15 +119,6 @@
     },
     {
       "keyword": "pedro pascal movies and tv shows",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "moon phase today near washington dc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -208,7 +190,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "mardi gras 2027 new orleans schedule",
+      "keyword": "mardi gras 2027 mobile al schedule",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -235,15 +217,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl scorecard",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "ind vs sl t20",
       "intent": "informational",
       "demand": 76.0,
@@ -253,7 +226,25 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "ind vs sl toss",
+      "keyword": "ind vs sl live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "ind vs sl scorecard",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "ind vs sl highlights",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -271,7 +262,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast nyc",
+      "keyword": "snow storm weather forecast texas",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -280,7 +271,25 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast texas",
+      "keyword": "snow storm weather forecast california",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "snow storm weather forecast nj",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "snow storm weather forecast nyc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -298,15 +307,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast virginia",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "snow storm weather forecast colorado",
       "intent": "informational",
       "demand": 70.0,
@@ -316,7 +316,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast massachusetts",
+      "keyword": "snow storm weather forecast virginia",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -325,25 +325,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "snow storm weather forecast boston",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "moon phase today arlington va",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "moon phase today for watch",
+      "keyword": "moon phase today los angeles",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -424,7 +406,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "pedro pascal fantastic four",
+      "keyword": "moon phase today texas",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today dc",
+      "keyword": "moon phase today california",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,7 +424,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today washington",
+      "keyword": "moon phase today nyc",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +442,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today virginia",
+      "keyword": "moon phase today seattle",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "moon phase today houston",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -478,7 +469,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "moon phase today emoji",
+      "keyword": "moon phase today chicago",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "snowfall the drop cast",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +514,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mardi gras 2027 schedule",
+      "keyword": "mardi gras 2027 galveston",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,7 +523,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mardi gras 2027 cruise",
+      "keyword": "mardi gras 2027 schedule",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -559,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal movies",
+      "keyword": "pedro pascal boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pedro pascal boyfriend",
+      "keyword": "pedro pascal movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,6 +613,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "pedro pascal height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "moon phase today",
       "intent": "informational",
       "demand": 58.0,
@@ -649,15 +658,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "snowfall spinoff cast",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "brisbane bullets basketball",
       "intent": "informational",
       "demand": 58.0,
@@ -676,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets schedule",
+      "keyword": "brisbane bullets score",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +685,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets score",
+      "keyword": "brisbane bullets schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,7 +712,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets players",
+      "keyword": "brisbane bullets game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hila klein teeth",
+      "keyword": "hila klein tattoo",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -784,7 +784,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hila klein tattoo",
+      "keyword": "hila klein teeth",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -978,25 +978,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "ind vs sl toss time",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
           "keyword": "ind vs sl odi",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "ind vs sl scorecard",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1014,7 +996,25 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "ind vs sl toss",
+          "keyword": "ind vs sl live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "ind vs sl scorecard",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "ind vs sl highlights",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1073,7 +1073,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "brisbane bullets schedule",
+          "keyword": "brisbane bullets score",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1082,7 +1082,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "brisbane bullets score",
+          "keyword": "brisbane bullets schedule",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1109,7 +1109,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "brisbane bullets players",
+          "keyword": "brisbane bullets game",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1143,10 +1143,10 @@
       ]
     },
     {
-      "pillar": "jjk season 4 release date and time",
+      "pillar": "jjk season 4 release date part 2",
       "cluster": [
         {
-          "keyword": "jjk season 4 release date and time",
+          "keyword": "jjk season 4 release date part 2",
           "intent": "informational",
           "demand": 70.0,
           "competition": 20.0,
@@ -1155,7 +1155,7 @@
           "learned_score": 73.0
         },
         {
-          "keyword": "jjk season 4 release date part 2",
+          "keyword": "jjk season 4 release date and time",
           "intent": "informational",
           "demand": 70.0,
           "competition": 20.0,
@@ -1291,7 +1291,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "snow storm weather forecast nyc",
+          "keyword": "snow storm weather forecast texas",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1300,7 +1300,25 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "snow storm weather forecast texas",
+          "keyword": "snow storm weather forecast california",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "snow storm weather forecast nj",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "snow storm weather forecast nyc",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1318,15 +1336,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "snow storm weather forecast virginia",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "snow storm weather forecast colorado",
           "intent": "informational",
           "demand": 70.0,
@@ -1336,16 +1345,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "snow storm weather forecast massachusetts",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "snow storm weather forecast boston",
+          "keyword": "snow storm weather forecast virginia",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1377,15 +1377,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "pedro pascal fantastic four",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "pedro pascal wife",
           "intent": "informational",
           "demand": 58.0,
@@ -1395,7 +1386,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pedro pascal movies",
+          "keyword": "pedro pascal boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1404,7 +1395,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pedro pascal boyfriend",
+          "keyword": "pedro pascal movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1449,6 +1440,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "pedro pascal height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "pedro pascal",
           "intent": "informational",
           "demand": 52.0,
@@ -1456,101 +1456,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "moon phase today near washington dc",
-      "cluster": [
-        {
-          "keyword": "moon phase today near washington dc",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "moon phase today arlington va",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "moon phase today for watch",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "moon phase today dc",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today washington",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today meaning",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today virginia",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today astrology",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today emoji",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "moon phase today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         }
       ]
     },
@@ -1567,7 +1472,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "mardi gras 2027 new orleans schedule",
+          "keyword": "mardi gras 2027 mobile al schedule",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1621,7 +1526,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mardi gras 2027 schedule",
+          "keyword": "mardi gras 2027 galveston",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1630,7 +1535,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mardi gras 2027 cruise",
+          "keyword": "mardi gras 2027 schedule",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1745,6 +1650,196 @@
       ]
     },
     {
+      "pillar": "moon phase today los angeles",
+      "cluster": [
+        {
+          "keyword": "moon phase today los angeles",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "moon phase today texas",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today california",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today nyc",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today meaning",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today seattle",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today houston",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today astrology",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today chicago",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "moon phase today",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "snowfall the drop cast",
+      "cluster": [
+        {
+          "keyword": "snowfall the drop cast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "snowfall the drop",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "snowfall tv series",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "snowfall saga cast",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "snowfall spinoff",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall cast",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall saga",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall show",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall movie",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "snowfall",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
       "pillar": "hila klein gum graft",
       "cluster": [
         {
@@ -1811,7 +1906,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein teeth",
+          "keyword": "hila klein tattoo",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1820,7 +1915,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hila klein tattoo",
+          "keyword": "hila klein teeth",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1836,101 +1931,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "snowfall the drop",
-      "cluster": [
-        {
-          "keyword": "snowfall the drop",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall tv series",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall saga cast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall spinoff cast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "snowfall spinoff",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall cast",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall saga",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall show",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall movie",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "snowfall",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     }
