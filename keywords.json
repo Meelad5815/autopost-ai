@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "man city vs hull city head to head",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 10.0,
-      "ranking_probability": 84.4,
-      "learning_boost": 0.0,
-      "learned_score": 84.4
-    },
-    {
       "keyword": "man city vs hull city last match",
       "intent": "informational",
       "demand": 82.0,
@@ -19,7 +10,7 @@
       "learned_score": 81.4
     },
     {
-      "keyword": "man city vs hull city standings",
+      "keyword": "man city vs hull city lineups",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -37,7 +28,7 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "man city vs hull city lineups",
+      "keyword": "man city vs hull city standings",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -46,7 +37,7 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "man city vs hull city tickets",
+      "keyword": "man city vs hull city timeline",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -56,6 +47,15 @@
     },
     {
       "keyword": "man city vs hull city matches",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "man city vs hull city tickets",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -82,7 +82,16 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "bournemouth vs coventry prediction sports mole",
+      "keyword": "bournemouth vs coventry last 5 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "leeds vs fulham last 5 games",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -119,6 +128,15 @@
     },
     {
       "keyword": "texas vs boise state last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "leverkusen vs eintracht frankfurt last game",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -217,6 +235,24 @@
       "learned_score": 75.4
     },
     {
+      "keyword": "leeds vs fulham live stream",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "leeds vs fulham last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
       "keyword": "leeds vs fulham sports mole",
       "intent": "informational",
       "demand": 82.0,
@@ -235,7 +271,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texas vs boise state football",
+      "keyword": "texas vs boise state tickets",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -253,7 +289,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texas vs boise state tickets",
+      "keyword": "texas vs boise state football",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -280,7 +316,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "leverkusen vs eintracht frankfurt matches",
+      "keyword": "leverkusen vs eintracht frankfurt standings",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -289,7 +325,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "leverkusen vs eintracht frankfurt standings",
+      "keyword": "leverkusen vs eintracht frankfurt matches",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -316,15 +352,6 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "leverkusen vs eintracht frankfurt tickets",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "leverkusen vs eintracht frankfurt timeline",
       "intent": "informational",
       "demand": 82.0,
@@ -334,7 +361,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "leverkusen vs eintracht frankfurt women",
+      "keyword": "leverkusen vs eintracht frankfurt tickets",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -415,43 +442,16 @@
       "learned_score": 68.2
     },
     {
+      "keyword": "leeds vs fulham stream",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "leeds vs fulham tickets",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "leeds vs fulham results",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "leeds vs fulham h2h",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "leeds vs fulham 4-3",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "leeds vs fulham forebet",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -577,15 +577,6 @@
       "learned_score": 61.0
     },
     {
-      "keyword": "student loan news update",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "student loan news reddit",
       "intent": "informational",
       "demand": 64.0,
@@ -595,7 +586,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "student loan news 2026",
+      "keyword": "student loan news update",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -605,6 +596,15 @@
     },
     {
       "keyword": "student loan news democrats",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "student loan news 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -631,7 +631,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "student loan news california",
+      "keyword": "student loan news forbes",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -649,7 +649,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "philadelphia weather 10 day",
+      "keyword": "philadelphia weather this weekend",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -658,7 +658,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "philadelphia weather this weekend",
+      "keyword": "philadelphia weather in december",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "philadelphia weather in november",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -677,6 +686,24 @@
     },
     {
       "keyword": "bears bills weather forecast",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "bears bills game weather",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "bears bills game time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -739,7 +766,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "philadelphia weather tomorrow",
+      "keyword": "philadelphia weather forecast",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "philadelphia weather forecast",
+      "keyword": "philadelphia weather tomorrow",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -766,7 +793,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "philadelphia weather radar",
+      "keyword": "bears bills game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,7 +802,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "bears bills game",
+      "keyword": "bears bills weather",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -802,34 +829,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "bears bills weather",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "bears bills spread",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "bears bills tickets",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "bears bills line",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -921,17 +921,8 @@
   ],
   "clusters": [
     {
-      "pillar": "man city vs hull city head to head",
+      "pillar": "man city vs hull city last match",
       "cluster": [
-        {
-          "keyword": "man city vs hull city head to head",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 10.0,
-          "ranking_probability": 84.4,
-          "learning_boost": 0.0,
-          "learned_score": 84.4
-        },
         {
           "keyword": "man city vs hull city last match",
           "intent": "informational",
@@ -942,7 +933,7 @@
           "learned_score": 81.4
         },
         {
-          "keyword": "man city vs hull city standings",
+          "keyword": "man city vs hull city lineups",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -960,7 +951,7 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "man city vs hull city lineups",
+          "keyword": "man city vs hull city standings",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -969,7 +960,7 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "man city vs hull city tickets",
+          "keyword": "man city vs hull city timeline",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -979,6 +970,15 @@
         },
         {
           "keyword": "man city vs hull city matches",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "man city vs hull city tickets",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -1028,7 +1028,7 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "bournemouth vs coventry prediction sports mole",
+          "keyword": "bournemouth vs coventry last 5 games",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -1111,6 +1111,101 @@
       ]
     },
     {
+      "pillar": "leeds vs fulham last 5 games",
+      "cluster": [
+        {
+          "keyword": "leeds vs fulham last 5 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "leeds vs fulham last match",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham live stream",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham sports mole",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "leeds vs fulham prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham stream",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham tickets",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "leeds vs fulham",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
       "pillar": "texas vs boise state game time",
       "cluster": [
         {
@@ -1159,7 +1254,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texas vs boise state football",
+          "keyword": "texas vs boise state tickets",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1177,7 +1272,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texas vs boise state tickets",
+          "keyword": "texas vs boise state football",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1206,8 +1301,17 @@
       ]
     },
     {
-      "pillar": "leverkusen vs eintracht frankfurt player ratings",
+      "pillar": "leverkusen vs eintracht frankfurt last game",
       "cluster": [
+        {
+          "keyword": "leverkusen vs eintracht frankfurt last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
         {
           "keyword": "leverkusen vs eintracht frankfurt player ratings",
           "intent": "informational",
@@ -1227,7 +1331,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "leverkusen vs eintracht frankfurt matches",
+          "keyword": "leverkusen vs eintracht frankfurt standings",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1236,7 +1340,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "leverkusen vs eintracht frankfurt standings",
+          "keyword": "leverkusen vs eintracht frankfurt matches",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1263,15 +1367,6 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "leverkusen vs eintracht frankfurt tickets",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
           "keyword": "leverkusen vs eintracht frankfurt timeline",
           "intent": "informational",
           "demand": 82.0,
@@ -1281,7 +1376,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "leverkusen vs eintracht frankfurt women",
+          "keyword": "leverkusen vs eintracht frankfurt tickets",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1369,101 +1464,6 @@
       ]
     },
     {
-      "pillar": "leeds vs fulham last match",
-      "cluster": [
-        {
-          "keyword": "leeds vs fulham last match",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "leeds vs fulham score prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "leeds vs fulham sports mole",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "leeds vs fulham prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham tickets",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham results",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham h2h",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham 4-3",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham forebet",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "leeds vs fulham",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        }
-      ]
-    },
-    {
       "pillar": "what is the price of website development",
       "cluster": [
         {
@@ -1531,15 +1531,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "student loan news update",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "student loan news reddit",
           "intent": "informational",
           "demand": 64.0,
@@ -1549,7 +1540,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "student loan news 2026",
+          "keyword": "student loan news update",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1559,6 +1550,15 @@
         },
         {
           "keyword": "student loan news democrats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1585,7 +1585,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "student loan news california",
+          "keyword": "student loan news forbes",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1640,7 +1640,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "philadelphia weather 10 day",
+          "keyword": "philadelphia weather this weekend",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1649,7 +1649,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "philadelphia weather this weekend",
+          "keyword": "philadelphia weather in december",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "philadelphia weather in november",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1667,15 +1676,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "philadelphia weather tomorrow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "philadelphia weather forecast",
           "intent": "informational",
           "demand": 58.0,
@@ -1685,7 +1685,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "philadelphia weather hourly",
+          "keyword": "philadelphia weather tomorrow",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1694,7 +1694,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "philadelphia weather radar",
+          "keyword": "philadelphia weather hourly",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1735,7 +1735,34 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "bears bills game weather",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bears bills game time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "bears bills game",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "bears bills weather",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1762,34 +1789,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "bears bills weather",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "bears bills spread",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "bears bills tickets",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "bears bills line",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
