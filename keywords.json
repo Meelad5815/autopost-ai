@@ -118,6 +118,15 @@
       "learned_score": 78.4
     },
     {
+      "keyword": "texas vs boise state last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
       "keyword": "leverkusen vs eintracht frankfurt player ratings",
       "intent": "informational",
       "demand": 82.0,
@@ -226,7 +235,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texas vs boise state tickets",
+      "keyword": "texas vs boise state football",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -244,7 +253,7 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texas vs boise state football",
+      "keyword": "texas vs boise state tickets",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -254,15 +263,6 @@
     },
     {
       "keyword": "texas vs boise state line",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "texas vs boise state odds",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -550,6 +550,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "philadelphia weather 30 day forecast",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "bournemouth vs coventry",
       "intent": "informational",
       "demand": 70.0,
@@ -586,7 +595,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "student loan news pslf",
+      "keyword": "student loan news 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -596,15 +605,6 @@
     },
     {
       "keyword": "student loan news democrats",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "student loan news 2026",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -623,6 +623,15 @@
     },
     {
       "keyword": "student loan news trump",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "student loan news california",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -658,25 +667,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "philadelphia weather in december",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "philadelphia weather in november",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "bears bills injury report",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "bears bills weather forecast",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -766,6 +766,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "philadelphia weather radar",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "bears bills game",
       "intent": "informational",
       "demand": 58.0,
@@ -793,7 +802,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "bears bills line",
+      "keyword": "bears bills weather",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -820,16 +829,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "bears bills 2026",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "bears bills weather",
+      "keyword": "bears bills line",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1141,25 +1141,16 @@
           "learned_score": 78.4
         },
         {
+          "keyword": "texas vs boise state last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
           "keyword": "texas vs boise state prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "texas vs boise state tickets",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "texas vs boise state spread",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1177,7 +1168,7 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texas vs boise state line",
+          "keyword": "texas vs boise state spread",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1186,7 +1177,16 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texas vs boise state odds",
+          "keyword": "texas vs boise state tickets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "texas vs boise state line",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1549,7 +1549,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "student loan news pslf",
+          "keyword": "student loan news 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1559,15 +1559,6 @@
         },
         {
           "keyword": "student loan news democrats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "student loan news 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1586,6 +1577,15 @@
         },
         {
           "keyword": "student loan news trump",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "student loan news california",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1631,6 +1631,15 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "philadelphia weather 30 day forecast",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
           "keyword": "philadelphia weather 10 day",
           "intent": "informational",
           "demand": 64.0,
@@ -1641,24 +1650,6 @@
         },
         {
           "keyword": "philadelphia weather this weekend",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "philadelphia weather in december",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "philadelphia weather in november",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1703,6 +1694,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "philadelphia weather radar",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "philadelphia weather",
           "intent": "informational",
           "demand": 52.0,
@@ -1718,6 +1718,15 @@
       "cluster": [
         {
           "keyword": "bears bills injury report",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bears bills weather forecast",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1753,7 +1762,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "bears bills line",
+          "keyword": "bears bills weather",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1780,16 +1789,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "bears bills 2026",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "bears bills weather",
+          "keyword": "bears bills line",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
