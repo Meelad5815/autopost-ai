@@ -1,6 +1,15 @@
 {
   "keywords": [
     {
+      "keyword": "bigg boss 20 winner top 2",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -46,7 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "upcoming marvel movies and shows 2027",
+      "keyword": "upcoming marvel movies and series 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -65,15 +74,6 @@
     },
     {
       "keyword": "bigg boss 20 winner voting poll",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "bigg boss 20 winner prize money",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -127,15 +127,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "israel iran war update today",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "israel iran war news today",
       "intent": "informational",
       "demand": 70.0,
@@ -145,7 +136,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "israel iran war latest news",
+      "keyword": "israel iran war update today",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -217,7 +208,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "bigg boss 20 winner poll",
+      "keyword": "bigg boss 20 winner reddit",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -226,7 +217,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "bigg boss 20 winner reddit",
+      "keyword": "bigg boss 20 winner poll",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,7 +235,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "bigg boss 20 winner date",
+      "keyword": "bigg boss 20 winner time",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -298,7 +289,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "guardians of the galaxy ride",
+      "keyword": "guardians of the galaxy movies",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -316,7 +307,25 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "antti niemi how he died",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "israel iran war update",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "israel iran war reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -442,24 +451,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "antti niemi dallas stars",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "antti niemi hockey dead",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "starship 16 launch date",
       "intent": "informational",
       "demand": 64.0,
@@ -469,13 +460,13 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "angel reese decision atlanta",
+      "keyword": "tops diner",
       "intent": "informational",
       "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
+      "competition": 70.0,
+      "ranking_probability": 53.8,
       "learning_boost": 0.0,
-      "learned_score": 59.8
+      "learned_score": 53.8
     },
     {
       "keyword": "israel iran war",
@@ -523,6 +514,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "anna kournikova ring",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "anna kournikova today",
       "intent": "informational",
       "demand": 58.0,
@@ -550,15 +550,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "anna kournikova ring",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "heather locklear now",
       "intent": "informational",
       "demand": 58.0,
@@ -577,15 +568,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "heather locklear 2026",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "heather locklear daughter",
       "intent": "informational",
       "demand": 58.0,
@@ -595,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "heather locklear age",
+      "keyword": "heather locklear 2026",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +586,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "heather locklear husband",
+      "keyword": "heather locklear boyfriend",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "heather locklear age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "antti niemi dead",
+      "keyword": "antti niemi wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +640,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "antti niemi kuolinsyy",
+      "keyword": "antti niemi hockeydb",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "antti niemi family",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -703,6 +703,24 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "angelika film center",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "angelika east village",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "anna kournikova",
       "intent": "informational",
       "demand": 52.0,
@@ -721,34 +739,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "total wine",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "tobey maguire",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "tommy castellanos",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "tom holland",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,7 +757,34 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "tom cruise",
+      "keyword": "tom holland",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "tommy mottola",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "total wine",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "tommy castellanos",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -847,7 +865,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "angel tree",
+      "keyword": "angelos pizza",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -863,33 +881,6 @@
       "ranking_probability": 45.4,
       "learning_boost": 0.0,
       "learned_score": 45.4
-    },
-    {
-      "keyword": "angel network",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "angela lansbury",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "toyota",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
     },
     {
       "keyword": "tottenham",
@@ -910,7 +901,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "torrid",
+      "keyword": "toyota",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -935,9 +926,113 @@
       "ranking_probability": 38.2,
       "learning_boost": 0.0,
       "learned_score": 38.2
+    },
+    {
+      "keyword": "angelika",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
     }
   ],
   "clusters": [
+    {
+      "pillar": "bigg boss 20 winner top 2",
+      "cluster": [
+        {
+          "keyword": "bigg boss 20 winner top 2",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "bigg boss 20 winner voting poll",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "bigg boss 20 winner prediction",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner leaked",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner 2026",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner reddit",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner poll",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner name",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner time",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bigg boss 20 winner",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
     {
       "pillar": "what is the price of website development",
       "cluster": [
@@ -997,15 +1092,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "israel iran war update today",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "israel iran war news today",
           "intent": "informational",
           "demand": 70.0,
@@ -1015,7 +1101,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "israel iran war latest news",
+          "keyword": "israel iran war update today",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1025,6 +1111,15 @@
         },
         {
           "keyword": "israel iran war update",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "israel iran war reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1092,7 +1187,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "upcoming marvel movies and shows 2027",
+          "keyword": "upcoming marvel movies and series 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1223,6 +1318,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "heather locklear daughter",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "heather locklear 2026",
           "intent": "informational",
           "demand": 58.0,
@@ -1232,7 +1336,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "heather locklear daughter",
+          "keyword": "heather locklear boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1250,15 +1354,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "heather locklear husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "heather locklear",
           "intent": "informational",
           "demand": 52.0,
@@ -1266,101 +1361,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "bigg boss 20 winner voting poll",
-      "cluster": [
-        {
-          "keyword": "bigg boss 20 winner voting poll",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "bigg boss 20 winner prize money",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "bigg boss 20 winner prediction",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner leaked",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner poll",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner reddit",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner name",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bigg boss 20 winner",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
         }
       ]
     },
@@ -1440,7 +1440,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "guardians of the galaxy ride",
+          "keyword": "guardians of the galaxy movies",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1481,22 +1481,13 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "antti niemi dallas stars",
+          "keyword": "antti niemi how he died",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "antti niemi hockey dead",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
         {
           "keyword": "antti niemi hockey",
@@ -1526,7 +1517,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "antti niemi dead",
+          "keyword": "antti niemi wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1535,7 +1526,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "antti niemi kuolinsyy",
+          "keyword": "antti niemi hockeydb",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "antti niemi family",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1603,6 +1603,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "anna kournikova ring",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "anna kournikova today",
           "intent": "informational",
           "demand": 58.0,
@@ -1622,15 +1631,6 @@
         },
         {
           "keyword": "anna kournikova age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "anna kournikova ring",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1745,55 +1745,42 @@
       ]
     },
     {
-      "pillar": "angel reese decision atlanta",
+      "pillar": "tops diner",
       "cluster": [
         {
-          "keyword": "angel reese decision atlanta",
+          "keyword": "tops diner",
           "intent": "informational",
           "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "angel reese",
-          "intent": "informational",
-          "demand": 52.0,
           "competition": 70.0,
-          "ranking_probability": 45.4,
+          "ranking_probability": 53.8,
           "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
+          "learned_score": 53.8
+        }
+      ]
+    },
+    {
+      "pillar": "angelika film center",
+      "cluster": [
         {
-          "keyword": "angel studios",
+          "keyword": "angelika film center",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
-          "keyword": "angel tree",
+          "keyword": "angelika east village",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
-          "keyword": "angel network",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "angel",
+          "keyword": "angelika",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1804,61 +1791,10 @@
       ]
     },
     {
-      "pillar": "total wine",
-      "cluster": [
-        {
-          "keyword": "total wine",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "tobey maguire",
       "cluster": [
         {
           "keyword": "tobey maguire",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "tommy castellanos",
-      "cluster": [
-        {
-          "keyword": "tommy castellanos",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "tom holland",
-      "cluster": [
-        {
-          "keyword": "tom holland",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "tom cruise",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1883,6 +1819,57 @@
       ]
     },
     {
+      "pillar": "tom holland",
+      "cluster": [
+        {
+          "keyword": "tom holland",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "tommy mottola",
+      "cluster": [
+        {
+          "keyword": "tommy mottola",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "tommy castellanos",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "total wine",
+      "cluster": [
+        {
+          "keyword": "total wine",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "angelina jolie",
       "cluster": [
         {
@@ -1897,6 +1884,38 @@
       ]
     },
     {
+      "pillar": "angel reese",
+      "cluster": [
+        {
+          "keyword": "angel reese",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "angel studios",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "angel",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
       "pillar": "angela bassett",
       "cluster": [
         {
@@ -1907,9 +1926,14 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "angelos pizza",
+      "cluster": [
         {
-          "keyword": "angela lansbury",
+          "keyword": "angelos pizza",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1930,20 +1954,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "toyota",
-      "cluster": [
-        {
-          "keyword": "toyota",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     },
@@ -1976,10 +1986,10 @@
       ]
     },
     {
-      "pillar": "torrid",
+      "pillar": "toyota",
       "cluster": [
         {
-          "keyword": "torrid",
+          "keyword": "toyota",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
