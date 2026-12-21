@@ -433,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jonah hill age",
+      "keyword": "jonah hill outcome",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jonah hill outcome",
+      "keyword": "jonah hill superbad",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -712,6 +712,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "kelsey mitchell news",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "kelsey mitchell age",
       "intent": "informational",
       "demand": 58.0,
@@ -740,15 +749,6 @@
     },
     {
       "keyword": "kelsey mitchell phd",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kelsey mitchell news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -865,7 +865,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "one piece",
+      "keyword": "on cloud",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -874,7 +874,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "on cloud",
+      "keyword": "one piece",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1468,7 +1468,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jonah hill age",
+          "keyword": "jonah hill outcome",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1477,7 +1477,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jonah hill outcome",
+          "keyword": "jonah hill superbad",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1849,6 +1849,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "kelsey mitchell news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "kelsey mitchell age",
           "intent": "informational",
           "demand": 58.0,
@@ -1877,15 +1886,6 @@
         },
         {
           "keyword": "kelsey mitchell phd",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kelsey mitchell news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
