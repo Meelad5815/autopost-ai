@@ -46,15 +46,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "los angeles weather 15 day forecast",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "once upon a time in hollywood",
       "intent": "informational",
       "demand": 70.0,
@@ -82,7 +73,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "los angeles weather 10 day",
+      "keyword": "los angeles weather in january",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -109,7 +100,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "los angeles weather in january",
+      "keyword": "los angeles weather 10 day",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -143,6 +134,15 @@
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
+    },
+    {
+      "keyword": "one stop yakima",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
     },
     {
       "keyword": "donald trump cuban song",
@@ -226,15 +226,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "charlie kirk jimmy g",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "los angeles weather forecast",
       "intent": "informational",
       "demand": 64.0,
@@ -245,6 +236,15 @@
     },
     {
       "keyword": "los angeles weather today",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "los angeles weather noaa",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -281,6 +281,15 @@
     },
     {
       "keyword": "adhd symptoms in women",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "adhd medication for adults",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -433,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jonah hill outcome",
+      "keyword": "jonah hill superbad",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jonah hill superbad",
+      "keyword": "jonah hill outcome",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,6 +523,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "charlie kirk shooting",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "los angeles weather",
       "intent": "informational",
       "demand": 58.0,
@@ -559,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "adam sandler fit",
+      "keyword": "adam sandler kids",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "adam sandler kids",
+      "keyword": "adam sandler fit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +604,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "adhd in women",
+      "keyword": "leto ii worm",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -596,15 +614,6 @@
     },
     {
       "keyword": "leto ii atreides",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "leto ii worm",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "on cloud shoes",
+      "keyword": "trump immigration news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "trump immigration news",
+      "keyword": "trump immigration reform",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,16 +685,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "trump immigration deal",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "trump immigration laws",
+      "keyword": "trump immigration 2026",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,15 +748,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kelsey mitchell phd",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "kelsey mitchell height",
       "intent": "informational",
       "demand": 58.0,
@@ -766,7 +757,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kelsey mitchell boyfriend",
+      "keyword": "kelsey mitchell phd",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "kelsey mitchell husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -865,15 +865,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "on cloud",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "one piece",
       "intent": "informational",
       "demand": 52.0,
@@ -883,7 +874,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "onitsuka tiger",
+      "keyword": "on cloud",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "oner active",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1006,16 +1006,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "los angeles weather 15 day forecast",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "los angeles weather 10 day",
+          "keyword": "los angeles weather in january",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1042,7 +1033,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "los angeles weather in january",
+          "keyword": "los angeles weather 10 day",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1061,6 +1052,15 @@
         },
         {
           "keyword": "los angeles weather today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "los angeles weather noaa",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1228,7 +1228,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "leto ii atreides",
+          "keyword": "leto ii worm",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1237,7 +1237,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "leto ii worm",
+          "keyword": "leto ii atreides",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1355,6 +1355,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "trump immigration reform",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "trump immigration ban",
           "intent": "informational",
           "demand": 58.0,
@@ -1373,16 +1382,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "trump immigration deal",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "trump immigration laws",
+          "keyword": "trump immigration 2026",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1392,6 +1392,38 @@
         },
         {
           "keyword": "trump immigration",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "one stop yakima",
+      "cluster": [
+        {
+          "keyword": "one stop yakima",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        },
+        {
+          "keyword": "one in a krillion",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "one piece",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1468,7 +1500,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jonah hill outcome",
+          "keyword": "jonah hill superbad",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1477,7 +1509,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jonah hill superbad",
+          "keyword": "jonah hill outcome",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1501,15 +1533,6 @@
       "cluster": [
         {
           "keyword": "charlie kirk death day",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "charlie kirk jimmy g",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1573,6 +1596,15 @@
         },
         {
           "keyword": "charlie kirk killer",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "charlie kirk shooting",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1658,7 +1690,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "adam sandler fit",
+          "keyword": "adam sandler kids",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1667,7 +1699,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "adam sandler kids",
+          "keyword": "adam sandler fit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1699,6 +1731,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "adhd medication for adults",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "adhd test for adults",
           "intent": "informational",
           "demand": 64.0,
@@ -1709,15 +1750,6 @@
         },
         {
           "keyword": "adhd in spanish",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "adhd in women",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1782,52 +1814,6 @@
       ]
     },
     {
-      "pillar": "one in a krillion",
-      "cluster": [
-        {
-          "keyword": "one in a krillion",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "one piece",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "on cloud shoes",
-      "cluster": [
-        {
-          "keyword": "on cloud shoes",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "on cloud",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "kelsey mitchell stats",
       "cluster": [
         {
@@ -1885,15 +1871,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kelsey mitchell phd",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "kelsey mitchell height",
           "intent": "informational",
           "demand": 58.0,
@@ -1903,7 +1880,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kelsey mitchell boyfriend",
+          "keyword": "kelsey mitchell phd",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kelsey mitchell husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1923,10 +1909,24 @@
       ]
     },
     {
-      "pillar": "onitsuka tiger",
+      "pillar": "on cloud",
       "cluster": [
         {
-          "keyword": "onitsuka tiger",
+          "keyword": "on cloud",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "oner active",
+      "cluster": [
+        {
+          "keyword": "oner active",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
