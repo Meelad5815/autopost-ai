@@ -1,90 +1,98 @@
 {
-  "generated_at": "2026-12-22T16:12:15.891400+00:00",
+  "generated_at": "2026-12-22T21:30:52.531330+00:00",
   "feed_count": 8,
   "item_count": 160,
   "items": [
     {
-      "title": "ralphe armstrong",
+      "title": "uc riverside vs ucla",
       "source": "google_trends_us"
     },
     {
-      "title": "jerry o&apos;connell",
+      "title": "binghamton vs syracuse",
       "source": "google_trends_us"
     },
     {
-      "title": "darius slayton",
+      "title": "jared goff",
       "source": "google_trends_us"
     },
     {
-      "title": "2027 fed rate hike forecast",
+      "title": "tornado watch vs warning",
       "source": "google_trends_us"
     },
     {
-      "title": "william, prince of wales",
+      "title": "spacex starship flight 16 launch",
       "source": "google_trends_us"
     },
     {
-      "title": "why gta 6 lacks postgame",
+      "title": "joe buck",
       "source": "google_trends_us"
     },
     {
-      "title": "inapam",
+      "title": "killing castro",
       "source": "google_trends_us"
     },
     {
-      "title": "tye kartye",
+      "title": "shilo sanders",
       "source": "google_trends_us"
     },
     {
-      "title": "stock market futures",
+      "title": "houston weather",
       "source": "google_trends_us"
     },
     {
-      "title": "iran",
+      "title": "corey lewandowski",
       "source": "google_trends_us"
     },
     {
-      "title": "el nino extreme weather",
+      "title": "inter vs lazio",
       "source": "google_trends_pk"
     },
     {
-      "title": "ishan kishan",
+      "title": "lacey turner",
       "source": "google_trends_pk"
     },
     {
-      "title": "gold price in pakistan today",
+      "title": "ethnic",
       "source": "google_trends_pk"
     },
     {
-      "title": "harmanpreet kaur",
+      "title": "mc stan",
       "source": "google_trends_pk"
     },
     {
-      "title": "eetha movie",
+      "title": "gold price in pakistan today per tola",
       "source": "google_trends_pk"
     },
     {
-      "title": "kamindu mendis",
+      "title": "nadine de klerk",
       "source": "google_trends_pk"
     },
     {
-      "title": "سونے کی قیمت",
+      "title": "ary digital dramas",
       "source": "google_trends_pk"
     },
     {
-      "title": "shivam dube",
+      "title": "lama",
       "source": "google_trends_pk"
     },
     {
-      "title": "tilak varma",
+      "title": "laura wolvaardt",
       "source": "google_trends_pk"
     },
     {
-      "title": "arshdeep singh",
+      "title": "winter storm",
       "source": "google_trends_pk"
+    },
+    {
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "source": "google_developers"
     },
     {
       "title": "Using decision models with A2UI",
+      "source": "google_developers"
+    },
+    {
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
       "source": "google_developers"
     },
     {
@@ -100,10 +108,6 @@
       "source": "google_developers"
     },
     {
-      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-      "source": "google_developers"
-    },
-    {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "source": "google_developers"
     },
@@ -112,11 +116,11 @@
       "source": "google_developers"
     },
     {
-      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
       "source": "google_developers"
     },
     {
-      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "source": "google_developers"
     },
     {
@@ -160,10 +164,6 @@
       "source": "google_developers"
     },
     {
-      "title": "Longitudinal simulations for evaluating AI health agents",
-      "source": "google_developers"
-    },
-    {
       "title": "How AI is changing AI research - Anthropic",
       "source": "google_news_ai"
     },
@@ -180,15 +180,11 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Micro1 acquires AI agent startup OpenHands for $100M+ - SiliconANGLE",
+      "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
       "source": "google_news_ai"
     },
     {
-      "title": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit - Automotive News",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "MCP Valet Reviews Can This AI Tool Simplify Automation.webp - The Arab Tribune",
+      "title": "Anthropic Reports OSS Scanner Patch Gains and Automation Limits - Unite.AI",
       "source": "google_news_ai"
     },
     {
@@ -196,7 +192,23 @@
       "source": "google_news_ai"
     },
     {
+      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples - KDnuggets",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "How AI and Workflow Automation Are Eliminating \"Documentation Burnout\" in Social Services - Techloy",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit - Automotive News",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised - South China Morning Post",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Kaseya CEO Rania Succar On Automating The MSP Business And What’s Coming In 2027 - CRN",
       "source": "google_news_ai"
     },
     {
@@ -204,35 +216,11 @@
       "source": "google_news_ai"
     },
     {
+      "title": "Micro1 acquires AI agent startup OpenHands for $100M+ - SiliconANGLE",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Operators betting on AI and automation for network operations savings - Light Reading",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Internal AI Agents: Lessons from 14 Automated Processes - Technology Org",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Businesses have a costly reason to take AI automation seriously - TheStreet",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Kyoto AI Firm Joins Freee to Expand Tailored SMB Automation - Unite.AI",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "How AI is transforming SaaS: A CIO guide - EY",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "What Could Honeywell International (HON) Gain From Its Global AI Automation Expansion? - Webull",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "AI in Hospital Pharmacy: Automation and Risk Reduction - HealthTech Magazine",
       "source": "google_news_ai"
     },
     {
@@ -240,7 +228,35 @@
       "source": "google_news_ai"
     },
     {
-      "title": "IBM (IBM) Pushes Further Into AI Risk And Compliance Automation - Simply Wall St",
+      "title": "Businesses have a costly reason to take AI automation seriously - TheStreet",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Typeform Brings Workflows to ChatGPT, Claude - Demand Gen Report",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "MCP Valet Reviews Can This AI Tool Simplify Automation.webp - The Arab Tribune",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Internal AI Agents: Lessons from 14 Automated Processes - Technology Org",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Kyoto AI Firm Joins Freee to Expand Tailored SMB Automation - Unite.AI",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "AI in Hospital Pharmacy: Automation and Risk Reduction - HealthTech Magazine",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "Boston Automations’ Adam Zell Sees AI Reshaping the Integration Industry in 2027 - CE Pro",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "What Could Honeywell International (HON) Gain From Its Global AI Automation Expansion? - Webull",
       "source": "google_news_ai"
     },
     {
@@ -248,7 +264,15 @@
       "source": "google_news_ai"
     },
     {
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire",
+      "source": "google_news_ai"
+    },
+    {
       "title": "Cybersecurity experts speak on AI, automation in both attacks and defense - 9News",
+      "source": "google_news_ai"
+    },
+    {
+      "title": "SEG Solar announces $350M AI-powered manufacturing facility in Tomball - Click2Houston",
       "source": "google_news_ai"
     },
     {
@@ -256,39 +280,15 @@
       "source": "google_news_ai"
     },
     {
-      "title": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals - Fortune",
+      "title": "KISA uses AI to automate cybersecurity response - AI News",
       "source": "google_news_ai"
     },
     {
-      "title": "5 AI Predictions For 2027: The AI Bubble, AGI And The Future Of Jobs - Forbes",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million - Cryptonews.net",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "SDET vs Managed QA Automation: AI-Powered QA Service MuukTest Staffs Each Engagement With a Team, Not One Hire - StreetInsider",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "1055: The AI Career Skills Claude Still Can't Replace (with Katie Malone) - finance.biggo.com",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Job postings show early signs of AI automation impact - Federal Reserve Bank of Dallas",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Cloudflare’s ‘2026 Year in Review’ reveals a rapidly evolving internet shaped by AI, automation and global events - Zawya",
-      "source": "google_news_ai"
-    },
-    {
-      "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates - Search Engine Roundtable",
+      "title": "Google’s Danny Sullivan on local visibility in AI search - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google removes blog post saying it broke the contract with the web - Search Engine Land",
+      "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
@@ -296,7 +296,7 @@
       "source": "google_news_seo"
     },
     {
-      "title": "When local search visibility doesn’t lead to conversions - Search Engine Land",
+      "title": "Google’s November 2026 core update hit smaller B2B sites hard - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -304,15 +304,19 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s Danny Sullivan on local visibility in AI search - Search Engine Land",
-      "source": "google_news_seo"
-    },
-    {
       "title": "Google Posts Confusing Advice On Markdown Files &amp; llms.txt - Search Engine Roundtable",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Writes: Far Fewer People Click Through To See The Source - Search Engine Roundtable",
+      "title": "When local search visibility doesn’t lead to conversions - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source - Search Engine Roundtable",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google removes blog post saying it broke the contract with the web - Search Engine Land",
       "source": "google_news_seo"
     },
     {
@@ -348,11 +352,11 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Does a First-Page Google Search Ranking Guarantee a ChatGPT Citation? Study Finds Only 23% of ChatGPT's Sources Also Appear in Google's Top 10 for the Same Searches - Digital Information World",
+      "title": "Google now requires users to sign in past page 3 of search results, disrupting SEO rank trackers - Marketing4eCommerce",
       "source": "google_news_seo"
     },
     {
-      "title": "Google now requires users to sign in past page 3 of search results, disrupting SEO rank trackers - Marketing4eCommerce",
+      "title": "20 SEO &amp; AI Search Experts’ Advice For 2027: What To Stop Doing &amp; What To Do Instead - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
@@ -360,19 +364,19 @@
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s Year In Search, A Fast Spam Update &amp; AI Slop Signals – SEO Pulse - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
       "title": "Certified SEO Analyzes Data on Contrasting AI vs Google Search Volume - FinancialContent",
       "source": "google_news_seo"
     },
     {
-      "title": "Google’s November 2026 core update hit smaller B2B sites hard - Search Engine Land",
+      "title": "Google Server Lets AI Assistants Query Search Console Data - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says - Search Engine Journal",
+      "title": "Why the three pillars of SEO are no longer enough - Search Engine Land",
+      "source": "google_news_seo"
+    },
+    {
+      "title": "Google’s Year In Search, A Fast Spam Update &amp; AI Slop Signals – SEO Pulse - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
@@ -384,27 +388,35 @@
       "source": "google_news_seo"
     },
     {
+      "title": "Does a First-Page Google Search Ranking Guarantee a ChatGPT Citation? Study Finds Only 23% of ChatGPT's Sources Also Appear in Google's Top 10 for the Same Searches - Digital Information World",
+      "source": "google_news_seo"
+    },
+    {
       "title": "Google’s December 2026 Core Update Finishes Rolling Out - Search Engine Journal",
       "source": "google_news_seo"
     },
     {
-      "title": "Gray Reserve Expands Web Design and Local SEO in The Woodlands and Magnolia - The Des Moines Register",
+      "title": "Google Merchant Center: How it works and how to fix suspensions and disapprovals - OMR",
       "source": "google_news_seo"
     },
     {
-      "title": "7SEA Marketing Reports 100% Growth in AI Citations, Details AI SEO Results - The Courier-Journal",
+      "title": "Google December 2026 core update rollout is now complete - Search Engine Land",
       "source": "google_news_seo"
     },
     {
-      "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant - Search Engine Journal",
-      "source": "google_news_seo"
-    },
-    {
-      "title": "Prime local SEO tips and tricks that impact organic and AI search - Search Engine Land",
-      "source": "google_news_seo"
+      "title": "WordPress.com vs WordPress.org: Cost, Plugins, Which to Pick - Digital Boom",
+      "source": "google_news_wordpress"
     },
     {
       "title": "How to use WordPress: A complete guide to building a WordPress website - Hostinger",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "6 benefits of building a website with WordPress - Creative Bloq",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "SERIES REVIEW: The Last To Disappear - The Killing Times",
       "source": "google_news_wordpress"
     },
     {
@@ -412,23 +424,11 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "Most Impressive Theatre Awards for 2026 - A Seat on the Aisle",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "Zoom Scheduler for WordPress and WooCommerce - Zoom",
       "source": "google_news_wordpress"
     },
     {
-      "title": "Top WordPress Trends Every Website Owner Should Know in 2027 - StreetInsider",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts - The Hacker News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "How to Fix HTTP 403 Forbidden Errors: Browser, IIS, Apache and WordPress - Windows Forum",
       "source": "google_news_wordpress"
     },
     {
@@ -440,15 +440,15 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "Blotato Launches WordPress Plugin That Posts on Social Media - EIN News",
-      "source": "google_news_wordpress"
-    },
-    {
-      "title": "Little Mountain Temporary Dog Park and Community Gardens: Public Amenities or Developer Tax Breaks? - CityHallWatch",
+      "title": "Most Impressive Theatre Awards for 2026 - A Seat on the Aisle",
       "source": "google_news_wordpress"
     },
     {
       "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live - The Hacker News",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Create a progressive web app with WordPress: how-to guide - One.com",
       "source": "google_news_wordpress"
     },
     {
@@ -460,7 +460,11 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "Alva Vanderbilt’s Fifth Avenue chateau was just the first of her three Gilded Age New York mansions - Ephemeral New York",
+      "title": "WordPress RCE Flaw Draws Nearly 63,000 Attack Attempts in Just 24 Hours - The Hacker News",
+      "source": "google_news_wordpress"
+    },
+    {
+      "title": "Little Mountain Temporary Dog Park and Community Gardens: Public Amenities or Developer Tax Breaks? - CityHallWatch",
       "source": "google_news_wordpress"
     },
     {
@@ -468,15 +472,11 @@
       "source": "google_news_wordpress"
     },
     {
-      "title": "The sweet story of the Christmas cookie recipe engraved on a headstone at Green-Wood Cemetery - Ephemeral New York",
-      "source": "google_news_wordpress"
-    },
-    {
       "title": "New York’s first outdoor Christmas tree made its debut in 1912—and one painter documented its magic - Ephemeral New York",
       "source": "google_news_wordpress"
     },
     {
-      "title": "Create a progressive web app with WordPress: how-to guide - One.com",
+      "title": "How to back up a WordPress site: 4 WordPress backup methods - Hostinger",
       "source": "google_news_wordpress"
     },
     {
