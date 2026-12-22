@@ -136,6 +136,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "2027 fed rate hike forecast",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "2027 fed rate hike projections",
       "intent": "informational",
       "demand": 70.0,
@@ -325,6 +334,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "tye kartye rangers deal",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "stock market futures today",
       "intent": "informational",
       "demand": 64.0,
@@ -397,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong zappa",
+      "keyword": "ralphe armstrong dead",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong dead",
+      "keyword": "ralphe armstrong obit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton contract",
+      "keyword": "darius slayton vikings",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton vikings",
+      "keyword": "darius slayton contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton wife",
+      "keyword": "darius slayton team",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +532,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton team",
+      "keyword": "darius slayton wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -614,15 +632,6 @@
     },
     {
       "keyword": "tye kartye salary",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tye kartye girlfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1070,7 +1079,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong zappa",
+          "keyword": "ralphe armstrong dead",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1079,7 +1088,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong dead",
+          "keyword": "ralphe armstrong obit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1224,7 +1233,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "darius slayton contract",
+          "keyword": "darius slayton vikings",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1233,7 +1242,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "darius slayton vikings",
+          "keyword": "darius slayton contract",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1260,7 +1269,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "darius slayton wife",
+          "keyword": "darius slayton team",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1269,7 +1278,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "darius slayton team",
+          "keyword": "darius slayton wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1298,8 +1307,17 @@
       ]
     },
     {
-      "pillar": "2027 fed rate hike projections",
+      "pillar": "2027 fed rate hike forecast",
       "cluster": [
+        {
+          "keyword": "2027 fed rate hike forecast",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
         {
           "keyword": "2027 fed rate hike projections",
           "intent": "informational",
@@ -1530,8 +1548,17 @@
       ]
     },
     {
-      "pillar": "tye kartye rangers",
+      "pillar": "tye kartye rangers deal",
       "cluster": [
+        {
+          "keyword": "tye kartye rangers deal",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "tye kartye rangers",
           "intent": "informational",
@@ -1597,15 +1624,6 @@
         },
         {
           "keyword": "tye kartye salary",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tye kartye girlfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
