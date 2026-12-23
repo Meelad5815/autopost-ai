@@ -82,7 +82,16 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "covid test kit near me",
+      "keyword": "covid testing near me free",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "red cross building in dc",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -136,7 +145,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "covid test near me",
+      "keyword": "covid testing near me",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "covid test expiration extensions",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "covid test harris teeter",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -163,6 +190,24 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "hotels raleigh nc",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hotels durham nc",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "hotels near me",
       "intent": "informational",
       "demand": 58.0,
@@ -172,7 +217,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hotel transylvania 3",
+      "keyword": "hotel indigo raleigh",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -181,7 +226,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hotel del coronado",
+      "keyword": "hotel transylvania 3",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -208,7 +253,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hotel california lyrics",
+      "keyword": "coach raleigh nc",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -217,16 +262,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "coachella 2027 lineup",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "kim kardashian kids",
+      "keyword": "coach durham nc",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -236,6 +272,15 @@
     },
     {
       "keyword": "kim kardashian boyfriend",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "kim kardashian kids",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -307,25 +352,16 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "ibuprofen for kids",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "covid test kit",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "covid test nyc",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "covid tests free",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -343,6 +379,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "covid tests free",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "covid test walmart",
       "intent": "informational",
       "demand": 58.0,
@@ -352,7 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "covid test results",
+      "keyword": "mcu phase 6",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -361,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mcu phase 6",
+      "keyword": "mcu phase 7",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -388,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mcu phase 7",
+      "keyword": "mcu in order",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -451,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "letitia wright cincinnati",
+      "keyword": "letitia wright doomsday",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +505,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "letitia wright doomsday",
+      "keyword": "letitia wright husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +523,25 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hawkeye football schedule",
+      "keyword": "hawkeye tv show",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hawkeye season 2",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "red cross building",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,25 +559,25 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "hotels texas",
+      "keyword": "coachtopia",
       "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
+      "demand": 58.0,
+      "competition": 80.0,
+      "ranking_probability": 46.6,
       "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hotels california",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
+      "learned_score": 46.6
     },
     {
       "keyword": "hotel transylvania",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hotel indigo",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -559,25 +622,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "coach texas",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "coach california",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "coach slides",
+      "keyword": "coach k",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -605,15 +650,6 @@
     },
     {
       "keyword": "ibuprofen 800mg",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "ibuprofen 800",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -658,15 +694,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "mcu login",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "mcu phases",
       "intent": "informational",
       "demand": 52.0,
@@ -694,25 +721,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "hawkeye football",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "hawkeye marvel",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "hawkeye daughter",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -730,6 +739,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "hawkeye daughter",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "hawkeye movie",
       "intent": "informational",
       "demand": 52.0,
@@ -739,7 +757,25 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "hawkeye game",
+      "keyword": "hawkeyes football",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red robin",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red cross",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -758,42 +794,6 @@
     },
     {
       "keyword": "red one",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "red cross",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "red robin",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "red wings",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "red sox",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1017,7 +1017,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "kim kardashian kids",
+          "keyword": "kim kardashian boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1026,7 +1026,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kim kardashian boyfriend",
+          "keyword": "kim kardashian kids",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1082,10 +1082,10 @@
       ]
     },
     {
-      "pillar": "covid test kit near me",
+      "pillar": "covid testing near me free",
       "cluster": [
         {
-          "keyword": "covid test kit near me",
+          "keyword": "covid testing near me free",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1103,7 +1103,25 @@
           "learned_score": 61.0
         },
         {
-          "keyword": "covid test near me",
+          "keyword": "covid testing near me",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "covid test expiration extensions",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "covid test harris teeter",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1121,7 +1139,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "covid test nyc",
+          "keyword": "covid test walgreens",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1139,15 +1157,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "covid test walgreens",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "covid test walmart",
           "intent": "informational",
           "demand": 58.0,
@@ -1157,7 +1166,30 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "covid test results",
+          "keyword": "covid test",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "red cross building in dc",
+      "cluster": [
+        {
+          "keyword": "red cross building in dc",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "red cross building",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1166,7 +1198,52 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "covid test",
+          "keyword": "red cross headquarters",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "red robin",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red cross",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red lobster",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red one",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red rising",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1225,6 +1302,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "ibuprofen for kids",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "ibuprofen dosage",
           "intent": "informational",
           "demand": 52.0,
@@ -1235,15 +1321,6 @@
         },
         {
           "keyword": "ibuprofen 800mg",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "ibuprofen 800",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1293,6 +1370,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "mcu phase 7",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "mcu release order",
           "intent": "informational",
           "demand": 58.0,
@@ -1311,7 +1397,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mcu phase 7",
+          "keyword": "mcu in order",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1330,15 +1416,6 @@
         },
         {
           "keyword": "mcu timeline",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "mcu login",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1433,7 +1510,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright cincinnati",
+          "keyword": "letitia wright doomsday",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1442,7 +1519,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright doomsday",
+          "keyword": "letitia wright husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1462,10 +1539,10 @@
       ]
     },
     {
-      "pillar": "hotels near me",
+      "pillar": "hotels raleigh nc",
       "cluster": [
         {
-          "keyword": "hotels near me",
+          "keyword": "hotels raleigh nc",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1474,22 +1551,22 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hotels texas",
+          "keyword": "hotels durham nc",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
-          "keyword": "hotels california",
+          "keyword": "hotels near me",
           "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 52.6
         },
         {
           "keyword": "hotels",
@@ -1503,10 +1580,10 @@
       ]
     },
     {
-      "pillar": "hotel transylvania 3",
+      "pillar": "hotel indigo raleigh",
       "cluster": [
         {
-          "keyword": "hotel transylvania 3",
+          "keyword": "hotel indigo raleigh",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1515,7 +1592,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hotel del coronado",
+          "keyword": "hotel transylvania 3",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1542,15 +1619,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "hotel california lyrics",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "hotel transylvania",
           "intent": "informational",
           "demand": 52.0,
@@ -1558,195 +1626,9 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "coachella 2027 lineup",
-      "cluster": [
-        {
-          "keyword": "coachella 2027 lineup",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         },
         {
-          "keyword": "coachella",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "hawkeye in doomsday",
-      "cluster": [
-        {
-          "keyword": "hawkeye in doomsday",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "hawkeye football schedule",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "hawkeye actor",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye football",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye marvel",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye daughter",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye cast",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye movie",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye game",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "hawkeye",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "red cross headquarters",
-      "cluster": [
-        {
-          "keyword": "red cross headquarters",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "red lobster",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red one",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red cross",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red robin",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red wings",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red sox",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "red rising",
+          "keyword": "hotel indigo",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1757,8 +1639,26 @@
       ]
     },
     {
-      "pillar": "coach outlet",
+      "pillar": "coach raleigh nc",
       "cluster": [
+        {
+          "keyword": "coach raleigh nc",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "coach durham nc",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
         {
           "keyword": "coach outlet",
           "intent": "informational",
@@ -1796,25 +1696,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "coach texas",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "coach california",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "coach slides",
+          "keyword": "coach k",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1824,6 +1706,134 @@
         },
         {
           "keyword": "coach",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "hawkeye in doomsday",
+      "cluster": [
+        {
+          "keyword": "hawkeye in doomsday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hawkeye tv show",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hawkeye season 2",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hawkeye actor",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye marvel",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye cast",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye daughter",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye movie",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "coachtopia",
+      "cluster": [
+        {
+          "keyword": "coachtopia",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 80.0,
+          "ranking_probability": 46.6,
+          "learning_boost": 0.0,
+          "learned_score": 46.6
+        }
+      ]
+    },
+    {
+      "pillar": "hawkeyes football",
+      "cluster": [
+        {
+          "keyword": "hawkeyes football",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "coachella",
+      "cluster": [
+        {
+          "keyword": "coachella",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
