@@ -10,25 +10,7 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "al-ahli vs al-nassr is ronaldo playing",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "al-ahli vs al-nassr will ronaldo play",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 30.0,
-      "ranking_probability": 78.4,
-      "learning_boost": 0.0,
-      "learned_score": 78.4
-    },
-    {
-      "keyword": "al-ahli vs al-nassr win probability",
+      "keyword": "al-ahli vs al-nassr live stream",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -37,7 +19,34 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "al-ahli vs al-nassr match rating",
+      "keyword": "al-ahli vs al-nassr live match",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "al-ahli vs al-nassr watch live",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "al-ahli vs al-nassr donde ver",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "al-ahli vs al-nassr live video",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -109,15 +118,6 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "werwulf reviews rotten tomatoes",
-      "intent": "commercial",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
       "keyword": "werwulf reviews no spoilers",
       "intent": "commercial",
       "demand": 76.0,
@@ -127,7 +127,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "werwulf reviews and complaints",
+      "keyword": "werwulf reviews rotten tomatoes",
       "intent": "commercial",
       "demand": 76.0,
       "competition": 50.0,
@@ -145,7 +145,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "al-ahli vs al-nassr odds",
+      "keyword": "al-ahli vs al-nassr channel",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -154,16 +154,7 @@
       "learned_score": 68.2
     },
     {
-      "keyword": "al-ahli vs al-nassr prediction",
-      "intent": "informational",
-      "demand": 76.0,
-      "competition": 50.0,
-      "ranking_probability": 68.2,
-      "learning_boost": 0.0,
-      "learned_score": 68.2
-    },
-    {
-      "keyword": "al-ahli vs al-nassr tickets",
+      "keyword": "al-ahli vs al-nassr lineup",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -253,6 +244,24 @@
       "learned_score": 61.0
     },
     {
+      "keyword": "werwulf reviews guardian",
+      "intent": "commercial",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "werwulf reviews ebert",
+      "intent": "commercial",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
       "keyword": "werwulf reviews spoilers",
       "intent": "commercial",
       "demand": 70.0,
@@ -272,15 +281,6 @@
     },
     {
       "keyword": "werwulf reviews sa",
-      "intent": "commercial",
-      "demand": 70.0,
-      "competition": 60.0,
-      "ranking_probability": 61.0,
-      "learning_boost": 0.0,
-      "learned_score": 61.0
-    },
-    {
-      "keyword": "werwulf reviews imdb",
       "intent": "commercial",
       "demand": 70.0,
       "competition": 60.0,
@@ -451,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "keke palmer age",
+      "keyword": "keke palmer husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +460,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "keke palmer songs",
+      "keyword": "keke palmer age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "stephanie ruhle husband",
+      "keyword": "stephanie ruhle children",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +631,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "stephanie ruhle salary",
+      "keyword": "stephanie ruhle husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "stephanie ruhle children",
+      "keyword": "stephanie ruhle salary",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -762,25 +762,7 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "al-ahli vs al-nassr is ronaldo playing",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "al-ahli vs al-nassr will ronaldo play",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 30.0,
-          "ranking_probability": 78.4,
-          "learning_boost": 0.0,
-          "learned_score": 78.4
-        },
-        {
-          "keyword": "al-ahli vs al-nassr win probability",
+          "keyword": "al-ahli vs al-nassr live stream",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -789,7 +771,34 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "al-ahli vs al-nassr match rating",
+          "keyword": "al-ahli vs al-nassr live match",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "al-ahli vs al-nassr watch live",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "al-ahli vs al-nassr donde ver",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "al-ahli vs al-nassr live video",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -807,7 +816,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "al-ahli vs al-nassr odds",
+          "keyword": "al-ahli vs al-nassr channel",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -816,16 +825,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "al-ahli vs al-nassr prediction",
-          "intent": "informational",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
-          "keyword": "al-ahli vs al-nassr tickets",
+          "keyword": "al-ahli vs al-nassr lineup",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -994,7 +994,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "keke palmer age",
+          "keyword": "keke palmer husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1003,7 +1003,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "keke palmer songs",
+          "keyword": "keke palmer age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1035,15 +1035,6 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "werwulf reviews rotten tomatoes",
-          "intent": "commercial",
-          "demand": 76.0,
-          "competition": 50.0,
-          "ranking_probability": 68.2,
-          "learning_boost": 0.0,
-          "learned_score": 68.2
-        },
-        {
           "keyword": "werwulf reviews no spoilers",
           "intent": "commercial",
           "demand": 76.0,
@@ -1053,7 +1044,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "werwulf reviews and complaints",
+          "keyword": "werwulf reviews rotten tomatoes",
           "intent": "commercial",
           "demand": 76.0,
           "competition": 50.0,
@@ -1063,6 +1054,24 @@
         },
         {
           "keyword": "werwulf reviews reddit",
+          "intent": "commercial",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        },
+        {
+          "keyword": "werwulf reviews guardian",
+          "intent": "commercial",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        },
+        {
+          "keyword": "werwulf reviews ebert",
           "intent": "commercial",
           "demand": 70.0,
           "competition": 60.0,
@@ -1090,15 +1099,6 @@
         },
         {
           "keyword": "werwulf reviews sa",
-          "intent": "commercial",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        },
-        {
-          "keyword": "werwulf reviews imdb",
           "intent": "commercial",
           "demand": 70.0,
           "competition": 60.0,
@@ -1271,7 +1271,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "stephanie ruhle husband",
+          "keyword": "stephanie ruhle children",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1289,7 +1289,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "stephanie ruhle salary",
+          "keyword": "stephanie ruhle husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1298,7 +1298,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "stephanie ruhle children",
+          "keyword": "stephanie ruhle salary",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
