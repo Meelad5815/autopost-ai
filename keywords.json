@@ -190,6 +190,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "disney+ marvel series after doomsday",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "nancy sinatra frankie valli friendship",
       "intent": "informational",
       "demand": 70.0,
@@ -397,15 +406,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "voyager 1 golden record",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "stephanie ruhle net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -596,6 +596,15 @@
     },
     {
       "keyword": "voyager 1 pictures",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "voyager 1 news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1109,6 +1118,20 @@
       ]
     },
     {
+      "pillar": "disney+ marvel series after doomsday",
+      "cluster": [
+        {
+          "keyword": "disney+ marvel series after doomsday",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        }
+      ]
+    },
+    {
       "pillar": "nancy sinatra frankie valli friendship",
       "cluster": [
         {
@@ -1171,15 +1194,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "voyager 1 golden record",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "voyager 1 location",
           "intent": "informational",
           "demand": 58.0,
@@ -1199,6 +1213,15 @@
         },
         {
           "keyword": "voyager 1 pictures",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "voyager 1 news",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
