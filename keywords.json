@@ -1,16 +1,34 @@
 {
   "keywords": [
     {
-      "keyword": "what is the price of website development",
+      "keyword": "is dallas cowboys going to the super bowl",
       "intent": "informational",
       "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
+      "competition": 10.0,
+      "ranking_probability": 76.0,
       "learning_boost": 0.0,
-      "learned_score": 73.0
+      "learned_score": 76.0
     },
     {
-      "keyword": "why gta 6 has no post game",
+      "keyword": "have the dallas cowboys ever been to the super bowl",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 10.0,
+      "ranking_probability": 76.0,
+      "learning_boost": 0.0,
+      "learned_score": 76.0
+    },
+    {
+      "keyword": "did the cowboys make it to the super bowl",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 10.0,
+      "ranking_probability": 76.0,
+      "learning_boost": 0.0,
+      "learned_score": 76.0
+    },
+    {
+      "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -37,34 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "william prince of wales net worth",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "william prince of wales full name",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "william prince of wales last name",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "why gta 6 is not releasing",
+      "keyword": "dallas cowboys waive super bowl wr",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -82,7 +73,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "ralphe armstrong cause of death",
+      "keyword": "kim kardashian and lewis hamilton",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -91,7 +82,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "ralphe armstrong jean luc ponty",
+      "keyword": "covid test kit near me",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -100,169 +91,34 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "jerry o'connell stand by me",
+      "keyword": "ibuprofen vs tylenol",
       "intent": "informational",
       "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
       "learning_boost": 0.0,
-      "learned_score": 67.0
+      "learned_score": 61.0
     },
     {
-      "keyword": "jerry o'connell movies and shows",
+      "keyword": "ibuprofen vs acetaminophen",
       "intent": "informational",
       "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
       "learning_boost": 0.0,
-      "learned_score": 67.0
+      "learned_score": 61.0
     },
     {
-      "keyword": "jerry o'connell as a kid",
+      "keyword": "covid test cvs",
       "intent": "informational",
       "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
       "learning_boost": 0.0,
-      "learned_score": 67.0
+      "learned_score": 61.0
     },
     {
-      "keyword": "darius slayton signs with vikings",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "2027 fed rate hike forecast",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "2027 fed rate hike projections",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales young",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales height",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales age",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales education",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales wife",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "william prince of wales kids",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "why gta 6 lakhs postgame",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "why is gta 6 delayed",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "stock market futures for tomorrow",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "stock market futures for monday",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "stock market futures right now",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "stock market futures this morning",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ralphe armstrong frank zappa",
+      "keyword": "kim kardashian fortnite skin",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -271,7 +127,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jerry o'connell net worth",
+      "keyword": "kim kardashian net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -280,7 +136,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jerry o'connell star trek",
+      "keyword": "covid test near me",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -289,7 +145,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fed rate hike 2022",
+      "keyword": "mcu movies in order",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -298,7 +154,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fed rate hikes 2023",
+      "keyword": "letitia wright net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -307,88 +163,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "next fed rate hike",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "william prince of wales",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "inapam trámite en línea",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "tye kartye rangers deal",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "stock market futures today",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "stock market futures cnbc",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "stock market futures now",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "stock market futures live",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "stock market futures cnn",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "ralphe armstrong death",
+      "keyword": "hotels near me",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -397,7 +172,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong wikipedia",
+      "keyword": "hotel transylvania 3",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,7 +181,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong obituary",
+      "keyword": "hotel del coronado",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -415,7 +190,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong dead",
+      "keyword": "hotel transylvania 4",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -424,7 +199,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong obit",
+      "keyword": "hotel transylvania 2",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +208,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong youtube",
+      "keyword": "hotel california lyrics",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +217,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jerry o'connell wife",
+      "keyword": "coachella 2027 lineup",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -451,7 +226,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jerry o'connell movies",
+      "keyword": "kim kardashian kids",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +235,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jerry o'connell brother",
+      "keyword": "kim kardashian boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +244,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jerry o'connell young",
+      "keyword": "kim kardashian age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +253,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton stats",
+      "keyword": "kim kardashian fortnite",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,7 +262,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton vikings",
+      "keyword": "kim kardashian height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +271,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton contract",
+      "keyword": "kim kardashian house",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +280,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton colts",
+      "keyword": "ibuprofen side effects",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +289,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton news",
+      "keyword": "ibuprofen and alcohol",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +298,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton team",
+      "keyword": "ibuprofen 600 mg",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -532,7 +307,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton wife",
+      "keyword": "covid test kit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +316,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "darius slayton age",
+      "keyword": "covid test nyc",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,7 +325,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "inapam que es",
+      "keyword": "covid tests free",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +334,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "inapam card mexico",
+      "keyword": "covid test walgreens",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +343,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye rangers",
+      "keyword": "covid test walmart",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +352,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye extension",
+      "keyword": "covid test results",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +361,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye wife",
+      "keyword": "mcu phase 6",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +370,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye trade",
+      "keyword": "mcu release order",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +379,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye draft",
+      "keyword": "mcu chronological order",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,7 +388,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye jersey",
+      "keyword": "mcu phase 7",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +397,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye db",
+      "keyword": "letitia wright wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +406,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "tye kartye salary",
+      "keyword": "letitia wright movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -640,7 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "stock market futures",
+      "keyword": "letitia wright brother",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran war news",
+      "keyword": "letitia wright partner",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +433,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iranian armed forces",
+      "keyword": "letitia wright controversy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -667,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran war update",
+      "keyword": "letitia wright height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -676,7 +451,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iran news today",
+      "keyword": "letitia wright cincinnati",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +460,43 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ralphe armstrong",
+      "keyword": "letitia wright doomsday",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hawkeye in doomsday",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hawkeye football schedule",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "red cross headquarters",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "hotels texas",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -694,7 +505,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "jerry o'connell",
+      "keyword": "hotels california",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -703,7 +514,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "darius slayton",
+      "keyword": "hotel transylvania",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -712,7 +523,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam requisitos",
+      "keyword": "coach outlet",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -721,7 +532,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam mexico",
+      "keyword": "coach bags",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -730,7 +541,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam card",
+      "keyword": "coach purse",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +550,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam beneficios",
+      "keyword": "coach wallet",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -748,7 +559,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam tijuana",
+      "keyword": "coach texas",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -757,7 +568,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "tye kartye",
+      "keyword": "coach california",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,7 +577,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "iran news",
+      "keyword": "coach slides",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -775,7 +586,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "iran war",
+      "keyword": "kim kardashian",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -784,7 +595,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "iran us",
+      "keyword": "ibuprofen dosage",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,7 +604,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "iran international",
+      "keyword": "ibuprofen 800mg",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,7 +613,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "iran economy",
+      "keyword": "ibuprofen 800",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -811,7 +622,196 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "inapam",
+      "keyword": "ibuprofen recall",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "covid test",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "mcu movies",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "mcu timeline",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "mcu login",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "mcu phases",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "letitia wright",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye actor",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye football",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye marvel",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye daughter",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye cast",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye movie",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hawkeye game",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red lobster",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red one",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red cross",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red robin",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red wings",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red sox",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "red rising",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "hotels",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -820,7 +820,7 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "indapamide",
+      "keyword": "coach",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -829,7 +829,52 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "iran",
+      "keyword": "coachella",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "ibuprofen",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "mcu",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "hawkeye",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "reddit",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "redfin",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -839,6 +884,48 @@
     }
   ],
   "clusters": [
+    {
+      "pillar": "is dallas cowboys going to the super bowl",
+      "cluster": [
+        {
+          "keyword": "is dallas cowboys going to the super bowl",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        }
+      ]
+    },
+    {
+      "pillar": "have the dallas cowboys ever been to the super bowl",
+      "cluster": [
+        {
+          "keyword": "have the dallas cowboys ever been to the super bowl",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        }
+      ]
+    },
+    {
+      "pillar": "did the cowboys make it to the super bowl",
+      "cluster": [
+        {
+          "keyword": "did the cowboys make it to the super bowl",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        }
+      ]
+    },
     {
       "pillar": "what is the price of website development",
       "cluster": [
@@ -850,47 +937,6 @@
           "ranking_probability": 73.0,
           "learning_boost": 0.0,
           "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "why gta 6 has no post game",
-      "cluster": [
-        {
-          "keyword": "why gta 6 has no post game",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
-        },
-        {
-          "keyword": "why gta 6 is not releasing",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "why gta 6 lakhs postgame",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "why is gta 6 delayed",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
         }
       ]
     },
@@ -927,105 +973,24 @@
       ]
     },
     {
-      "pillar": "william prince of wales net worth",
+      "pillar": "dallas cowboys waive super bowl wr",
       "cluster": [
         {
-          "keyword": "william prince of wales net worth",
+          "keyword": "dallas cowboys waive super bowl wr",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
           "ranking_probability": 70.0,
           "learning_boost": 0.0,
           "learned_score": 70.0
-        },
-        {
-          "keyword": "william prince of wales full name",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "william prince of wales last name",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "william prince of wales young",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales height",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales age",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales education",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales wife",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales kids",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "william prince of wales",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
         }
       ]
     },
     {
-      "pillar": "ralphe armstrong cause of death",
+      "pillar": "kim kardashian and lewis hamilton",
       "cluster": [
         {
-          "keyword": "ralphe armstrong cause of death",
+          "keyword": "kim kardashian and lewis hamilton",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1034,16 +999,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "ralphe armstrong jean luc ponty",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "ralphe armstrong frank zappa",
+          "keyword": "kim kardashian fortnite skin",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1052,7 +1008,16 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ralphe armstrong death",
+          "keyword": "kim kardashian net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "kim kardashian kids",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1061,7 +1026,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong wikipedia",
+          "keyword": "kim kardashian boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1070,7 +1035,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong obituary",
+          "keyword": "kim kardashian age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1079,7 +1044,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong dead",
+          "keyword": "kim kardashian fortnite",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1088,7 +1053,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong obit",
+          "keyword": "kim kardashian height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1097,7 +1062,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong youtube",
+          "keyword": "kim kardashian house",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1106,7 +1071,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ralphe armstrong",
+          "keyword": "kim kardashian",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1117,10 +1082,10 @@
       ]
     },
     {
-      "pillar": "jerry o'connell stand by me",
+      "pillar": "covid test kit near me",
       "cluster": [
         {
-          "keyword": "jerry o'connell stand by me",
+          "keyword": "covid test kit near me",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1129,25 +1094,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "jerry o'connell movies and shows",
+          "keyword": "covid test cvs",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
+          "learned_score": 61.0
         },
         {
-          "keyword": "jerry o'connell as a kid",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "jerry o'connell net worth",
+          "keyword": "covid test near me",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1156,16 +1112,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "jerry o'connell star trek",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jerry o'connell wife",
+          "keyword": "covid test kit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1174,7 +1121,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jerry o'connell movies",
+          "keyword": "covid test nyc",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1183,7 +1130,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jerry o'connell brother",
+          "keyword": "covid tests free",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1192,7 +1139,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jerry o'connell young",
+          "keyword": "covid test walgreens",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1201,7 +1148,25 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jerry o'connell",
+          "keyword": "covid test walmart",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "covid test results",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "covid test",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1212,269 +1177,28 @@
       ]
     },
     {
-      "pillar": "darius slayton signs with vikings",
+      "pillar": "ibuprofen vs tylenol",
       "cluster": [
         {
-          "keyword": "darius slayton signs with vikings",
+          "keyword": "ibuprofen vs tylenol",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "darius slayton stats",
-          "intent": "informational",
-          "demand": 58.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 61.0
         },
         {
-          "keyword": "darius slayton vikings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton contract",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton colts",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton team",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "darius slayton",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "2027 fed rate hike forecast",
-      "cluster": [
-        {
-          "keyword": "2027 fed rate hike forecast",
+          "keyword": "ibuprofen vs acetaminophen",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "2027 fed rate hike projections",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        }
-      ]
-    },
-    {
-      "pillar": "stock market futures for tomorrow",
-      "cluster": [
-        {
-          "keyword": "stock market futures for tomorrow",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "stock market futures for monday",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "stock market futures right now",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "stock market futures this morning",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "stock market futures today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "stock market futures cnbc",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "stock market futures now",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "stock market futures live",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "stock market futures cnn",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "stock market futures",
-          "intent": "informational",
-          "demand": 58.0,
           "competition": 60.0,
-          "ranking_probability": 52.6,
+          "ranking_probability": 61.0,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "fed rate hike 2022",
-      "cluster": [
-        {
-          "keyword": "fed rate hike 2022",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 61.0
         },
         {
-          "keyword": "fed rate hikes 2023",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "next fed rate hike",
-      "cluster": [
-        {
-          "keyword": "next fed rate hike",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        }
-      ]
-    },
-    {
-      "pillar": "inapam trámite en línea",
-      "cluster": [
-        {
-          "keyword": "inapam trámite en línea",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "inapam que es",
+          "keyword": "ibuprofen side effects",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1483,7 +1207,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "inapam card mexico",
+          "keyword": "ibuprofen and alcohol",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1492,7 +1216,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "inapam requisitos",
+          "keyword": "ibuprofen 600 mg",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ibuprofen dosage",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1501,7 +1234,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inapam mexico",
+          "keyword": "ibuprofen 800mg",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1510,7 +1243,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inapam card",
+          "keyword": "ibuprofen 800",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1519,7 +1252,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inapam beneficios",
+          "keyword": "ibuprofen recall",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1528,16 +1261,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "inapam tijuana",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "inapam",
+          "keyword": "ibuprofen",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1548,10 +1272,10 @@
       ]
     },
     {
-      "pillar": "tye kartye rangers deal",
+      "pillar": "mcu movies in order",
       "cluster": [
         {
-          "keyword": "tye kartye rangers deal",
+          "keyword": "mcu movies in order",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1560,7 +1284,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "tye kartye rangers",
+          "keyword": "mcu phase 6",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1569,7 +1293,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tye kartye extension",
+          "keyword": "mcu release order",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1578,7 +1302,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tye kartye wife",
+          "keyword": "mcu chronological order",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1587,7 +1311,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tye kartye trade",
+          "keyword": "mcu phase 7",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1596,84 +1320,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tye kartye draft",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tye kartye jersey",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tye kartye db",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tye kartye salary",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "tye kartye",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "iran war news",
-      "cluster": [
-        {
-          "keyword": "iran war news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "iran war update",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "iran news today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "iran news",
+          "keyword": "mcu movies",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1682,7 +1329,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "iran war",
+          "keyword": "mcu timeline",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1691,7 +1338,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "iran us",
+          "keyword": "mcu login",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1700,7 +1347,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "iran international",
+          "keyword": "mcu phases",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1709,16 +1356,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "iran economy",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "iran",
+          "keyword": "mcu",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1729,24 +1367,491 @@
       ]
     },
     {
-      "pillar": "iranian armed forces",
+      "pillar": "letitia wright net worth",
       "cluster": [
         {
-          "keyword": "iranian armed forces",
+          "keyword": "letitia wright net worth",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "letitia wright wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright movies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright brother",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright partner",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright controversy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright cincinnati",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright doomsday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "letitia wright",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
     {
-      "pillar": "indapamide",
+      "pillar": "hotels near me",
       "cluster": [
         {
-          "keyword": "indapamide",
+          "keyword": "hotels near me",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotels texas",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hotels california",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hotels",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "hotel transylvania 3",
+      "cluster": [
+        {
+          "keyword": "hotel transylvania 3",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotel del coronado",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotel transylvania 4",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotel transylvania 2",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotel california lyrics",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hotel transylvania",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "coachella 2027 lineup",
+      "cluster": [
+        {
+          "keyword": "coachella 2027 lineup",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "coachella",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "hawkeye in doomsday",
+      "cluster": [
+        {
+          "keyword": "hawkeye in doomsday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hawkeye football schedule",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "hawkeye actor",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye football",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye marvel",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye daughter",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye cast",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye movie",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye game",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "hawkeye",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "red cross headquarters",
+      "cluster": [
+        {
+          "keyword": "red cross headquarters",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "red lobster",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red one",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red cross",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red robin",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red wings",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red sox",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "red rising",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "coach outlet",
+      "cluster": [
+        {
+          "keyword": "coach outlet",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach bags",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach purse",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach wallet",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach texas",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach california",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach slides",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "coach",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "reddit",
+      "cluster": [
+        {
+          "keyword": "reddit",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "redfin",
+      "cluster": [
+        {
+          "keyword": "redfin",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
