@@ -28,15 +28,6 @@
       "learned_score": 75.4
     },
     {
-      "keyword": "texans vs eagles score prediction",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -119,6 +110,15 @@
     },
     {
       "keyword": "texans vs eagles spread",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "texans vs eagles channel",
       "intent": "informational",
       "demand": 76.0,
       "competition": 50.0,
@@ -469,7 +469,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nicki minaj husband",
+      "keyword": "nicki minaj ethnicity",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -488,15 +488,6 @@
     },
     {
       "keyword": "isabel may boyfriend",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "isabel may movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -524,6 +515,15 @@
     },
     {
       "keyword": "isabel may height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "isabel may movies",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "elsa pataky ethnicity",
+      "keyword": "elsa pataky young",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +577,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "elsa pataky young",
+      "keyword": "elsa pataky ethnicity",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -793,7 +793,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "white screen",
+      "keyword": "white castle",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -802,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "white castle",
+      "keyword": "white screen",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -924,15 +924,6 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "texans vs eagles score prediction",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
           "keyword": "texans vs eagles prediction",
           "intent": "informational",
           "demand": 76.0,
@@ -970,6 +961,15 @@
         },
         {
           "keyword": "texans vs eagles spread",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "texans vs eagles channel",
           "intent": "informational",
           "demand": 76.0,
           "competition": 50.0,
@@ -1092,15 +1092,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "isabel may movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "isabel may instagram",
           "intent": "informational",
           "demand": 58.0,
@@ -1120,6 +1111,15 @@
         },
         {
           "keyword": "isabel may height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "isabel may movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1409,7 +1409,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "elsa pataky ethnicity",
+          "keyword": "elsa pataky young",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1418,7 +1418,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "elsa pataky young",
+          "keyword": "elsa pataky ethnicity",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1645,7 +1645,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nicki minaj husband",
+          "keyword": "nicki minaj ethnicity",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1731,7 +1731,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "white screen",
+          "keyword": "white castle",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1740,7 +1740,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "white castle",
+          "keyword": "white screen",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
