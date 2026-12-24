@@ -127,6 +127,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "nfl game today 12 24 26",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "nfl game today channel and time",
       "intent": "informational",
       "demand": 70.0,
@@ -154,7 +163,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "bridgerton season 5 cast with pictures",
+      "keyword": "bridgerton season 5 town and country",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -208,7 +217,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "nfl game today in london",
+      "keyword": "dunkin bears tote bag 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -218,15 +227,6 @@
     },
     {
       "keyword": "dunkin bears tote participating stores",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "dunkin bears tote bag 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,7 +253,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "dunkin bears tote participating locations",
+      "keyword": "dunkin bears tote drive thru",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -388,6 +388,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "paige spiranac holiday costumes",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "paige spiranac christmas photo",
       "intent": "informational",
       "demand": 64.0,
@@ -397,7 +406,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "paige spiranac net worth",
+      "keyword": "paige spiranac christmas outfits",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +415,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "paige spiranac holiday picture",
+      "keyword": "paige spiranac net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +469,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "bridgerton season 5 release",
+      "keyword": "bridgerton season 5 photos",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -469,7 +478,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "bridgerton season 5 eloise",
+      "keyword": "bridgerton season 5 news",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "paapa essiedu leaving snape",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -488,6 +506,15 @@
     },
     {
       "keyword": "paapa essiedu stepping away",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "paapa essiedu season 2",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -532,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "football today ncaa",
+      "keyword": "football today schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "football today schedule",
+      "keyword": "football today ncaa",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kevin mccallister family",
+      "keyword": "kevin mccallister brother",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,15 +712,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "paige spiranac christmas",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "dunkin bears tote",
       "intent": "informational",
       "demand": 58.0,
@@ -739,25 +757,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "paapa essiedu age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "paapa essiedu hamlet",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "tinubu net worth",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "tinubu drug case",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -803,15 +812,6 @@
     },
     {
       "keyword": "tinubu nigeria",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "tinubu's face",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1071,6 +1071,15 @@
           "learned_score": 70.0
         },
         {
+          "keyword": "nfl game today 12 24 26",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
           "keyword": "nfl game today channel and time",
           "intent": "informational",
           "demand": 70.0,
@@ -1081,15 +1090,6 @@
         },
         {
           "keyword": "nfl game today on tv",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "nfl game today in london",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1166,7 +1166,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "dunkin bears tote participating stores",
+          "keyword": "dunkin bears tote bag 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1175,7 +1175,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "dunkin bears tote bag 2026",
+          "keyword": "dunkin bears tote participating stores",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1202,7 +1202,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "dunkin bears tote participating locations",
+          "keyword": "dunkin bears tote drive thru",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1261,7 +1261,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "bridgerton season 5 cast with pictures",
+          "keyword": "bridgerton season 5 town and country",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1315,7 +1315,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "bridgerton season 5 release",
+          "keyword": "bridgerton season 5 photos",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1324,7 +1324,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "bridgerton season 5 eloise",
+          "keyword": "bridgerton season 5 news",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1365,6 +1365,15 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "paapa essiedu leaving snape",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "paapa essiedu harry potter",
           "intent": "informational",
           "demand": 64.0,
@@ -1375,6 +1384,15 @@
         },
         {
           "keyword": "paapa essiedu stepping away",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "paapa essiedu season 2",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1402,24 +1420,6 @@
         },
         {
           "keyword": "paapa essiedu wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "paapa essiedu age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "paapa essiedu hamlet",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1510,7 +1510,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "football today ncaa",
+          "keyword": "football today schedule",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1519,7 +1519,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "football today schedule",
+          "keyword": "football today ncaa",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1637,7 +1637,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kevin mccallister family",
+          "keyword": "kevin mccallister brother",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1657,8 +1657,17 @@
       ]
     },
     {
-      "pillar": "paige spiranac christmas photo",
+      "pillar": "paige spiranac holiday costumes",
       "cluster": [
+        {
+          "keyword": "paige spiranac holiday costumes",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
         {
           "keyword": "paige spiranac christmas photo",
           "intent": "informational",
@@ -1669,7 +1678,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "paige spiranac net worth",
+          "keyword": "paige spiranac christmas outfits",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1678,7 +1687,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "paige spiranac holiday picture",
+          "keyword": "paige spiranac net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1732,15 +1741,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "paige spiranac christmas",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "paige spiranac",
           "intent": "informational",
           "demand": 52.0,
@@ -1756,6 +1756,15 @@
       "cluster": [
         {
           "keyword": "tinubu net worth",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "tinubu drug case",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1834,20 +1843,6 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "tinubu's face",
-      "cluster": [
-        {
-          "keyword": "tinubu's face",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     }
