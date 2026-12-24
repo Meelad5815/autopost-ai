@@ -46,16 +46,16 @@
       "learned_score": 76.0
     },
     {
-      "keyword": "what is the price of website development",
+      "keyword": "what is the most lottery tickets bought by one person",
       "intent": "informational",
       "demand": 70.0,
-      "competition": 20.0,
-      "ranking_probability": 73.0,
+      "competition": 10.0,
+      "ranking_probability": 76.0,
       "learning_boost": 0.0,
-      "learned_score": 73.0
+      "learned_score": 76.0
     },
     {
-      "keyword": "bridgerton season 5 release date and time",
+      "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -154,7 +154,25 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "bridgerton season 5 cast with pictures",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
       "keyword": "paapa essiedu movies and tv shows",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "500000 scratch off sold before christmas",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -199,7 +217,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "paige spiranac 2026 christmas photo",
+      "keyword": "dunkin bears tote participating stores",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -209,15 +227,6 @@
     },
     {
       "keyword": "dunkin bears tote bag 2026",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "dunkin bears tote participating stores",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -244,7 +253,16 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "dunkin box of joe size",
+      "keyword": "dunkin bears tote participating locations",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "bridgerton season 5 first look",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -281,6 +299,24 @@
     },
     {
       "keyword": "paapa essiedu movies and shows",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "what time are scratchers sold",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "500 000 scratch off winner",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -334,7 +370,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nfl game today time",
+      "keyword": "nfl game today live",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,7 +379,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "nfl game today live",
+      "keyword": "nfl game today time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,15 +460,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "bridgerton season 5 book",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "bridgerton season 5 release",
       "intent": "informational",
       "demand": 64.0,
@@ -460,7 +487,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "paapa essiedu snape reddit",
+      "keyword": "paapa essiedu stepping away",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -505,15 +532,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "football today scores",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "football today ncaa",
       "intent": "informational",
       "demand": 58.0,
@@ -523,7 +541,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "football today streaming",
+      "keyword": "football today schedule",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "football today scores",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kevin mccallister sundae",
+      "keyword": "kevin mccallister wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -595,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kevin mccallister costume",
+      "keyword": "kevin mccallister family",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,6 +685,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "paige spiranac christmas",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "dunkin bears tote",
       "intent": "informational",
       "demand": 58.0,
@@ -694,6 +730,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "paapa essiedu wife",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "paapa essiedu age",
       "intent": "informational",
       "demand": 58.0,
@@ -712,25 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "paapa essiedu wife",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "tinubu net worth",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "tinubu drug case",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -775,6 +802,24 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "tinubu nigeria",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "tinubu's face",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "tinubu age",
       "intent": "informational",
       "demand": 52.0,
@@ -785,15 +830,6 @@
     },
     {
       "keyword": "tinubu news",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "tinubu nigeria",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -959,8 +995,17 @@
       ]
     },
     {
-      "pillar": "what is the price of website development",
+      "pillar": "what is the most lottery tickets bought by one person",
       "cluster": [
+        {
+          "keyword": "what is the most lottery tickets bought by one person",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 10.0,
+          "ranking_probability": 76.0,
+          "learning_boost": 0.0,
+          "learned_score": 76.0
+        },
         {
           "keyword": "what is the price of website development",
           "intent": "informational",
@@ -969,101 +1014,15 @@
           "ranking_probability": 73.0,
           "learning_boost": 0.0,
           "learned_score": 73.0
-        }
-      ]
-    },
-    {
-      "pillar": "bridgerton season 5 release date and time",
-      "cluster": [
-        {
-          "keyword": "bridgerton season 5 release date and time",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 20.0,
-          "ranking_probability": 73.0,
-          "learning_boost": 0.0,
-          "learned_score": 73.0
         },
         {
-          "keyword": "bridgerton season 5 release date netflix",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "bridgerton season 5 release date",
+          "keyword": "what time are scratchers sold",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
-        },
-        {
-          "keyword": "bridgerton season 5 premiere date",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "bridgerton season 5 trailer",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bridgerton season 5 cast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bridgerton season 5 book",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bridgerton season 5 release",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bridgerton season 5 eloise",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "bridgerton season 5",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         }
       ]
     },
@@ -1166,7 +1125,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nfl game today time",
+          "keyword": "nfl game today live",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1175,7 +1134,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nfl game today live",
+          "keyword": "nfl game today time",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1207,7 +1166,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "dunkin bears tote bag 2026",
+          "keyword": "dunkin bears tote participating stores",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1216,7 +1175,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "dunkin bears tote participating stores",
+          "keyword": "dunkin bears tote bag 2026",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1243,7 +1202,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "dunkin box of joe size",
+          "keyword": "dunkin bears tote participating locations",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1290,6 +1249,101 @@
       ]
     },
     {
+      "pillar": "bridgerton season 5 release date netflix",
+      "cluster": [
+        {
+          "keyword": "bridgerton season 5 release date netflix",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "bridgerton season 5 cast with pictures",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
+          "keyword": "bridgerton season 5 first look",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bridgerton season 5 release date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bridgerton season 5 premiere date",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "bridgerton season 5 trailer",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bridgerton season 5 cast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bridgerton season 5 release",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bridgerton season 5 eloise",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "bridgerton season 5",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
       "pillar": "paapa essiedu movies and tv shows",
       "cluster": [
         {
@@ -1320,7 +1374,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "paapa essiedu snape reddit",
+          "keyword": "paapa essiedu stepping away",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1347,6 +1401,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "paapa essiedu wife",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "paapa essiedu age",
           "intent": "informational",
           "demand": 58.0,
@@ -1365,15 +1428,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "paapa essiedu wife",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "paapa essiedu",
           "intent": "informational",
           "demand": 52.0,
@@ -1381,6 +1435,20 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "500000 scratch off sold before christmas",
+      "cluster": [
+        {
+          "keyword": "500000 scratch off sold before christmas",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
         }
       ]
     },
@@ -1442,15 +1510,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "football today scores",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "football today ncaa",
           "intent": "informational",
           "demand": 58.0,
@@ -1460,7 +1519,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "football today streaming",
+          "keyword": "football today schedule",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "football today scores",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1480,17 +1548,117 @@
       ]
     },
     {
-      "pillar": "paige spiranac 2026 christmas photo",
+      "pillar": "500 000 scratch off winner",
       "cluster": [
         {
-          "keyword": "paige spiranac 2026 christmas photo",
+          "keyword": "500 000 scratch off winner",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        }
+      ]
+    },
+    {
+      "pillar": "kevin mccallister home alone",
+      "cluster": [
+        {
+          "keyword": "kevin mccallister home alone",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
+        {
+          "keyword": "kevin mccallister now",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister siblings",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister actor",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister dad",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister mom",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister wife",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister family",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "kevin mccallister",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "paige spiranac christmas photo",
+      "cluster": [
         {
           "keyword": "paige spiranac christmas photo",
           "intent": "informational",
@@ -1564,102 +1732,16 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "paige spiranac christmas",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "paige spiranac",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "kevin mccallister home alone",
-      "cluster": [
-        {
-          "keyword": "kevin mccallister home alone",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kevin mccallister now",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister siblings",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister actor",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister dad",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister mom",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister sundae",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister costume",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kevin mccallister",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1682,13 +1764,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "tinubu drug case",
+          "keyword": "tinubu nigeria",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 45.4
         },
         {
           "keyword": "tinubu age",
@@ -1701,15 +1783,6 @@
         },
         {
           "keyword": "tinubu news",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "tinubu nigeria",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1761,6 +1834,20 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "tinubu's face",
+      "cluster": [
+        {
+          "keyword": "tinubu's face",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     }
