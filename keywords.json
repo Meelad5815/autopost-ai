@@ -46,7 +46,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "jorge ortiz de pinedo sigue vivo",
+      "keyword": "celine dion i will go on",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -55,7 +55,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "jorge ortiz de pinedo esta vivo",
+      "keyword": "jorge ortiz de pinedo sigue vivo",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -82,15 +82,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "san francisco weather 10 days",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "san francisco weather in december",
       "intent": "informational",
       "demand": 70.0,
@@ -109,15 +100,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "san francisco weather 14 day",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "san francisco weather in january",
       "intent": "informational",
       "demand": 70.0,
@@ -127,7 +109,61 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "san francisco weather in february",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "san francisco weather in november",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "san francisco weather 10 day",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "san francisco weather in march",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "nintendo switch 2 zelda edition",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "celine dion o holy night",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "celine dion i love you",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -199,6 +235,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "jorge ortiz de pinedo wife",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "power outage nyc today update",
       "intent": "informational",
       "demand": 70.0,
@@ -208,25 +253,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "power outage nyc november 17",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "power outage nyc right now",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "power outage nyc 90 days",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,7 +280,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "miami heat dancer collapse reddit",
+      "keyword": "miami heat dancer collapse seizure",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -262,7 +289,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "miami heat dancer collapse seizure",
+      "keyword": "miami heat dancer collapse reddit",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -316,24 +343,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "san francisco weather tomorrow",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "san francisco weather celsius",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "emma watson net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -379,15 +388,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "power outage nyc news",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "power outage nyc 1977",
       "intent": "informational",
       "demand": 64.0,
@@ -397,7 +397,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fireworks on christmas eve",
+      "keyword": "power outage nyc airport",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -406,7 +406,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fireworks near me tonight",
+      "keyword": "power outage nyc yesterday",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "power outage nyc 2026",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "fireworks on christmas eve",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -451,6 +469,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "gabriel iglesias new special",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "gabriel iglesias girlfriend 2026",
       "intent": "informational",
       "demand": 64.0,
@@ -461,15 +488,6 @@
     },
     {
       "keyword": "gabriel iglesias new girlfriend",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "gabriel iglesias new special",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,15 +541,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "emma watson boyfriend",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "emma watson 2026",
       "intent": "informational",
       "demand": 58.0,
@@ -542,6 +551,15 @@
     },
     {
       "keyword": "emma watson now",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "emma watson boyfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -613,24 +631,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "celine dion concert",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "celine dion paris",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "celine dion husband",
       "intent": "informational",
       "demand": 58.0,
@@ -650,6 +650,15 @@
     },
     {
       "keyword": "power outage nyc",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "fireworks fort collins",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,6 +703,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "gabriel iglesias wife",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "gabriel iglesias girlfriend",
       "intent": "informational",
       "demand": 58.0,
@@ -704,15 +722,6 @@
     },
     {
       "keyword": "gabriel iglesias son",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "gabriel iglesias wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -856,15 +865,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "nintendo ds",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "celine dion",
       "intent": "informational",
       "demand": 52.0,
@@ -874,7 +874,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "fireworks ai",
+      "keyword": "fireworks cheyenne",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -883,7 +883,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "fireworks houston",
+      "keyword": "fireworks ai",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -960,25 +960,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "power outage nyc november 17",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "power outage nyc right now",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "power outage nyc 90 days",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -996,7 +978,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "power outage nyc news",
+          "keyword": "power outage nyc 1977",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1005,7 +987,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "power outage nyc 1977",
+          "keyword": "power outage nyc airport",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "power outage nyc yesterday",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "power outage nyc 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1071,10 +1071,10 @@
       ]
     },
     {
-      "pillar": "jorge ortiz de pinedo sigue vivo",
+      "pillar": "celine dion i will go on",
       "cluster": [
         {
-          "keyword": "jorge ortiz de pinedo sigue vivo",
+          "keyword": "celine dion i will go on",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1083,7 +1083,93 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "jorge ortiz de pinedo esta vivo",
+          "keyword": "celine dion o holy night",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "celine dion i love you",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "celine dion christmas songs",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "celine dion songs",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "celine dion disease",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "celine dion tour",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "celine dion husband",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "celine dion age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "celine dion",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "jorge ortiz de pinedo sigue vivo",
+      "cluster": [
+        {
+          "keyword": "jorge ortiz de pinedo sigue vivo",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1155,6 +1241,15 @@
           "learned_score": 67.0
         },
         {
+          "keyword": "jorge ortiz de pinedo wife",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
           "keyword": "jorge ortiz de pinedo",
           "intent": "informational",
           "demand": 64.0,
@@ -1196,7 +1291,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "miami heat dancer collapse reddit",
+          "keyword": "miami heat dancer collapse seizure",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1205,7 +1300,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "miami heat dancer collapse seizure",
+          "keyword": "miami heat dancer collapse reddit",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1252,17 +1347,8 @@
       ]
     },
     {
-      "pillar": "san francisco weather 10 days",
+      "pillar": "san francisco weather in december",
       "cluster": [
-        {
-          "keyword": "san francisco weather 10 days",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
         {
           "keyword": "san francisco weather in december",
           "intent": "informational",
@@ -1282,7 +1368,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "san francisco weather 14 day",
+          "keyword": "san francisco weather in january",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1291,7 +1377,34 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "san francisco weather in january",
+          "keyword": "san francisco weather in february",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "san francisco weather in november",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "san francisco weather 10 day",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "san francisco weather in march",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1318,24 +1431,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "san francisco weather tomorrow",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "san francisco weather celsius",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "san francisco weather",
           "intent": "informational",
           "demand": 58.0,
@@ -1347,10 +1442,10 @@
       ]
     },
     {
-      "pillar": "celine dion o holy night",
+      "pillar": "nintendo switch 2 zelda edition",
       "cluster": [
         {
-          "keyword": "celine dion o holy night",
+          "keyword": "nintendo switch 2 zelda edition",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1359,7 +1454,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "celine dion christmas songs",
+          "keyword": "nintendo switch 2 games",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1368,7 +1463,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "celine dion songs",
+          "keyword": "nintendo switch 2",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1377,7 +1472,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "celine dion disease",
+          "keyword": "nintendo switch games",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1386,7 +1481,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "celine dion tour",
+          "keyword": "nintendo switch lite",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1395,49 +1490,49 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "celine dion concert",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "celine dion paris",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "celine dion husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "celine dion age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "celine dion",
+          "keyword": "nintendo switch",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        },
+        {
+          "keyword": "nintendo eshop",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "nintendo account",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "nintendo store",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "nintendo",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
         }
       ]
     },
@@ -1452,6 +1547,15 @@
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
+        },
+        {
+          "keyword": "gabriel iglesias new special",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "gabriel iglesias girlfriend 2026",
@@ -1472,13 +1576,13 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "gabriel iglesias new special",
+          "keyword": "gabriel iglesias wife",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
         {
           "keyword": "gabriel iglesias girlfriend",
@@ -1491,15 +1595,6 @@
         },
         {
           "keyword": "gabriel iglesias son",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "gabriel iglesias wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1680,15 +1775,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "emma watson boyfriend",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "emma watson 2026",
           "intent": "informational",
           "demand": 58.0,
@@ -1699,6 +1785,15 @@
         },
         {
           "keyword": "emma watson now",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emma watson boyfriend",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1727,114 +1822,10 @@
       ]
     },
     {
-      "pillar": "nintendo switch 2 games",
-      "cluster": [
-        {
-          "keyword": "nintendo switch 2 games",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "nintendo switch 2",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nintendo switch games",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nintendo switch lite",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nintendo switch",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "nintendo eshop",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "nintendo account",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "nintendo store",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "nintendo ds",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "nintendo",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
       "pillar": "fireworks on christmas eve",
       "cluster": [
         {
           "keyword": "fireworks on christmas eve",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "fireworks near me tonight",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1850,6 +1841,15 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
+        },
+        {
+          "keyword": "fireworks fort collins",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
         },
         {
           "keyword": "fireworks near me",
@@ -1888,7 +1888,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "fireworks ai",
+          "keyword": "fireworks cheyenne",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1897,7 +1897,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "fireworks houston",
+          "keyword": "fireworks ai",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
