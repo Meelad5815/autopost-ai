@@ -1,15 +1,6 @@
 {
   "keywords": [
     {
-      "keyword": "toronto blue jays top prospects",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
       "keyword": "what is the price of website development",
       "intent": "informational",
       "demand": 70.0,
@@ -172,6 +163,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "kelly ripa and mark consuelos",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "kelly ripa daughter in law",
       "intent": "informational",
       "demand": 70.0,
@@ -199,25 +199,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "robert irwin net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "robert irwin underwear ad",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "robert irwin christmas parade",
+      "keyword": "robert irwin disney parade",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -289,24 +271,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "toronto blue jays hats",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "toronto blue jays news",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "toronto blue jays stadium",
       "intent": "informational",
       "demand": 64.0,
@@ -325,7 +289,34 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "toronto blue jays hat",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "toronto blue jays logo",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "toronto blue jays standings",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "toronto blue jays game",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -362,15 +353,6 @@
     },
     {
       "keyword": "kelly ripa net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "kelly ripa son wedding",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,15 +406,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "robert irwin girlfriend",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "robert irwin age",
       "intent": "informational",
       "demand": 58.0,
@@ -442,16 +415,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "robert irwin height",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "robert irwin dwts",
+      "keyword": "robert irwin girlfriend",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +433,34 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "reese witherspoon height",
+      "keyword": "robert irwin wife",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "robert irwin height",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "robert irwin married",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "robert irwin partner",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -479,6 +470,15 @@
     },
     {
       "keyword": "reese witherspoon movies",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "reese witherspoon height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,15 +577,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mookie betts contract",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "mookie betts stats",
       "intent": "informational",
       "demand": 58.0,
@@ -595,7 +586,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mookie betts age",
+      "keyword": "mookie betts contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,7 +595,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "mookie betts wife",
+      "keyword": "mookie betts age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -632,6 +623,15 @@
     },
     {
       "keyword": "mookie betts bowling",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "mookie betts wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "iphone 15 colors",
+      "keyword": "iphone 15 pink",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -766,6 +766,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "nyc flooding yesterday",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "nyc flooding subway",
       "intent": "informational",
       "demand": 58.0,
@@ -776,15 +785,6 @@
     },
     {
       "keyword": "nyc flooding 2026",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "nyc flooding images",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -838,7 +838,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "vladimir putin daughter",
+      "keyword": "vladimir putin children",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -847,7 +847,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "vladimir putin children",
+      "keyword": "vladimir putin daughter",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -938,101 +938,6 @@
     }
   ],
   "clusters": [
-    {
-      "pillar": "toronto blue jays top prospects",
-      "cluster": [
-        {
-          "keyword": "toronto blue jays top prospects",
-          "intent": "informational",
-          "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
-          "learning_boost": 0.0,
-          "learned_score": 75.4
-        },
-        {
-          "keyword": "toronto blue jays 2027 schedule",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "toronto blue jays players",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays schedule",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays hats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays news",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays stadium",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays roster",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays logo",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "toronto blue jays",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
     {
       "pillar": "what is the price of website development",
       "cluster": [
@@ -1187,7 +1092,7 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "robert irwin net worth",
+          "keyword": "robert irwin disney parade",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1196,22 +1101,13 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "robert irwin underwear ad",
+          "keyword": "robert irwin age",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "robert irwin christmas parade",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
         {
           "keyword": "robert irwin girlfriend",
@@ -1223,7 +1119,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert irwin age",
+          "keyword": "robert irwin dad",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "robert irwin wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1241,7 +1146,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert irwin dwts",
+          "keyword": "robert irwin married",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1250,7 +1155,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "robert irwin dad",
+          "keyword": "robert irwin partner",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1309,7 +1214,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "reese witherspoon height",
+          "keyword": "reese witherspoon movies",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1318,7 +1223,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "reese witherspoon movies",
+          "keyword": "reese witherspoon height",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1460,6 +1365,101 @@
       ]
     },
     {
+      "pillar": "toronto blue jays 2027 schedule",
+      "cluster": [
+        {
+          "keyword": "toronto blue jays 2027 schedule",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "toronto blue jays players",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays schedule",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays stadium",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays roster",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays hat",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays logo",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays standings",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays game",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "toronto blue jays",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
       "pillar": "iphone 15 pro max case",
       "cluster": [
         {
@@ -1535,7 +1535,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "iphone 15 colors",
+          "keyword": "iphone 15 pink",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1555,8 +1555,17 @@
       ]
     },
     {
-      "pillar": "kelly ripa daughter in law",
+      "pillar": "kelly ripa and mark consuelos",
       "cluster": [
+        {
+          "keyword": "kelly ripa and mark consuelos",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
         {
           "keyword": "kelly ripa daughter in law",
           "intent": "informational",
@@ -1568,15 +1577,6 @@
         },
         {
           "keyword": "kelly ripa net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kelly ripa son wedding",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1707,6 +1707,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "nyc flooding yesterday",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "nyc flooding subway",
           "intent": "informational",
           "demand": 58.0,
@@ -1717,15 +1726,6 @@
         },
         {
           "keyword": "nyc flooding 2026",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nyc flooding images",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1757,15 +1757,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "mookie betts contract",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "mookie betts stats",
           "intent": "informational",
           "demand": 58.0,
@@ -1775,7 +1766,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mookie betts age",
+          "keyword": "mookie betts contract",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1784,7 +1775,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mookie betts wife",
+          "keyword": "mookie betts age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1812,6 +1803,15 @@
         },
         {
           "keyword": "mookie betts bowling",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mookie betts wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1897,7 +1897,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "vladimir putin daughter",
+          "keyword": "vladimir putin children",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1906,7 +1906,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "vladimir putin children",
+          "keyword": "vladimir putin daughter",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
