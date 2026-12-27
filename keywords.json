@@ -145,15 +145,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "taraji p henson tyler perry movies",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "equifax 100 million credit score settlement",
       "intent": "informational",
       "demand": 70.0,
@@ -370,6 +361,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "taraji p henson netflix",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "taraji p henson husband",
       "intent": "informational",
       "demand": 64.0,
@@ -388,7 +388,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "taraji p henson netflix",
+      "keyword": "taraji p henson son",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -407,15 +407,6 @@
     },
     {
       "keyword": "does maldives celebrate christmas",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "malik washington maryland stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -586,6 +577,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "malik washington qb",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "malik washington fantasy",
       "intent": "informational",
       "demand": 58.0,
@@ -595,7 +595,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "malik washington qb",
+      "keyword": "malik washington 247",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "malik washington umd",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -614,15 +623,6 @@
     },
     {
       "keyword": "malik washington dolphins",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "malik washington 247",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -730,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jalen coker jersey",
+      "keyword": "jalen coker playing",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -1116,15 +1116,6 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "taraji p henson tyler perry movies",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
           "keyword": "taraji p henson new movie",
           "intent": "informational",
           "demand": 70.0,
@@ -1161,6 +1152,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "taraji p henson netflix",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "taraji p henson husband",
           "intent": "informational",
           "demand": 64.0,
@@ -1179,7 +1179,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "taraji p henson netflix",
+          "keyword": "taraji p henson son",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1443,15 +1443,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "malik washington maryland stats",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "malik washington maryland",
           "intent": "informational",
           "demand": 58.0,
@@ -1470,6 +1461,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "malik washington qb",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "malik washington fantasy",
           "intent": "informational",
           "demand": 58.0,
@@ -1479,7 +1479,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "malik washington qb",
+          "keyword": "malik washington 247",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "malik washington umd",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1498,15 +1507,6 @@
         },
         {
           "keyword": "malik washington dolphins",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "malik washington 247",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1601,7 +1601,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jalen coker jersey",
+          "keyword": "jalen coker playing",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
