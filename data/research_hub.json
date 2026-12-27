@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:50:31.293774+00:00",
+  "generated_at": "2026-12-27T13:24:36.537343+00:00",
   "queries": [
     "wordpress website development tools",
     "web development automation tools",
@@ -146,11 +146,11 @@
       "source": "github",
       "name": "PKHarsimran/website-downloader",
       "description": "Website-downloader is a powerful and versatile Python script designed to download entire websites along with all their assets. This tool allows you to create a local copy of a website, including HTML pages, images, CSS, JavaScript files, and other resources. It is ideal for web archiving, offline browsing, and web development.",
-      "stars": 256,
+      "stars": 255,
       "language": "Python",
       "license": "MIT",
       "url": "https://github.com/PKHarsimran/website-downloader",
-      "updated_at": "2026-12-27T03:44:12Z",
+      "updated_at": "2026-12-27T13:06:14Z",
       "query": "web development automation tools"
     },
     {
@@ -234,11 +234,11 @@
       "source": "github",
       "name": "ericosiu/ai-marketing-skills",
       "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
-      "stars": 4013,
+      "stars": 4020,
       "language": "Python",
       "license": "MIT",
       "url": "https://github.com/ericosiu/ai-marketing-skills",
-      "updated_at": "2026-12-27T05:45:53Z",
+      "updated_at": "2026-12-27T13:16:36Z",
       "query": "SEO automation open source"
     },
     {
@@ -267,11 +267,11 @@
       "source": "github",
       "name": "KylonAI/self-driving-seo",
       "description": "An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex.",
-      "stars": 103,
+      "stars": 104,
       "language": "TypeScript",
       "license": "MIT",
       "url": "https://github.com/KylonAI/self-driving-seo",
-      "updated_at": "2026-12-24T16:02:39Z",
+      "updated_at": "2026-12-27T11:58:46Z",
       "query": "SEO automation open source"
     },
     {
@@ -344,11 +344,11 @@
       "source": "github",
       "name": "enescingoz/awesome-n8n-templates",
       "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
-      "stars": 26981,
+      "stars": 26988,
       "language": null,
       "license": "NOASSERTION",
       "url": "https://github.com/enescingoz/awesome-n8n-templates",
-      "updated_at": "2026-12-27T03:58:30Z",
+      "updated_at": "2026-12-27T12:13:47Z",
       "query": "social media automation open source"
     },
     {
@@ -388,11 +388,11 @@
       "source": "github",
       "name": "Socheli/socheli",
       "description": "The open-source, self-hosted social media manager. One idea in → a premium faceless video, end to end — researched, scripted, QA-gated, rendered, and published. Runs on your own devices.",
-      "stars": 8,
+      "stars": 9,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "url": "https://github.com/Socheli/socheli",
-      "updated_at": "2026-10-29T18:35:47Z",
+      "updated_at": "2026-12-27T05:52:45Z",
       "query": "social media automation open source"
     },
     {
@@ -454,88 +454,88 @@
       "source": "github",
       "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-      "stars": 145287,
+      "stars": 145285,
       "language": null,
       "license": "GPL-3.0",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "updated_at": "2026-12-27T05:07:22Z",
+      "updated_at": "2026-12-27T13:13:09Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 90867,
+      "stars": 90949,
       "language": "JavaScript",
       "license": "MIT",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "updated_at": "2026-12-27T05:45:24Z",
+      "updated_at": "2026-12-27T13:21:17Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "aaif-goose/goose",
       "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-      "stars": 58266,
+      "stars": 58271,
       "language": "Rust",
       "license": "Apache-2.0",
       "url": "https://github.com/aaif-goose/goose",
-      "updated_at": "2026-12-27T04:39:24Z",
+      "updated_at": "2026-12-27T12:47:58Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48636,
+      "stars": 48647,
       "language": "TypeScript",
       "license": "MIT",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "updated_at": "2026-12-27T05:32:11Z",
+      "updated_at": "2026-12-27T13:05:32Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "ToolJet/ToolJet",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-      "stars": 41422,
+      "stars": 41424,
       "language": "HTML",
       "license": "AGPL-3.0",
       "url": "https://github.com/ToolJet/ToolJet",
-      "updated_at": "2026-12-27T03:01:23Z",
+      "updated_at": "2026-12-27T11:00:52Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "continuedev/continue",
       "description": "open-source coding agent",
-      "stars": 36741,
+      "stars": 36743,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/continuedev/continue",
-      "updated_at": "2026-12-27T03:02:06Z",
+      "updated_at": "2026-12-27T10:14:58Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "iOfficeAI/AionUi",
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-      "stars": 35040,
+      "stars": 35043,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/iOfficeAI/AionUi",
-      "updated_at": "2026-12-27T05:03:35Z",
+      "updated_at": "2026-12-27T12:30:00Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "QwenLM/qwen-code",
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "stars": 31606,
+      "stars": 31607,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/QwenLM/qwen-code",
-      "updated_at": "2026-12-27T05:33:10Z",
+      "updated_at": "2026-12-27T12:32:55Z",
       "query": "AI coding agents open source"
     },
     {
@@ -553,11 +553,11 @@
       "source": "github",
       "name": "manaflow-ai/cmux",
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
-      "stars": 29333,
+      "stars": 29337,
       "language": "Swift",
       "license": "NOASSERTION",
       "url": "https://github.com/manaflow-ai/cmux",
-      "updated_at": "2026-12-27T04:50:43Z",
+      "updated_at": "2026-12-27T13:14:07Z",
       "query": "AI coding agents open source"
     },
     {
@@ -568,7 +568,7 @@
       "language": "PHP",
       "license": "GPL-3.0",
       "url": "https://github.com/matomo-org/matomo",
-      "updated_at": "2026-12-27T03:02:12Z",
+      "updated_at": "2026-12-27T13:14:02Z",
       "query": "website analytics open source"
     },
     {
@@ -669,6 +669,83 @@
       "url": "https://github.com/chikitang/A",
       "updated_at": "2026-12-11T01:01:32Z",
       "query": "website analytics open source"
+    },
+    {
+      "source": "github",
+      "name": "ramiznazar/skillverse-institute-portal",
+      "description": "Website and management portal for SkillVerse — an IT training institute in Faisalabad, Pakistan offering short courses in web development, digital marketing, and freelancing.",
+      "stars": 0,
+      "language": "Blade",
+      "license": null,
+      "url": "https://github.com/ramiznazar/skillverse-institute-portal",
+      "updated_at": "2026-07-26T07:20:37Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "muhammadsohaily525-cmyk/Muhammad-sohail",
+      "description": "iption (Urdu + English mix)  Name: Muhammad Sohail ID: 617058   Web Development Learner  HTML | CSS | Basic Web Projects  Learning step by step & building simple business websites Pakistan   Passionate about technology, freelancing & online skills  Always learning, improving & growing",
+      "stars": 0,
+      "language": "HTML",
+      "license": "GPL-3.0",
+      "url": "https://github.com/muhammadsohaily525-cmyk/Muhammad-sohail",
+      "updated_at": "2026-02-09T09:37:46Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "mhnrareeb-art/mhnrareeb-art",
+      "description": "Mahnoor Nadeem — Tech Professional | AI Automation, Chatbots, Full-Stack Web Development (React, Next.js, Node.js), Shopify & WordPress, Short-Form Video Editing | Freelancer from Pakistan",
+      "stars": 0,
+      "language": null,
+      "license": null,
+      "url": "https://github.com/mhnrareeb-art/mhnrareeb-art",
+      "updated_at": "2026-12-08T14:44:22Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "smartearningsacademy/smart",
+      "description": "Smart Earnings Academy offers practical, affordable online earning courses in Pakistan—covering freelancing, forex & commodity trading, web development, digital marketing, e-commerce, and more. Flexible schedules, experienced instructors, free trial classes, and real skills to boost your income.",
+      "stars": 0,
+      "language": null,
+      "license": null,
+      "url": "https://github.com/smartearningsacademy/smart",
+      "updated_at": "2026-03-05T10:21:23Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "zubairahmadbaira4688-create/https-zubairahmadllc.page.gd-",
+      "description": "The BanoQabil Free IT Web Development Course empowers Pakistan’s youth with practical, job-ready skills at no cost. Covering frontend, backend, and full-stack development, the program focuses on hands-on projects, expert mentorship, and real-world learning to prepare students for jobs, freelancing, and digital careers.",
+      "stars": 0,
+      "language": null,
+      "license": null,
+      "url": "https://github.com/zubairahmadbaira4688-create/https-zubairahmadllc.page.gd-",
+      "updated_at": "2025-12-30T07:07:06Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "stratofit5-netizen/Muhammad-Shakeel-SEO-Specialist",
+      "description": "Started as a freelancer working with international clients across 8 countries. Now bringing that same level of SEO and web development to local businesses across Pakistan — from Karachi to Peshawar — at a rate that actually makes sense for local budgets. Direct engagement only. No agency in between.",
+      "stars": 0,
+      "language": null,
+      "license": null,
+      "url": "https://github.com/stratofit5-netizen/Muhammad-Shakeel-SEO-Specialist",
+      "updated_at": "2026-06-09T20:07:27Z",
+      "query": "Pakistan freelancing web development"
+    },
+    {
+      "source": "github",
+      "name": "Mbilal213/Diploma-in-IT-",
+      "description": "DIT (Diploma in IT) 6 Months and & 1 Year Program Certification by SDC Punjab Lahore (www.sdclahore.gov.pk) Student Offer 2020 - Flat 60% Discount - Limited Time Offer  For Online Registration Visit:- https://pcilearning.com/enroll-now/  DIT Course Content: - Fundamental of Computer - English Typing - MS Office - Urdu Typing - Inpage - Spoken English - Graphic Designing - Web Development - SEO & SMO - Freelancing  Professional Career Institute (PCI Learning) Affiliated From: Skill Development Council Lahore (SDC) Ministry of Federal Education Govt. of Pakistan  Contact: 0307 11 11 979 Whatsapp: 0335 887 44 80 Website: www.pcilearning.com",
+      "stars": 0,
+      "language": null,
+      "license": null,
+      "url": "https://github.com/Mbilal213/Diploma-in-IT-",
+      "updated_at": "2020-03-28T12:12:54Z",
+      "query": "Pakistan freelancing web development"
     }
   ],
   "notes": [
