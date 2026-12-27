@@ -10,7 +10,7 @@
       "learned_score": 84.4
     },
     {
-      "keyword": "al-nassr vs al wasl f.c. standings",
+      "keyword": "al-nassr vs al wasl f.c. lineups",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -19,7 +19,7 @@
       "learned_score": 78.4
     },
     {
-      "keyword": "al-nassr vs al wasl f.c. lineups",
+      "keyword": "al-nassr vs al wasl f.c. standings",
       "intent": "informational",
       "demand": 82.0,
       "competition": 30.0,
@@ -64,6 +64,15 @@
       "learned_score": 78.4
     },
     {
+      "keyword": "al-nassr vs al wasl f.c. timeline",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
       "keyword": "how much does a credit card settlement affect your credit score",
       "intent": "informational",
       "demand": 70.0,
@@ -74,15 +83,6 @@
     },
     {
       "keyword": "al-nassr vs al wasl f.c",
-      "intent": "informational",
-      "demand": 82.0,
-      "competition": 40.0,
-      "ranking_probability": 75.4,
-      "learning_boost": 0.0,
-      "learned_score": 75.4
-    },
-    {
-      "keyword": "al-nassr vs al wasl time",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -137,6 +137,15 @@
     },
     {
       "keyword": "taraji p henson movies on netflix",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "taraji p henson tyler perry movies",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -235,7 +244,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "taraji p henson bakery movie",
+      "keyword": "100 million credit score settlement",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -253,15 +262,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "malik washington or rome odunze",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "ted turner cause of death",
       "intent": "informational",
       "demand": 70.0,
@@ -271,7 +271,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "ted turner new mexico ranch",
+      "keyword": "ted turner ranch new mexico",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -343,15 +343,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "rhamondre stevenson playing this week",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "william shatner net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -361,25 +352,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "william shatner metal band",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "taraji p henson movies",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "taraji p henson netflix",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -407,6 +380,15 @@
     },
     {
       "keyword": "taraji p henson age",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "taraji p henson netflix",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -460,7 +442,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jalen coker injury update",
+      "keyword": "jalen coker week 16",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,13 +469,13 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "william shatner band",
+      "keyword": "rhamondre stevenson questionable patriots",
       "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
       "learning_boost": 0.0,
-      "learned_score": 52.6
+      "learned_score": 59.8
     },
     {
       "keyword": "william shatner age",
@@ -505,7 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "william shatner wife",
+      "keyword": "william shatner children",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "william shatner children",
+      "keyword": "william shatner wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -533,6 +515,24 @@
     },
     {
       "keyword": "william shatner 2026",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "william shatner band",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "william shatner wikipedia",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ted turner ranch",
+      "keyword": "malik washington 247",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,7 +649,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ted turner land",
+      "keyword": "ted turner death",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -658,7 +658,16 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ted turner death",
+      "keyword": "ted turner ranch",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "ted turner restaurant",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -721,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "jalen coker news",
+      "keyword": "jalen coker jersey",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,7 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "rhamondre stevenson fantasy",
+      "keyword": "rhamondre stevenson news",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -757,7 +766,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "rhamondre stevenson news",
+      "keyword": "rhamondre stevenson fantasy",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -843,7 +852,7 @@
           "learned_score": 84.4
         },
         {
-          "keyword": "al-nassr vs al wasl f.c. standings",
+          "keyword": "al-nassr vs al wasl f.c. lineups",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -852,7 +861,7 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "al-nassr vs al wasl f.c. lineups",
+          "keyword": "al-nassr vs al wasl f.c. standings",
           "intent": "informational",
           "demand": 82.0,
           "competition": 30.0,
@@ -897,16 +906,16 @@
           "learned_score": 78.4
         },
         {
-          "keyword": "al-nassr vs al wasl f.c",
+          "keyword": "al-nassr vs al wasl f.c. timeline",
           "intent": "informational",
           "demand": 82.0,
-          "competition": 40.0,
-          "ranking_probability": 75.4,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
           "learning_boost": 0.0,
-          "learned_score": 75.4
+          "learned_score": 78.4
         },
         {
-          "keyword": "al-nassr vs al wasl time",
+          "keyword": "al-nassr vs al wasl f.c",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -1021,24 +1030,6 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "william shatner metal band",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "william shatner band",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "william shatner age",
           "intent": "informational",
           "demand": 58.0,
@@ -1048,7 +1039,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "william shatner wife",
+          "keyword": "william shatner children",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1057,7 +1048,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "william shatner children",
+          "keyword": "william shatner wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1076,6 +1067,24 @@
         },
         {
           "keyword": "william shatner 2026",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "william shatner band",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "william shatner wikipedia",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1107,6 +1116,15 @@
           "learned_score": 70.0
         },
         {
+          "keyword": "taraji p henson tyler perry movies",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
+          "learning_boost": 0.0,
+          "learned_score": 70.0
+        },
+        {
           "keyword": "taraji p henson new movie",
           "intent": "informational",
           "demand": 70.0,
@@ -1125,25 +1143,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "taraji p henson bakery movie",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "taraji p henson movies",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "taraji p henson netflix",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1171,6 +1171,15 @@
         },
         {
           "keyword": "taraji p henson age",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "taraji p henson netflix",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1239,7 +1248,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "ted turner new mexico ranch",
+          "keyword": "ted turner ranch new mexico",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1255,15 +1264,6 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
-        },
-        {
-          "keyword": "ted turner ranch",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         },
         {
           "keyword": "ted turner wife",
@@ -1284,7 +1284,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ted turner land",
+          "keyword": "ted turner death",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1293,7 +1293,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ted turner death",
+          "keyword": "ted turner ranch",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ted turner restaurant",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1408,19 +1417,24 @@
       ]
     },
     {
-      "pillar": "malik washington or caleb douglas",
+      "pillar": "100 million credit score settlement",
       "cluster": [
         {
-          "keyword": "malik washington or caleb douglas",
+          "keyword": "100 million credit score settlement",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "malik washington or caleb douglas",
+      "cluster": [
         {
-          "keyword": "malik washington or rome odunze",
+          "keyword": "malik washington or caleb douglas",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1492,6 +1506,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "malik washington 247",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "malik washington",
           "intent": "informational",
           "demand": 52.0,
@@ -1515,7 +1538,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "jalen coker injury update",
+          "keyword": "jalen coker week 16",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1578,7 +1601,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "jalen coker news",
+          "keyword": "jalen coker jersey",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1588,101 +1611,6 @@
         },
         {
           "keyword": "jalen coker",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "rhamondre stevenson playing this week",
-      "cluster": [
-        {
-          "keyword": "rhamondre stevenson playing this week",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "rhamondre stevenson injury update",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "rhamondre stevenson playing today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "rhamondre stevenson injury",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson stats",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson fantasy",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson status",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson contract",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "rhamondre stevenson",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1735,6 +1663,101 @@
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "rhamondre stevenson injury update",
+      "cluster": [
+        {
+          "keyword": "rhamondre stevenson injury update",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "rhamondre stevenson playing today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "rhamondre stevenson questionable patriots",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "rhamondre stevenson injury",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson fantasy",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson status",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "rhamondre stevenson",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     }
