@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:53:32.902014+00:00",
+  "generated_at": "2026-12-27T23:57:30.439370+00:00",
   "queries": [
     "wordpress website development tools",
     "web development automation tools",
@@ -234,11 +234,11 @@
       "source": "github",
       "name": "ericosiu/ai-marketing-skills",
       "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
-      "stars": 4027,
+      "stars": 4028,
       "language": "Python",
       "license": "MIT",
       "url": "https://github.com/ericosiu/ai-marketing-skills",
-      "updated_at": "2026-12-27T16:58:29Z",
+      "updated_at": "2026-12-27T19:03:26Z",
       "query": "SEO automation open source"
     },
     {
@@ -333,22 +333,22 @@
       "source": "github",
       "name": "MoneyPrintLabs/stallkit",
       "description": "Open-source Etsy seller automation CLI: bulk listings from CSV, order and tracking sync, SEO analysis, and designs-to-drafts via the official Etsy Open API v3. Runs locally with your own API app.",
-      "stars": 30,
+      "stars": 31,
       "language": "Python",
       "license": "MIT",
       "url": "https://github.com/MoneyPrintLabs/stallkit",
-      "updated_at": "2026-12-23T06:24:53Z",
+      "updated_at": "2026-12-27T20:49:01Z",
       "query": "SEO automation open source"
     },
     {
       "source": "github",
       "name": "enescingoz/awesome-n8n-templates",
       "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
-      "stars": 26989,
+      "stars": 26992,
       "language": null,
       "license": "NOASSERTION",
       "url": "https://github.com/enescingoz/awesome-n8n-templates",
-      "updated_at": "2026-12-27T15:15:28Z",
+      "updated_at": "2026-12-27T21:49:18Z",
       "query": "social media automation open source"
     },
     {
@@ -359,7 +359,7 @@
       "language": null,
       "license": null,
       "url": "https://github.com/itbrowser-net/undetectable-fingerprint-browser",
-      "updated_at": "2026-12-22T18:00:22Z",
+      "updated_at": "2026-12-27T21:53:57Z",
       "query": "social media automation open source"
     },
     {
@@ -458,73 +458,73 @@
       "language": null,
       "license": "GPL-3.0",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "updated_at": "2026-12-27T17:50:38Z",
+      "updated_at": "2026-12-27T23:22:28Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 90993,
+      "stars": 91020,
       "language": "JavaScript",
       "license": "MIT",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "updated_at": "2026-12-27T18:41:05Z",
+      "updated_at": "2026-12-27T23:50:41Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "aaif-goose/goose",
       "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-      "stars": 58277,
+      "stars": 58283,
       "language": "Rust",
       "license": "Apache-2.0",
       "url": "https://github.com/aaif-goose/goose",
-      "updated_at": "2026-12-27T17:32:57Z",
+      "updated_at": "2026-12-27T22:52:17Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48653,
+      "stars": 48657,
       "language": "TypeScript",
       "license": "MIT",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "updated_at": "2026-12-27T18:03:54Z",
+      "updated_at": "2026-12-27T21:33:36Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "ToolJet/ToolJet",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-      "stars": 41425,
+      "stars": 41426,
       "language": "HTML",
       "license": "AGPL-3.0",
       "url": "https://github.com/ToolJet/ToolJet",
-      "updated_at": "2026-12-27T16:33:10Z",
+      "updated_at": "2026-12-27T20:33:24Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "continuedev/continue",
       "description": "open-source coding agent",
-      "stars": 36742,
+      "stars": 36746,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/continuedev/continue",
-      "updated_at": "2026-12-27T17:37:45Z",
+      "updated_at": "2026-12-27T23:53:44Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "iOfficeAI/AionUi",
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-      "stars": 35045,
+      "stars": 35049,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/iOfficeAI/AionUi",
-      "updated_at": "2026-12-27T18:53:03Z",
+      "updated_at": "2026-12-27T23:09:17Z",
       "query": "AI coding agents open source"
     },
     {
@@ -535,29 +535,29 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "url": "https://github.com/QwenLM/qwen-code",
-      "updated_at": "2026-12-27T17:49:26Z",
+      "updated_at": "2026-12-27T22:05:15Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "nanocoai/nanoclaw",
       "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
-      "stars": 31351,
+      "stars": 31354,
       "language": "TypeScript",
       "license": "MIT",
       "url": "https://github.com/nanocoai/nanoclaw",
-      "updated_at": "2026-12-27T17:54:17Z",
+      "updated_at": "2026-12-27T22:55:58Z",
       "query": "AI coding agents open source"
     },
     {
       "source": "github",
       "name": "manaflow-ai/cmux",
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
-      "stars": 29336,
+      "stars": 29333,
       "language": "Swift",
       "license": "NOASSERTION",
       "url": "https://github.com/manaflow-ai/cmux",
-      "updated_at": "2026-12-27T18:00:30Z",
+      "updated_at": "2026-12-27T23:25:06Z",
       "query": "AI coding agents open source"
     },
     {
