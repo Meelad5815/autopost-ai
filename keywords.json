@@ -37,15 +37,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "jay clayton director of national intelligence",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "schd stock price today per share",
       "intent": "informational",
       "demand": 70.0,
@@ -145,6 +136,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "chicago cubs world series",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "jay clayton net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -190,15 +190,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "vgt stock price today",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "aldi hours jan 1",
       "intent": "informational",
       "demand": 64.0,
@@ -235,24 +226,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "schd stock dividend yield",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "nasdaq index stock price",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "chicago cubs schedule",
       "intent": "informational",
       "demand": 58.0,
@@ -271,25 +244,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs score",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "chicago cubs news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "chicago cubs game",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -307,6 +262,24 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "chicago cubs score",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "chicago cubs game",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "chicago cubs standings",
       "intent": "informational",
       "demand": 58.0,
@@ -316,7 +289,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "chicago cubs rumors",
+      "keyword": "spx stock price",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -325,7 +298,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "spx stock price",
+      "keyword": "spx global tracking",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -371,6 +344,15 @@
     },
     {
       "keyword": "jay clayton religion",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "jay clayton background",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,15 +451,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "netflix stock reddit",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "netflix stock news",
       "intent": "informational",
       "demand": 58.0,
@@ -487,7 +460,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "netflix stock today",
+      "keyword": "netflix stock reddit",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -497,6 +470,15 @@
     },
     {
       "keyword": "netflix stock graph",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "netflix stock today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nasdaq index futures",
+      "keyword": "nasdaq index today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -577,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nasdaq index today",
+      "keyword": "nasdaq index futures",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -604,15 +586,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nasdaq index stock",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "nasdaq index etf",
       "intent": "informational",
       "demand": 58.0,
@@ -622,7 +595,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "nasdaq index stock",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "nasdaq index ticker",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "nasdaq index 100",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,15 +676,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "spxc stock",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "jay clayton",
       "intent": "informational",
       "demand": 52.0,
@@ -721,7 +703,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "dnieper river",
+      "keyword": "dnipro news",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +721,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "dnis brakes",
+      "keyword": "dnieper river",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -793,6 +775,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "vgt reddit",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "vgt price",
       "intent": "informational",
       "demand": 52.0,
@@ -802,7 +793,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "vgt turbo",
+      "keyword": "schd stock",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -811,7 +802,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "schd stock",
+      "keyword": "schd stocktwits",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -884,6 +875,15 @@
     },
     {
       "keyword": "vgt",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "vgtray",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -1035,101 +1035,6 @@
       ]
     },
     {
-      "pillar": "jay clayton director of national intelligence",
-      "cluster": [
-        {
-          "keyword": "jay clayton director of national intelligence",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "jay clayton net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jay clayton ai czar",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jay clayton confirmation hearing",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jay clayton dni",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jay clayton confirmation",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jay clayton wiki",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jay clayton epstein",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jay clayton religion",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "jay clayton",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "schd stock price today per share",
       "cluster": [
         {
@@ -1161,15 +1066,6 @@
         },
         {
           "keyword": "schd stock dividend history",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "schd stock dividend yield",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1215,6 +1111,15 @@
         },
         {
           "keyword": "schd stock",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "schd stocktwits",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1273,15 +1178,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "netflix stock reddit",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "netflix stock news",
           "intent": "informational",
           "demand": 58.0,
@@ -1291,7 +1187,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "netflix stock today",
+          "keyword": "netflix stock reddit",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1301,6 +1197,15 @@
         },
         {
           "keyword": "netflix stock graph",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "netflix stock today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1396,15 +1301,6 @@
           "learned_score": 61.0
         },
         {
-          "keyword": "vgt stock price today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "vgt stock price",
           "intent": "informational",
           "demand": 58.0,
@@ -1441,7 +1337,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "vgt price",
+          "keyword": "vgt reddit",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1450,7 +1346,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "vgt turbo",
+          "keyword": "vgt price",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1482,6 +1378,15 @@
           "learned_score": 59.8
         },
         {
+          "keyword": "chicago cubs world series",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "chicago cubs schedule",
           "intent": "informational",
           "demand": 58.0,
@@ -1500,25 +1405,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chicago cubs score",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "chicago cubs news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "chicago cubs game",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1536,7 +1423,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chicago cubs standings",
+          "keyword": "chicago cubs score",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1545,7 +1432,16 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "chicago cubs rumors",
+          "keyword": "chicago cubs game",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "chicago cubs standings",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1565,10 +1461,10 @@
       ]
     },
     {
-      "pillar": "nasdaq index stock price",
+      "pillar": "jay clayton net worth",
       "cluster": [
         {
-          "keyword": "nasdaq index stock price",
+          "keyword": "jay clayton net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1577,7 +1473,25 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "nasdaq index futures",
+          "keyword": "jay clayton ai czar",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jay clayton confirmation hearing",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "jay clayton dni",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1586,7 +1500,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index fund",
+          "keyword": "jay clayton confirmation",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1595,7 +1509,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index today",
+          "keyword": "jay clayton wiki",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1604,7 +1518,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index chart",
+          "keyword": "jay clayton epstein",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1613,7 +1527,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index price",
+          "keyword": "jay clayton religion",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1622,7 +1536,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index stock",
+          "keyword": "jay clayton background",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1631,25 +1545,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nasdaq index etf",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nasdaq index ticker",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "nasdaq index",
+          "keyword": "jay clayton",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1664,6 +1560,15 @@
       "cluster": [
         {
           "keyword": "spx stock price",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "spx global tracking",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1769,6 +1674,101 @@
       ]
     },
     {
+      "pillar": "nasdaq index today",
+      "cluster": [
+        {
+          "keyword": "nasdaq index today",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index fund",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index futures",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index chart",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index price",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index etf",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index stock",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index ticker",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index 100",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "nasdaq index",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "spxl stock",
       "cluster": [
         {
@@ -1792,20 +1792,6 @@
       ]
     },
     {
-      "pillar": "spxc stock",
-      "cluster": [
-        {
-          "keyword": "spxc stock",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
       "pillar": "dniuc meaning",
       "cluster": [
         {
@@ -1820,24 +1806,33 @@
       ]
     },
     {
-      "pillar": "dnieper river",
+      "pillar": "dnipro news",
       "cluster": [
         {
-          "keyword": "dnieper river",
+          "keyword": "dnipro news",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
+        },
+        {
+          "keyword": "dnipro",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
         }
       ]
     },
     {
-      "pillar": "dnis brakes",
+      "pillar": "dnieper river",
       "cluster": [
         {
-          "keyword": "dnis brakes",
+          "keyword": "dnieper river",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1862,10 +1857,10 @@
       ]
     },
     {
-      "pillar": "dnipro",
+      "pillar": "dniuid",
       "cluster": [
         {
-          "keyword": "dnipro",
+          "keyword": "dniuid",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
@@ -1876,10 +1871,10 @@
       ]
     },
     {
-      "pillar": "dniuid",
+      "pillar": "vgtray",
       "cluster": [
         {
-          "keyword": "dniuid",
+          "keyword": "vgtray",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
