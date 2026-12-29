@@ -33,7 +33,7 @@ jobs:
           import os
           from engine.wp_client import get_posts
           from engine.content_optimizer import build_optimization_report
-          posts = get_posts(os.environ["WP_URL"], os.environ["WP_USER"], os.environ["WP_APP_PASSWORD"], 60, per_page=100)
+          posts = get_posts(os.environ["WP_URL"], os.environ["WP_USER"], os.environ["WP_APP_PASSWORD"], 60, per_page=25)
           report = build_optimization_report(posts)
           print("Optimization status:", report.get("status"))
           print("CTR opportunities:", len(report.get("opportunities", [])))
