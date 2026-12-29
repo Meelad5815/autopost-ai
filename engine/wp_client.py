@@ -14,17 +14,46 @@ def request(method: str, base_url: str, path: str, user: str, app_password: str,
 
 
 def get_posts(base_url: str, user: str, app_password: str, timeout: int, per_page: int = 100) -> List[Dict[str, Any]]:
-    resp = request(
-        "GET",
-        base_url,
-        "posts",
-        user,
-        app_password,
-        timeout,
-        params={"per_page": per_page, "_fields": "id,date,link,slug,title,content"},
-    )
-    resp.raise_for_status()
-    return resp.json()
+    # Keep WordPress queries lightweight; some shared hosts return 504 for large pages.
+    safe_per_page = min(50, max(1, int(per_page)))
+    params = {"per_page": safe_per_page, "_fields": "id,date,link,slug,title,content"}
+    retryable_statuses = {429, 500, 502, 503, 504}
+    last_error: Optional[Exception] = None
+
+    for attempt in range(1, 5):
+        try:
+            resp = request(
+                "GET",
+                base_url,
+                "posts",
+                user,
+                app_password,
+                timeout,
+                params=params,
+            )
+            if resp.status_code not in retryable_statuses:
+                resp.raise_for_status()
+                return resp.json()
+
+            last_error = requests.HTTPError(
+                f"WordPress posts endpoint returned HTTP {resp.status_code}",
+                response=resp,
+            )
+            retry_after = resp.headers.get("Retry-After")
+            try:
+                delay = min(30, max(1, int(retry_after))) if retry_after else min(2 ** attempt, 8)
+            except (TypeError, ValueError):
+                delay = min(2 ** attempt, 8)
+        except requests.RequestException as exc:
+            last_error = exc
+            delay = min(2 ** attempt, 8)
+
+        if attempt < 4:
+            time.sleep(delay)
+
+    raise RuntimeError(
+        f"Unable to fetch WordPress posts after 4 attempts: {last_error}"
+    ) from last_error
 
 
 def ensure_term(base_url: str, user: str, app_password: str, timeout: int, taxonomy: str, name: str, slug: str) -> int:
