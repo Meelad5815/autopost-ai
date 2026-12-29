@@ -30,7 +30,7 @@ class GetPostsRetryTests(unittest.TestCase):
     def test_does_not_retry_authentication_errors(self, mock_request, mock_sleep):
         response = MagicMock()
         response.status_code = 401
-        response.raise_for_status.side_effect = __import__("requests").HTTPError("401")
+        response.raise_for_status.side_effect = __import__("requests").HTTPError("401", response=response)
         mock_request.return_value = response
 
         with self.assertRaises(__import__("requests").HTTPError):
