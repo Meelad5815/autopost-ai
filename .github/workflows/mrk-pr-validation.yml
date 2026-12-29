@@ -34,31 +34,31 @@ jobs:
             PID=$!
             trap "kill $PID" EXIT
             python - <<'PY'
-import time
-import urllib.error
-import urllib.request
+          import time
+          import urllib.error
+          import urllib.request
 
-base = "http://127.0.0.1:8765/"
-for attempt in range(20):
-    try:
-        with urllib.request.urlopen(base + "index.html", timeout=2) as response:
+          base = "http://127.0.0.1:8765/"
+          for attempt in range(20):
+              try:
+                  with urllib.request.urlopen(base + "index.html", timeout=2) as response:
             assert response.status == 200
-        break
-    except urllib.error.URLError:
-        if attempt == 19:
+                  break
+              except urllib.error.URLError:
+                  if attempt == 19:
             raise
-        time.sleep(0.25)
+                  time.sleep(0.25)
 
-for page in ["index.html", "services.html", "about.html", "projects.html", "blog.html", "faq.html", "contact.html"]:
-    with urllib.request.urlopen(base + page, timeout=10) as response:
-        assert response.status == 200, (page, response.status)
-        body = response.read().decode("utf-8")
-        assert "<html" in body.lower()
-        assert "<title>" in body.lower()
-        assert 'rel="canonical"' in body
-        assert 'class="skip-link"' in body
-print("Static HTTP smoke test passed for 7 pages.")
-PY
+          for page in ["index.html", "services.html", "about.html", "projects.html", "blog.html", "faq.html", "contact.html"]:
+              with urllib.request.urlopen(base + page, timeout=10) as response:
+                  assert response.status == 200, (page, response.status)
+                  body = response.read().decode("utf-8")
+                  assert "<html" in body.lower()
+                  assert "<title>" in body.lower()
+                  assert 'rel="canonical"' in body
+                  assert 'class="skip-link"' in body
+          print("Static HTTP smoke test passed for 7 pages.")
+          PY
           else
             echo "No generated site package; HTTP smoke test skipped."
           fi
