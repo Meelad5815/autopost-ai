@@ -41,7 +41,7 @@ jobs:
               os.environ["WP_USER"],
               os.environ["WP_APP_PASSWORD"],
               60,
-              per_page=100,
+              per_page=25,
           )
           report = build_refresh_plans(posts)
           print("Refresh-plan status:", report.get("status"))
