@@ -23,16 +23,23 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Validate configuration
+      - name: Validate code and check optional configuration
+        id: config
         env:
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: |
-          test -n "$GSC_SITE_URL"
-          test -n "$GSC_SERVICE_ACCOUNT_JSON"
           python -m py_compile engine/search_console.py
+          if [ -n "$GSC_SITE_URL" ] && [ -n "$GSC_SERVICE_ACCOUNT_JSON" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "Google Search Console configuration is present."
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Search Console collection skipped: configure GSC_SITE_URL and GSC_SERVICE_ACCOUNT_JSON repository secrets."
+          fi
 
       - name: Collect Search Console analytics
+        if: steps.config.outputs.enabled == 'true'
         env:
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
@@ -40,6 +47,7 @@ jobs:
         run: python engine/search_console.py
 
       - name: Persist analytics
+        if: steps.config.outputs.enabled == 'true'
         run: |
           git config user.name "mrk-search-console-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
