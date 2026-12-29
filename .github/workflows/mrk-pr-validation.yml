@@ -42,11 +42,11 @@ jobs:
           for attempt in range(20):
               try:
                   with urllib.request.urlopen(base + "index.html", timeout=2) as response:
-            assert response.status == 200
+                      assert response.status == 200
                   break
               except urllib.error.URLError:
                   if attempt == 19:
-            raise
+                      raise
                   time.sleep(0.25)
 
           for page in ["index.html", "services.html", "about.html", "projects.html", "blog.html", "faq.html", "contact.html"]:
