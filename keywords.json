@@ -55,15 +55,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "fidel castro daughter interview justin trudeau",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "matt dinniman new book release date",
       "intent": "informational",
       "demand": 70.0,
@@ -74,6 +65,15 @@
     },
     {
       "keyword": "wordpress website price in pakistan",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "fidel castro daughter on cnn",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -100,16 +100,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "fidel castro daughter net worth",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "fidel castro's daughter alina fernandez",
+      "keyword": "fidel castro daughter in usa",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -145,6 +136,15 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "emilie kiser the cut article",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "kelly ripa and mark consuelos",
       "intent": "informational",
       "demand": 70.0,
@@ -172,7 +172,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ncis new orleans cast",
+      "keyword": "canelo unfinished business rematch",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -199,7 +199,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fidel castro daughter exile",
+      "keyword": "fidel castro daughter age",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -208,7 +208,16 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "fidel castro daughter cnn",
+      "keyword": "fidel castro daughter reddit",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "fidel castro daughter statement",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -218,15 +227,6 @@
     },
     {
       "keyword": "oregon football schedule 2026",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "oregon football schedule 2027",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -262,24 +262,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "emilie kiser amazon storefront",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "emilie kiser removing pool",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "kelly ripa net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -307,7 +289,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "usar stock price today",
+      "keyword": "usar stock price prediction",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -316,7 +298,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "usar stock price prediction",
+      "keyword": "usar stock price today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,15 +325,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ncis new orleans",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "ncis origins cast",
       "intent": "informational",
       "demand": 58.0,
@@ -361,7 +334,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "ncis new orleans",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "ncis los angeles",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "ncis season 24",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -397,15 +388,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "oregon football news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "oregon football roster",
       "intent": "informational",
       "demand": 58.0,
@@ -424,15 +406,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "oregon football today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "oregon football record",
       "intent": "informational",
       "demand": 58.0,
@@ -442,7 +415,34 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "emilie kiser age",
+      "keyword": "oregon football news",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "oregon football coach",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "oregon football prediction",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "emilie kiser trigg",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -452,6 +452,15 @@
     },
     {
       "keyword": "emilie kiser tiktok",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "emilie kiser age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +487,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "emilie kiser kids",
+      "keyword": "emilie kiser essay",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,7 +496,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "emilie kiser baby",
+      "keyword": "emilie kiser husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kelly ripa kids",
+      "keyword": "kelly ripa age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kelly ripa age",
+      "keyword": "kelly ripa kids",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -569,15 +578,6 @@
     },
     {
       "keyword": "ticketmaster gift card",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "ticketmaster student discount",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +685,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "ticketmaster seattle",
+      "keyword": "ticketmaster dc",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -694,7 +694,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "ticketmaster portland",
+      "keyword": "ticketmaster washington",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ticketmaster wizards",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -833,101 +842,6 @@
       ]
     },
     {
-      "pillar": "fidel castro daughter interview justin trudeau",
-      "cluster": [
-        {
-          "keyword": "fidel castro daughter interview justin trudeau",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "fidel castro daughter speaks out",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "fidel castro daughter lives where",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "fidel castro daughter net worth",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "fidel castro's daughter alina fernandez",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "fidel castro daughter interview",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "fidel castro daughter alina",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "fidel castro daughter exile",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "fidel castro daughter cnn",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "fidel castro daughter",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
       "pillar": "matt dinniman new book release date",
       "cluster": [
         {
@@ -987,6 +901,196 @@
       ]
     },
     {
+      "pillar": "fidel castro daughter on cnn",
+      "cluster": [
+        {
+          "keyword": "fidel castro daughter on cnn",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "fidel castro daughter speaks out",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "fidel castro daughter lives where",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "fidel castro daughter in usa",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "fidel castro daughter interview",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "fidel castro daughter alina",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "fidel castro daughter age",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "fidel castro daughter reddit",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "fidel castro daughter statement",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "fidel castro daughter",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "emilie kiser the cut article",
+      "cluster": [
+        {
+          "keyword": "emilie kiser the cut article",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "emilie kiser the cut",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "emilie kiser trigg",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser tiktok",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser son",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser pool",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser essay",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser husband",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "emilie kiser",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
       "pillar": "kelly ripa and mark consuelos",
       "cluster": [
         {
@@ -1026,7 +1130,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kelly ripa kids",
+          "keyword": "kelly ripa age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1035,7 +1139,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "kelly ripa age",
+          "keyword": "kelly ripa kids",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1103,7 +1207,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "usar stock price today",
+          "keyword": "usar stock price prediction",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1112,7 +1216,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "usar stock price prediction",
+          "keyword": "usar stock price today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1189,25 +1293,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "ncis new orleans cast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
           "keyword": "ncis new york",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ncis new orleans",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1225,7 +1311,25 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "ncis new orleans",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "ncis los angeles",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "ncis season 24",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1272,19 +1376,24 @@
       ]
     },
     {
-      "pillar": "oregon football schedule 2026",
+      "pillar": "canelo unfinished business rematch",
       "cluster": [
         {
-          "keyword": "oregon football schedule 2026",
+          "keyword": "canelo unfinished business rematch",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
           "ranking_probability": 59.8,
           "learning_boost": 0.0,
           "learned_score": 59.8
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "oregon football schedule 2026",
+      "cluster": [
         {
-          "keyword": "oregon football schedule 2027",
+          "keyword": "oregon football schedule 2026",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1311,15 +1420,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "oregon football news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "oregon football roster",
           "intent": "informational",
           "demand": 58.0,
@@ -1338,15 +1438,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "oregon football today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "oregon football record",
           "intent": "informational",
           "demand": 58.0,
@@ -1356,102 +1447,34 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "oregon football news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "oregon football coach",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "oregon football prediction",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "oregon football",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "emilie kiser the cut",
-      "cluster": [
-        {
-          "keyword": "emilie kiser the cut",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "emilie kiser amazon storefront",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "emilie kiser removing pool",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "emilie kiser age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser tiktok",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser son",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser pool",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser kids",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser baby",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "emilie kiser",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1492,15 +1515,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "ticketmaster student discount",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "ticketmaster promo code",
           "intent": "informational",
           "demand": 58.0,
@@ -1519,7 +1533,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "ticketmaster seattle",
+          "keyword": "ticketmaster dc",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1528,7 +1542,16 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "ticketmaster portland",
+          "keyword": "ticketmaster washington",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ticketmaster wizards",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
