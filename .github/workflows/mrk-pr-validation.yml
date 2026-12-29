@@ -34,17 +34,31 @@ jobs:
             PID=$!
             trap "kill $PID" EXIT
             python - <<'PY'
-            import urllib.request
-            for page in ["index.html","services.html","about.html","projects.html","blog.html","faq.html","contact.html"]:
-                with urllib.request.urlopen("http://127.0.0.1:8765/"+page, timeout=10) as r:
-                    assert r.status == 200, (page, r.status)
-                    body=r.read().decode("utf-8")
-                    assert "<html" in body.lower()
-                    assert "<title>" in body.lower()
-                    assert 'rel="canonical"' in body
-                    assert 'class="skip-link"' in body
-            print("Static HTTP smoke test passed for 7 pages.")
-            PY
+          import time
+          import urllib.error
+          import urllib.request
+
+          base = "http://127.0.0.1:8765/"
+          for attempt in range(20):
+              try:
+                  with urllib.request.urlopen(base + "index.html", timeout=2) as response:
+                      assert response.status == 200
+                  break
+              except urllib.error.URLError:
+                  if attempt == 19:
+                      raise
+                  time.sleep(0.25)
+
+          for page in ["index.html", "services.html", "about.html", "projects.html", "blog.html", "faq.html", "contact.html"]:
+              with urllib.request.urlopen(base + page, timeout=10) as response:
+                  assert response.status == 200, (page, response.status)
+                  body = response.read().decode("utf-8")
+                  assert "<html" in body.lower()
+                  assert "<title>" in body.lower()
+                  assert 'rel="canonical"' in body
+                  assert 'class="skip-link"' in body
+          print("Static HTTP smoke test passed for 7 pages.")
+          PY
           else
             echo "No generated site package; HTTP smoke test skipped."
           fi
@@ -53,10 +67,10 @@ jobs:
         run: |
           if [ -f data/upgrade_candidate_execution.json ]; then
             python - <<'PY'
-            import json
-            d=json.load(open("data/upgrade_candidate_execution.json",encoding="utf-8"))
-            assert d.get("production_changed") is False
-            assert d.get("deployment_allowed") is False
-            print("Deployment gate verified.")
-            PY
+          import json
+          d=json.load(open("data/upgrade_candidate_execution.json",encoding="utf-8"))
+          assert d.get("production_changed") is False
+          assert d.get("deployment_allowed") is False
+          print("Deployment gate verified.")
+          PY
           fi

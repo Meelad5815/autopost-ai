@@ -73,9 +73,9 @@ def slugify(text: str) -> str:
 def content_quality_gate(title: str, meta_description: str, content_html: str, topic: str) -> tuple[bool, list[str]]:
     """Conservative pre-publish quality checks; never invents facts."""
     plain = re.sub(r"<[^>]+>", " ", content_html)
-    plain = re.sub(r"\\s+", " ", plain).strip()
-    headings = len(re.findall(r"<h[2-4]\\b", content_html, flags=re.I))
-    paragraphs = len(re.findall(r"<p\\b", content_html, flags=re.I))
+    plain = re.sub(r"\s+", " ", plain).strip()
+    headings = len(re.findall(r"<h[2-4]\b", content_html, flags=re.I))
+    paragraphs = len(re.findall(r"<p\b", content_html, flags=re.I))
     reasons: list[str] = []
     if len(title.strip()) < 20 or len(title.strip()) > 90:
         reasons.append("title_length")
