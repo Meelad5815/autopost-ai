@@ -44,6 +44,11 @@ def get_posts(base_url: str, user: str, app_password: str, timeout: int, per_pag
                 delay = min(30, max(1, int(retry_after))) if retry_after else min(2 ** attempt, 8)
             except (TypeError, ValueError):
                 delay = min(2 ** attempt, 8)
+        except requests.HTTPError as exc:
+            if exc.response is not None and exc.response.status_code not in retryable_statuses:
+                raise
+            last_error = exc
+            delay = min(2 ** attempt, 8)
         except requests.RequestException as exc:
             last_error = exc
             delay = min(2 ** attempt, 8)
