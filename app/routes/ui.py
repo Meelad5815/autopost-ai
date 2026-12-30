@@ -1,5 +1,4 @@
 import json
-import hmac
 import math
 import os
 import subprocess
@@ -13,6 +12,7 @@ from sqlalchemy.orm import Session
 
 from app.db import get_db
 from app.deps import require_admin
+from app.core.bootstrap import is_valid_first_setup_token
 from app.core.config import settings
 from app.core.security import create_access_token, hash_password, verify_password
 from app.core.secrets import encrypt_secret
@@ -713,7 +713,7 @@ def first_setup(payload: dict, db: Session = Depends(get_db)):
 
     if not settings.first_setup_token:
         raise HTTPException(status_code=503, detail="First setup is disabled: configure FIRST_SETUP_TOKEN in the deployment environment")
-    if not supplied_setup_token or not hmac.compare_digest(supplied_setup_token, settings.first_setup_token):
+    if not is_valid_first_setup_token(supplied_setup_token, settings.first_setup_token):
         raise HTTPException(status_code=401, detail="Invalid first setup token")
     if db.query(User).filter(User.role == "admin").first():
         raise HTTPException(status_code=409, detail="Initial admin already exists; sign in and use the authenticated site setup")
