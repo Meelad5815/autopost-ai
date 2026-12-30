@@ -5,13 +5,9 @@ from datetime import datetime, timedelta, timezone
 
 from sqlalchemy.orm import Session
 
+from app.core.secrets import decrypt_secret, encrypt_secret, is_encrypted_secret
 from app.models import AutomationJob, PublishedPost, Site
 from app.services.usage import check_limit, increment_usage
-
-
-def decrypt_secret(value: str) -> str:
-    # Placeholder for real KMS/Vault encryption
-    return value
 
 
 def schedule_next_job(db: Session, site: Site) -> AutomationJob:
@@ -51,6 +47,13 @@ def run_job(db: Session, job: AutomationJob) -> AutomationJob:
 
     job.status = 'running'
     job.started_at = datetime.now(timezone.utc)
+    db.commit()
+
+    # Upgrade legacy plaintext credentials in-place before launching the worker.
+    if site.wp_app_password_enc and not is_encrypted_secret(site.wp_app_password_enc):
+        site.wp_app_password_enc = encrypt_secret(site.wp_app_password_enc)
+    if site.openai_api_key_enc and not is_encrypted_secret(site.openai_api_key_enc):
+        site.openai_api_key_enc = encrypt_secret(site.openai_api_key_enc)
     db.commit()
 
     env = os.environ.copy()

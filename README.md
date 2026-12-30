@@ -40,6 +40,22 @@ Add these repository secrets for WordPress publishing:
 
 No paid AI API key is required for the GitHub Actions workflow.
 
+## SaaS production security configuration
+
+The multi-tenant SaaS API encrypts each site's WordPress Application Password and AI provider key before storing them in the database. Configure these environment variables on the API deployment before creating sites or running automation:
+
+- `ENVIRONMENT=production`
+- `DEBUG=false`
+- `JWT_SECRET_KEY` — a stable random secret of at least 32 characters.
+- `SITE_SECRET_ENCRYPTION_KEY` — a separate stable random secret of at least 32 characters.
+
+Generate separate values locally with:
+```bash
+python -c "import secrets; print(secrets.token_urlsafe(48))"
+```
+
+Run the command twice and save each value in the deployment provider's environment-variable settings. Never commit these values or paste them into issues or chat. Keep a secure backup of `SITE_SECRET_ENCRYPTION_KEY`: changing or losing it makes encrypted site credentials unreadable. Existing legacy plaintext site credentials are supported temporarily and are encrypted when that site's next automation job runs.
+
 ## Google Search Console learning loop
 
 The repository now includes an optional Google Search Console collector:
