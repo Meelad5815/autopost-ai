@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     jwt_expire_minutes: int = 60 * 24
     jwt_refresh_expire_minutes: int = 60 * 24 * 30
     site_secret_encryption_key: str = ''
+    first_setup_token: str = ''
     google_client_id: str = ''
     google_client_secret: str = ''
     auth_frontend_success_url: str = ''
@@ -43,6 +44,8 @@ class Settings(BaseSettings):
                 raise ValueError('DEBUG must be false in production.')
             if len(self.site_secret_encryption_key) < 32:
                 raise ValueError('Production requires SITE_SECRET_ENCRYPTION_KEY (at least 32 characters).')
+            if len(self.first_setup_token) < 32:
+                raise ValueError('Production requires FIRST_SETUP_TOKEN (at least 32 characters).')
         return self
 
 
