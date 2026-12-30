@@ -4,34 +4,49 @@ import subprocess
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from seo import load_history, save_history
 
 LOG_PATH = Path("scheduler.log")
+DEFAULT_TIMEZONE = "Asia/Karachi"
 
 
 def load_schedule() -> dict:
     path = Path("config/schedule.json")
     if not path.exists():
         raise FileNotFoundError("config/schedule.json not found")
-    return json.loads(path.read_text(encoding="utf-8"))
+    schedule = json.loads(path.read_text(encoding="utf-8"))
+    timezone_name = schedule.get("timezone", DEFAULT_TIMEZONE)
+    try:
+        ZoneInfo(timezone_name)
+    except (TypeError, ValueError, KeyError) as exc:
+        raise ValueError(f"Invalid schedule timezone: {timezone_name!r}") from exc
+    return schedule
 
 
 def log(message: str) -> None:
-    line = f"{datetime.now().isoformat()} | {message}"
+    line = f"{datetime.now().astimezone().isoformat()} | {message}"
     print(line)
     existing = LOG_PATH.read_text(encoding="utf-8") if LOG_PATH.exists() else ""
-    LOG_PATH.write_text(existing + line + "\n", encoding="utf-8")
+    LOG_PATH.write_text(existing + line + "\\n", encoding="utf-8")
 
 
-def next_slot(now: datetime, slots: list[dict]) -> tuple[datetime, dict]:
+def next_slot(
+    now: datetime, slots: list[dict], timezone_name: str = DEFAULT_TIMEZONE
+) -> tuple[datetime, dict]:
+    """Return the next slot as a timezone-aware datetime in the schedule timezone."""
+    zone = ZoneInfo(timezone_name)
+    local_now = now.replace(tzinfo=zone) if now.tzinfo is None else now.astimezone(zone)
     candidates = []
     for slot in slots:
         hh, mm = slot["time"].split(":")
-        dt = datetime(now.year, now.month, now.day, int(hh), int(mm))
-        if dt < now:
+        dt = datetime(local_now.year, local_now.month, local_now.day, int(hh), int(mm), tzinfo=zone)
+        if dt <= local_now:
             dt = dt + timedelta(days=1)
         candidates.append((dt, slot))
+    if not candidates:
+        raise ValueError("At least one schedule slot is required")
     candidates.sort(key=lambda x: x[0])
     return candidates[0]
 
@@ -106,6 +121,8 @@ def main() -> int:
     schedule = load_schedule()
     slots = schedule.get("slots", [])
     topics = schedule.get("topics", [])
+    timezone_name = schedule.get("timezone", DEFAULT_TIMEZONE)
+    zone = ZoneInfo(timezone_name)
     if not slots or not topics:
         print("Empty schedule or topics")
         return 1
@@ -114,14 +131,13 @@ def main() -> int:
     topic_cursor = int(history.get("topic_cursor", 0))
 
     daily_plan = build_daily_language_plan()
-    plan_index = 0
 
     run_once = os.getenv("RUN_ONCE", "0") == "1"
     slot_override = os.getenv("SLOT_TIME", "").strip()
 
     if run_once:
-        now = datetime.now()
-        slot = next_slot(now, slots)[1] if not slot_override else {"time": slot_override}
+        now = datetime.now(zone)
+        slot = next_slot(now, slots, timezone_name)[1] if not slot_override else {"time": slot_override}
         slot_index = pick_slot_index(slots, slot["time"])
         topic_cursor, actions = run_slot(slots, topics, topic_cursor, slot_index, daily_plan)
         history["topic_cursor"] = topic_cursor
@@ -130,10 +146,10 @@ def main() -> int:
         return 0
 
     while True:
-        now = datetime.now()
-        when, slot = next_slot(now, slots)
+        now = datetime.now(zone)
+        when, slot = next_slot(now, slots, timezone_name)
         wait_seconds = max(1, int((when - now).total_seconds()))
-        log(f"Sleeping until slot {slot['time']} ({wait_seconds}s)")
+        log(f"Sleeping until {timezone_name} slot {slot['time']} ({wait_seconds}s)")
         time.sleep(wait_seconds)
         slot_index = pick_slot_index(slots, slot["time"])
         topic_cursor, actions = run_slot(slots, topics, topic_cursor, slot_index, daily_plan)
