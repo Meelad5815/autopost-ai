@@ -198,6 +198,8 @@
         <input id="setupEmail" placeholder="you@example.com" />
         <label>Admin Password</label>
         <input id="setupPassword" type="password" />
+        <label>First Setup Token (from deployment environment)</label>
+        <input id="setupToken" type="password" autocomplete="off" />
         <label>Site Name</label>
         <input id="setupSiteName" placeholder="Primary Site" />
         <label>WP URL</label>
@@ -553,6 +555,7 @@
         const payload = {
           email: setupEmail.value,
           password: setupPassword.value,
+          setup_token: setupToken.value,
           site: {
             name: setupSiteName.value,
             wp_url: setupWpUrl.value,

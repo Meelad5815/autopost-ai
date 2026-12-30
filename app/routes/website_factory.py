@@ -3,7 +3,7 @@ from pydantic import BaseModel
 from pathlib import Path
 import json, subprocess, sys
 
-from app.deps import get_current_user
+from app.deps import require_admin
 
 router=APIRouter(prefix='/api/website-factory',tags=['website-factory'])
 class WebsiteRequest(BaseModel):
@@ -11,7 +11,7 @@ class WebsiteRequest(BaseModel):
     business:str='MRK Digital'
     location:str=''
 @router.post('/generate')
-def generate(req:WebsiteRequest,user=Depends(get_current_user)):
+def generate(req:WebsiteRequest,user=Depends(require_admin)):
     if not req.niche.strip(): raise HTTPException(400,'niche is required')
     cmd=[sys.executable,'website_factory.py','--niche',req.niche,'--business',req.business,'--location',req.location]
     result=subprocess.run(cmd,capture_output=True,text=True,timeout=30)
@@ -20,7 +20,7 @@ def generate(req:WebsiteRequest,user=Depends(get_current_user)):
     return {'ok':True,'artifact':str(spec),'spec':json.loads(spec.read_text(encoding='utf-8'))}
 
 @router.post('/build')
-def build(req:WebsiteRequest,user=Depends(get_current_user)):
+def build(req:WebsiteRequest,user=Depends(require_admin)):
     generate(req,user)
     content_result=subprocess.run([sys.executable,'website_content.py'],capture_output=True,text=True,timeout=30)
     if content_result.returncode!=0: raise HTTPException(500,content_result.stderr[-2000:])
