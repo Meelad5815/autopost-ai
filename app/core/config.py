@@ -44,8 +44,6 @@ class Settings(BaseSettings):
                 raise ValueError('DEBUG must be false in production.')
             if len(self.site_secret_encryption_key) < 32:
                 raise ValueError('Production requires SITE_SECRET_ENCRYPTION_KEY (at least 32 characters).')
-            if len(self.first_setup_token) < 32:
-                raise ValueError('Production requires FIRST_SETUP_TOKEN (at least 32 characters).')
         return self
 
 
