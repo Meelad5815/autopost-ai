@@ -2,10 +2,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 from pathlib import Path
 import json, subprocess, sys
-try:
-    from app.auth import get_current_user
-except Exception:
-    def get_current_user(): return True
+
+from app.deps import get_current_user
+
 router=APIRouter(prefix='/api/website-factory',tags=['website-factory'])
 class WebsiteRequest(BaseModel):
     niche:str
