@@ -48,13 +48,14 @@ The multi-tenant SaaS API encrypts each site's WordPress Application Password an
 - `DEBUG=false`
 - `JWT_SECRET_KEY` — a stable random secret of at least 32 characters.
 - `SITE_SECRET_ENCRYPTION_KEY` — a separate stable random secret of at least 32 characters.
+- `FIRST_SETUP_TOKEN` — a separate one-time bootstrap token of at least 32 characters; the initial admin-creation screen requires it.
 
 Generate separate values locally with:
 ```bash
 python -c "import secrets; print(secrets.token_urlsafe(48))"
 ```
 
-Run the command twice and save each value in the deployment provider's environment-variable settings. Never commit these values or paste them into issues or chat. Keep a secure backup of `SITE_SECRET_ENCRYPTION_KEY`: changing or losing it makes encrypted site credentials unreadable. Existing legacy plaintext site credentials are supported temporarily and are encrypted when that site's next automation job runs.
+Run the command three times and save each value in the deployment provider's environment-variable settings. Never commit these values or paste them into issues or chat. Keep a secure backup of `SITE_SECRET_ENCRYPTION_KEY`: changing or losing it makes encrypted site credentials unreadable. Existing legacy plaintext site credentials are supported temporarily and are encrypted when that site's next automation job runs. Remove `FIRST_SETUP_TOKEN` from the deployment environment after the first admin has been created.
 
 ## Google Search Console learning loop
 
