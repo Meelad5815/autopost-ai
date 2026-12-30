@@ -1,4 +1,5 @@
 import json
+import hmac
 import math
 import os
 import subprocess
@@ -11,8 +12,10 @@ from fastapi.responses import HTMLResponse, JSONResponse
 from sqlalchemy.orm import Session
 
 from app.db import get_db
-from app.deps import get_current_user, require_admin
+from app.deps import require_admin
+from app.core.config import settings
 from app.core.security import create_access_token, hash_password, verify_password
+from app.core.secrets import encrypt_secret
 from app.models import Site, Subscription, User
 from app.services.billing import plan_limit
 from app.services.scheduler_daemon import scheduler_state, start_scheduler_daemon, stop_scheduler_daemon
@@ -32,7 +35,7 @@ def index():
 
 
 @router.get("/ui/schedule")
-def get_schedule(user: User = Depends(get_current_user)):
+def get_schedule(user: User = Depends(require_admin)):
     _ = user
     path = Path("config/schedule.json")
     if not path.exists():
@@ -41,7 +44,7 @@ def get_schedule(user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/schedule")
-def save_schedule(payload: dict, user: User = Depends(get_current_user)):
+def save_schedule(payload: dict, user: User = Depends(require_admin)):
     _ = user
     path = Path("config/schedule.json")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -50,7 +53,7 @@ def save_schedule(payload: dict, user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/seo")
-def get_seo_state(user: User = Depends(get_current_user)):
+def get_seo_state(user: User = Depends(require_admin)):
     _ = user
     out = {}
     for name in ["history.json", "trends.json", "keywords.json"]:
@@ -61,7 +64,7 @@ def get_seo_state(user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/posting-stats")
-def get_posting_stats(user: User = Depends(get_current_user)):
+def get_posting_stats(user: User = Depends(require_admin)):
     _ = user
     wp_count = None
     wp_error = None
@@ -102,7 +105,7 @@ def get_posting_stats(user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/publish-now-bulk")
-def publish_now_bulk(payload: dict | None = None, user: User = Depends(get_current_user)):
+def publish_now_bulk(payload: dict | None = None, user: User = Depends(require_admin)):
     _ = user
     import os
     import subprocess
@@ -122,7 +125,7 @@ def publish_now_bulk(payload: dict | None = None, user: User = Depends(get_curre
 
 
 @router.post("/ui/apply-high-frequency-plan")
-def apply_high_frequency_plan(payload: dict | None = None, user: User = Depends(get_current_user)):
+def apply_high_frequency_plan(payload: dict | None = None, user: User = Depends(require_admin)):
     _ = user
     payload = payload or {}
     timezone = str(payload.get("timezone", "Asia/Karachi")).strip() or "Asia/Karachi"
@@ -148,7 +151,7 @@ def apply_high_frequency_plan(payload: dict | None = None, user: User = Depends(
 
 
 @router.get("/ui/metrics")
-def get_metrics(db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+def get_metrics(db: Session = Depends(get_db), user: User = Depends(require_admin)):
     sites = db.query(Site).filter(Site.user_id == user.id).count()
     posts = db.query(Site).filter(Site.user_id == user.id).all()
     site_ids = [s.id for s in posts]
@@ -283,7 +286,7 @@ def apply_content_env(env: dict) -> None:
 
 
 @router.post("/ui/run-site-audit")
-def run_site_audit(user: User = Depends(get_current_user)):
+def run_site_audit(user: User = Depends(require_admin)):
     _ = user
     import subprocess
 
@@ -299,7 +302,7 @@ def run_site_audit(user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/run-remediation")
-def run_remediation(user: User = Depends(get_current_user)):
+def run_remediation(user: User = Depends(require_admin)):
     _ = user
     import subprocess
 
@@ -315,7 +318,7 @@ def run_remediation(user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/run-seo-normalize")
-def run_seo_normalize(payload: dict | None = None, user: User = Depends(get_current_user)):
+def run_seo_normalize(payload: dict | None = None, user: User = Depends(require_admin)):
     _ = user
     import os
     import subprocess
@@ -345,7 +348,7 @@ def run_seo_normalize(payload: dict | None = None, user: User = Depends(get_curr
 
 
 @router.post("/ui/run-quick-cycle")
-def run_quick_cycle(payload: dict | None = None, user: User = Depends(get_current_user)):
+def run_quick_cycle(payload: dict | None = None, user: User = Depends(require_admin)):
     _ = user
     import os
     import subprocess
@@ -365,7 +368,7 @@ def run_quick_cycle(payload: dict | None = None, user: User = Depends(get_curren
 
 
 @router.get("/ui/site-audit")
-def get_site_audit(user: User = Depends(get_current_user)):
+def get_site_audit(user: User = Depends(require_admin)):
     _ = user
     audit_dir = Path("data/audits")
     if not audit_dir.exists():
@@ -379,7 +382,7 @@ def get_site_audit(user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/scheduler-profile")
-def get_scheduler_profile(user: User = Depends(get_current_user)):
+def get_scheduler_profile(user: User = Depends(require_admin)):
     _ = user
     path = Path("scheduler.log")
     if not path.exists():
@@ -409,7 +412,7 @@ def get_scheduler_profile(user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/scheduler-status")
-def get_scheduler_status(user: User = Depends(get_current_user)):
+def get_scheduler_status(user: User = Depends(require_admin)):
     _ = user
     history_path = Path("history.json")
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
@@ -549,7 +552,7 @@ def kali_terminal_exec(payload: dict | None = None, user: User = Depends(require
 
 
 @router.get("/ui/run-reports")
-def get_run_reports(user: User = Depends(get_current_user)):
+def get_run_reports(user: User = Depends(require_admin)):
     _ = user
     reports_dir = Path("data/run_reports")
     if not reports_dir.exists():
@@ -569,13 +572,13 @@ def get_run_reports(user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/content-settings")
-def get_content_settings(user: User = Depends(get_current_user)):
+def get_content_settings(user: User = Depends(require_admin)):
     _ = user
     return JSONResponse(load_content_settings())
 
 
 @router.post("/ui/content-settings")
-def save_content_settings(payload: dict, user: User = Depends(get_current_user)):
+def save_content_settings(payload: dict, user: User = Depends(require_admin)):
     _ = user
     data = default_content_settings()
     data["content_temperature"] = float(payload.get("content_temperature", data["content_temperature"]))
@@ -591,7 +594,7 @@ def save_content_settings(payload: dict, user: User = Depends(get_current_user))
 
 
 @router.get("/ui/uniqueness")
-def get_uniqueness_metrics(user: User = Depends(get_current_user)):
+def get_uniqueness_metrics(user: User = Depends(require_admin)):
     _ = user
     reports_dir = Path("data/run_reports")
     if not reports_dir.exists():
@@ -623,7 +626,7 @@ def get_uniqueness_metrics(user: User = Depends(get_current_user)):
 
 
 @router.get("/ui/fact-check")
-def get_fact_check_metrics(user: User = Depends(get_current_user)):
+def get_fact_check_metrics(user: User = Depends(require_admin)):
     _ = user
     reports_dir = Path("data/run_reports")
     if not reports_dir.exists():
@@ -672,7 +675,7 @@ def get_fact_check_metrics(user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/run-slot")
-def run_slot(payload: dict, user: User = Depends(get_current_user)):
+def run_slot(payload: dict, user: User = Depends(require_admin)):
     _ = user
     slot_time = str(payload.get("slot_time", "")).strip()
     if not slot_time:
@@ -688,7 +691,7 @@ def run_slot(payload: dict, user: User = Depends(get_current_user)):
 
 
 @router.post("/ui/update-only")
-def run_update_only(user: User = Depends(get_current_user)):
+def run_update_only(user: User = Depends(require_admin)):
     _ = user
     import os
     import subprocess
@@ -705,7 +708,15 @@ def run_update_only(user: User = Depends(get_current_user)):
 def first_setup(payload: dict, db: Session = Depends(get_db)):
     email = str(payload.get("email", "")).strip()
     password = str(payload.get("password", "")).strip()
+    supplied_setup_token = str(payload.get("setup_token", "")).strip()
     site = payload.get("site") or {}
+
+    if not settings.first_setup_token:
+        raise HTTPException(status_code=503, detail="First setup is disabled: configure FIRST_SETUP_TOKEN in the deployment environment")
+    if not supplied_setup_token or not hmac.compare_digest(supplied_setup_token, settings.first_setup_token):
+        raise HTTPException(status_code=401, detail="Invalid first setup token")
+    if db.query(User).filter(User.role == "admin").first():
+        raise HTTPException(status_code=409, detail="Initial admin already exists; sign in and use the authenticated site setup")
 
     if not email or not password:
         raise HTTPException(status_code=400, detail="email and password required")
@@ -727,6 +738,9 @@ def first_setup(payload: dict, db: Session = Depends(get_db)):
         if not verify_password(password, user.password_hash):
             raise HTTPException(status_code=401, detail="Invalid credentials for existing user")
 
+    user.role = "admin"
+    db.commit()
+
     created_site = None
     if site:
         wp_url = str(site.get("wp_url", "")).strip()
@@ -740,12 +754,16 @@ def first_setup(payload: dict, db: Session = Depends(get_db)):
 
         existing = db.query(Site).filter(Site.user_id == user.id, Site.wp_url == wp_url).first()
         if not existing:
+            try:
+                encrypted_wp_password = encrypt_secret(wp_app_password)
+            except RuntimeError as exc:
+                raise HTTPException(status_code=503, detail=str(exc)) from exc
             created_site = Site(
                 user_id=user.id,
                 name=name,
                 wp_url=wp_url,
                 wp_user=wp_user,
-                wp_app_password_enc=wp_app_password,
+                wp_app_password_enc=encrypted_wp_password,
                 openai_api_key_enc="",
                 niche=niche,
                 frequency_hours=frequency_hours,
