@@ -127,7 +127,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "princess kate christmas day moment",
+      "keyword": "princess kate supporting young royals",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -136,7 +136,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "princess kate supporting young royals",
+      "keyword": "princess kate and georgina sperling",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -154,7 +154,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "defense rankings week 17 ppr",
+      "keyword": "defense rankings week 17 espn",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -163,7 +163,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "defense rankings week 17 espn",
+      "keyword": "defense rankings week 17 ppr",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -280,15 +280,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "lolos chicken and waffles",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "nicki minaj net worth",
       "intent": "informational",
       "demand": 64.0,
@@ -316,7 +307,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "miles teller new movie",
+      "keyword": "miles teller net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -325,7 +316,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "miles teller net worth",
+      "keyword": "miles teller new movie",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -361,7 +352,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "brisbane bullets roster",
+      "keyword": "brisbane bullets basketball",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,6 +397,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "ronda rousey age",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "ronda rousey fight",
       "intent": "informational",
       "demand": 58.0,
@@ -424,25 +424,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "ronda rousey age",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "ronda rousey wwe",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "blueface baby mamas",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +442,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "blueface and chrisean",
+      "keyword": "blueface baby mamas",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -470,6 +452,15 @@
     },
     {
       "keyword": "blueface and ashley",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "blueface and chrisean",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +514,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nicki minaj perfume",
+      "keyword": "nicki minaj instagram",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -532,7 +523,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "nicki minaj instagram",
+      "keyword": "nicki minaj perfume",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,15 +550,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sfo to phx",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "sfo flight delays",
       "intent": "informational",
       "demand": 58.0,
@@ -577,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sfo weather forecast",
+      "keyword": "sfo delays today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -586,7 +568,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sfo airport delays",
+      "keyword": "sfo flight status",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -694,7 +676,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "blueface kids",
+      "keyword": "blueface height",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -703,7 +685,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "blueface height",
+      "keyword": "blueface kids",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -721,7 +703,16 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "lola coffee",
+      "keyword": "lol worlds",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "lollapalooza 2027",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -739,7 +730,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "nicki minaj",
+      "keyword": "lola tung",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -748,7 +739,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "sfo airport",
+      "keyword": "nicki minaj",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -766,7 +757,25 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "sfo airport",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "sfo weather",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "sfo flights",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -910,15 +919,6 @@
       "learned_score": 38.2
     },
     {
-      "keyword": "loldle",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
-    },
-    {
       "keyword": "sfo",
       "intent": "informational",
       "demand": 46.0,
@@ -1005,7 +1005,7 @@
           "learned_score": 68.2
         },
         {
-          "keyword": "brisbane bullets roster",
+          "keyword": "brisbane bullets basketball",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1101,7 +1101,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "defense rankings week 17 ppr",
+          "keyword": "defense rankings week 17 espn",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1110,7 +1110,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "defense rankings week 17 espn",
+          "keyword": "defense rankings week 17 ppr",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1196,7 +1196,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "miles teller new movie",
+          "keyword": "miles teller net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1205,7 +1205,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "miles teller net worth",
+          "keyword": "miles teller new movie",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1282,7 +1282,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "princess kate christmas day moment",
+          "keyword": "princess kate supporting young royals",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1291,7 +1291,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "princess kate supporting young royals",
+          "keyword": "princess kate and georgina sperling",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1377,15 +1377,6 @@
           "learned_score": 61.0
         },
         {
-          "keyword": "sfo to phx",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "sfo flight delays",
           "intent": "informational",
           "demand": 58.0,
@@ -1395,7 +1386,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sfo weather forecast",
+          "keyword": "sfo delays today",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1404,22 +1395,13 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sfo airport delays",
+          "keyword": "sfo flight status",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        },
-        {
-          "keyword": "sfo airport",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         },
         {
           "keyword": "sfo delays",
@@ -1431,7 +1413,25 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "sfo airport",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "sfo weather",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "sfo flights",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1499,6 +1499,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "ronda rousey age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "ronda rousey fight",
           "intent": "informational",
           "demand": 58.0,
@@ -1509,15 +1518,6 @@
         },
         {
           "keyword": "ronda rousey record",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ronda rousey age",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1542,20 +1542,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "lolos chicken and waffles",
-      "cluster": [
-        {
-          "keyword": "lolos chicken and waffles",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
         }
       ]
     },
@@ -1608,7 +1594,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nicki minaj perfume",
+          "keyword": "nicki minaj instagram",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1617,7 +1603,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "nicki minaj instagram",
+          "keyword": "nicki minaj perfume",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1655,17 +1641,8 @@
       ]
     },
     {
-      "pillar": "blueface baby mamas",
+      "pillar": "blueface net worth",
       "cluster": [
-        {
-          "keyword": "blueface baby mamas",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "blueface net worth",
           "intent": "informational",
@@ -1676,7 +1653,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "blueface and chrisean",
+          "keyword": "blueface baby mamas",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1686,6 +1663,15 @@
         },
         {
           "keyword": "blueface and ashley",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "blueface and chrisean",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1721,7 +1707,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "blueface kids",
+          "keyword": "blueface height",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1730,7 +1716,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "blueface height",
+          "keyword": "blueface kids",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1780,7 +1766,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "lola coffee",
+          "keyword": "lola bunny",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1789,7 +1775,7 @@
           "learned_score": 45.4
         },
         {
-          "keyword": "lola bunny",
+          "keyword": "lola tung",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1805,6 +1791,43 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "lol worlds",
+      "cluster": [
+        {
+          "keyword": "lol worlds",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "lol",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "lollapalooza 2027",
+      "cluster": [
+        {
+          "keyword": "lollapalooza 2027",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1949,38 +1972,10 @@
       ]
     },
     {
-      "pillar": "lol",
-      "cluster": [
-        {
-          "keyword": "lol",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
       "pillar": "lolita",
       "cluster": [
         {
           "keyword": "lolita",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "loldle",
-      "cluster": [
-        {
-          "keyword": "loldle",
           "intent": "informational",
           "demand": 46.0,
           "competition": 80.0,
