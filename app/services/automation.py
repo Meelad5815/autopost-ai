@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.core.secrets import decrypt_secret, encrypt_secret, is_encrypted_secret
 from app.models import AutomationJob, PublishedPost, Site
+from app.services.post_tracking import extract_published_posts
 from app.services.usage import check_limit, increment_usage
 
 
@@ -74,10 +75,17 @@ def run_job(db: Session, job: AutomationJob) -> AutomationJob:
     if process.returncode == 0:
         job.status = 'success'
         job.output_summary = stdout
-        # Placeholder post record (real integration can parse wp_post_id from output/report)
-        post = PublishedPost(site_id=site.id, job_id=job.id, wp_post_id=0, title='Generated Post', url='')
-        db.add(post)
-        increment_usage(db, site.user_id, amount=1)
+        published = extract_published_posts(stdout)
+        for item in published:
+            db.add(PublishedPost(
+                site_id=site.id,
+                job_id=job.id,
+                wp_post_id=item['post_id'],
+                title=item['title'],
+                url=item['url'],
+            ))
+        if published:
+            increment_usage(db, site.user_id, amount=len(published))
         if site.is_active:
             schedule_next_job(db, site)
     else:
