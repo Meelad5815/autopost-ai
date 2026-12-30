@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import Any
 
 
-_REPORT_LINE = re.compile(r"^.*?Report:\\s*(.+?)\\s*$", re.MULTILINE)
+_REPORT_LINE = re.compile(r"^.*?Report:\s*(.+?)\s*$", re.MULTILINE)
 
 
 def extract_published_posts(stdout: str, base_dir: Path | None = None) -> list[dict[str, Any]]:
