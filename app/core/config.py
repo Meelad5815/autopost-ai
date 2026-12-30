@@ -1,5 +1,6 @@
 import os
 
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -8,13 +9,14 @@ class Settings(BaseSettings):
 
     app_name: str = 'Autopost SaaS Platform'
     environment: str = 'development'
-    debug: bool = True
+    debug: bool = False
 
     database_url: str = 'sqlite:///./saas.db'
     jwt_secret_key: str = 'change-me'
     jwt_algorithm: str = 'HS256'
     jwt_expire_minutes: int = 60 * 24
     jwt_refresh_expire_minutes: int = 60 * 24 * 30
+    site_secret_encryption_key: str = ''
     google_client_id: str = ''
     google_client_secret: str = ''
     auth_frontend_success_url: str = ''
@@ -31,6 +33,17 @@ class Settings(BaseSettings):
     free_posts_limit: int = 10
     pro_posts_limit: int = 200
     agency_posts_limit: int = 2000
+
+    @model_validator(mode='after')
+    def validate_production_security(self):
+        if self.environment.strip().lower() in {'production', 'prod'}:
+            if len(self.jwt_secret_key) < 32 or self.jwt_secret_key == 'change-me':
+                raise ValueError('Production requires a strong JWT_SECRET_KEY (at least 32 characters).')
+            if self.debug:
+                raise ValueError('DEBUG must be false in production.')
+            if len(self.site_secret_encryption_key) < 32:
+                raise ValueError('Production requires SITE_SECRET_ENCRYPTION_KEY (at least 32 characters).')
+        return self
 
 
 def _resolve_database_url() -> str:
