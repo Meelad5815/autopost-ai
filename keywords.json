@@ -136,15 +136,6 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "frontier airlines customer service number",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
       "keyword": "letitia wright leaving secret wars",
       "intent": "informational",
       "demand": 70.0,
@@ -152,15 +143,6 @@
       "ranking_probability": 67.0,
       "learning_boost": 0.0,
       "learned_score": 67.0
-    },
-    {
-      "keyword": "frontier airlines reviews",
-      "intent": "commercial",
-      "demand": 70.0,
-      "competition": 60.0,
-      "ranking_probability": 61.0,
-      "learning_boost": 0.0,
-      "learned_score": 61.0
     },
     {
       "keyword": "steelers release michael badgley",
@@ -182,6 +164,15 @@
     },
     {
       "keyword": "abdul el-sayed health committee",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "kristen bell dax shepard",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -253,6 +244,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "frontier airlines phx terminal",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "frontier airlines phone number",
       "intent": "informational",
       "demand": 64.0,
@@ -262,7 +262,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines bomb threat",
+      "keyword": "frontier airlines check in",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "frontier airlines flight status",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "frontier airlines phoenix terminal",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -343,25 +361,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "letitia wright net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "letitia wright black panther",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "sf weather 10 day",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -487,15 +487,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell kids",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "beyonce songs list",
       "intent": "informational",
       "demand": 58.0,
@@ -559,15 +550,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "frontier airlines flights",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "frontier airlines careers",
       "intent": "informational",
       "demand": 58.0,
@@ -577,7 +559,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "frontier airlines bomb",
+      "keyword": "frontier airlines phoenix",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,6 +604,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "letitia wright marvel",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "letitia wright partner",
       "intent": "informational",
       "demand": 58.0,
@@ -631,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "letitia wright height",
+      "keyword": "letitia wright husband",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,15 +676,6 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "sf weather news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
       "keyword": "sf weather warning",
       "intent": "informational",
       "demand": 58.0,
@@ -704,6 +686,24 @@
     },
     {
       "keyword": "sf weather radar",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "sf weather news",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "sf weather nye",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -748,6 +748,15 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "beyonce phoenix",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "beyonce age",
       "intent": "informational",
       "demand": 52.0,
@@ -766,15 +775,6 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "beyonce albums",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
       "keyword": "beyonce hits",
       "intent": "informational",
       "demand": 52.0,
@@ -784,7 +784,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "beyonce kids",
+      "keyword": "beyonce albums",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -852,6 +852,15 @@
           "learned_score": 70.0
         },
         {
+          "keyword": "kristen bell dax shepard",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
           "keyword": "kristen bell net worth",
           "intent": "informational",
           "demand": 64.0,
@@ -898,15 +907,6 @@
         },
         {
           "keyword": "kristen bell show",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell kids",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1256,25 +1256,16 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "frontier airlines customer service number",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "frontier airlines reviews",
-          "intent": "commercial",
-          "demand": 70.0,
-          "competition": 60.0,
-          "ranking_probability": 61.0,
-          "learning_boost": 0.0,
-          "learned_score": 61.0
-        },
-        {
           "keyword": "frontier airlines customer service",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "frontier airlines phx terminal",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1292,7 +1283,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines bomb threat",
+          "keyword": "frontier airlines check in",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1301,13 +1292,22 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines flights",
+          "keyword": "frontier airlines flight status",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
           "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "frontier airlines phoenix terminal",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "frontier airlines careers",
@@ -1319,7 +1319,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "frontier airlines bomb",
+          "keyword": "frontier airlines phoenix",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1352,15 +1352,6 @@
         },
         {
           "keyword": "letitia wright secret wars",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "letitia wright net worth",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1405,6 +1396,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "letitia wright marvel",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "letitia wright partner",
           "intent": "informational",
           "demand": 58.0,
@@ -1414,7 +1414,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright height",
+          "keyword": "letitia wright husband",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1529,17 +1529,103 @@
       ]
     },
     {
-      "pillar": "sf weather 10 day",
+      "pillar": "beyonce songs list",
       "cluster": [
         {
-          "keyword": "sf weather 10 day",
+          "keyword": "beyonce songs list",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 52.6
         },
+        {
+          "keyword": "beyonce net worth",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "beyonce beekeeper box",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "beyonce songs",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce phoenix",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce age",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce movies",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce hits",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce albums",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "beyonce",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
+      "pillar": "sf weather forecast",
+      "cluster": [
         {
           "keyword": "sf weather forecast",
           "intent": "informational",
@@ -1586,15 +1672,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "sf weather news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "sf weather warning",
           "intent": "informational",
           "demand": 58.0,
@@ -1613,6 +1690,24 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "sf weather news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "sf weather nye",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "sf weather",
           "intent": "informational",
           "demand": 52.0,
@@ -1620,101 +1715,6 @@
           "ranking_probability": 45.4,
           "learning_boost": 0.0,
           "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "beyonce songs list",
-      "cluster": [
-        {
-          "keyword": "beyonce songs list",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce net worth",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce beekeeper box",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce songs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce age",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce movies",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce albums",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce hits",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce kids",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     }
