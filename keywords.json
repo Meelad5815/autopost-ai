@@ -1,16 +1,205 @@
 {
   "keywords": [
     {
-      "keyword": "kristen bell do you want to build a snowman lyrics",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 10.0,
-      "ranking_probability": 76.0,
+      "keyword": "best fireworks for new year's near me",
+      "intent": "commercial",
+      "demand": 82.0,
+      "competition": 20.0,
+      "ranking_probability": 81.4,
       "learning_boost": 0.0,
-      "learned_score": 76.0
+      "learned_score": 81.4
     },
     {
-      "keyword": "saudi pro league top scorers",
+      "keyword": "hurricanes vs red wings last 10 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 20.0,
+      "ranking_probability": 81.4,
+      "learning_boost": 0.0,
+      "learned_score": 81.4
+    },
+    {
+      "keyword": "spurs game today how to watch",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "hurricanes vs red wings last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "hurricanes vs red wings score prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "hurricanes vs red wings prediction pickdawgz",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "canadiens vs lightning last 10 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "canadiens vs lightning last 5 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "penguins vs senators where to watch",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "penguins vs senators last 10 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "penguins vs senators last 5 games",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 30.0,
+      "ranking_probability": 78.4,
+      "learning_boost": 0.0,
+      "learned_score": 78.4
+    },
+    {
+      "keyword": "grand theft auto 1 review",
+      "intent": "commercial",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "naz reid stats vs spurs",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs red wings prediction",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs red wings odds",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs red wings tickets",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs red wings score",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "hurricanes vs red wings 2025",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "canadiens vs lightning last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "canadiens vs lightning game 7",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "canadiens vs lightning last 10",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "penguins vs senators last game",
+      "intent": "informational",
+      "demand": 82.0,
+      "competition": 40.0,
+      "ranking_probability": 75.4,
+      "learning_boost": 0.0,
+      "learned_score": 75.4
+    },
+    {
+      "keyword": "penguins vs senators game 7",
       "intent": "informational",
       "demand": 82.0,
       "competition": 40.0,
@@ -28,7 +217,43 @@
       "learned_score": 73.0
     },
     {
-      "keyword": "jonesboro mayor donya sartor democrat or republican",
+      "keyword": "fireworks for new years near me tonight",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "fireworks for new years near me free",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "fireworks for new years eve near me",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "fireworks show for new years near me",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 20.0,
+      "ranking_probability": 73.0,
+      "learning_boost": 0.0,
+      "learned_score": 73.0
+    },
+    {
+      "keyword": "fireworks for new years 2026 near me",
       "intent": "informational",
       "demand": 70.0,
       "competition": 20.0,
@@ -55,7 +280,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "steelers who did they lose to",
+      "keyword": "grand theft auto vi likeness lawsuit",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -64,7 +289,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "jonesboro georgia mayor donya sartor was",
+      "keyword": "fireworks for new years near me",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -73,7 +298,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "kristen bell movies and tv shows",
+      "keyword": "fireworks for new years around me",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -82,13 +307,121 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "saudi pro league table 2023 24",
+      "keyword": "firecrackers for new year near me",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
       "ranking_probability": 70.0,
       "learning_boost": 0.0,
       "learned_score": 70.0
+    },
+    {
+      "keyword": "new year's fireworks display near me",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 30.0,
+      "ranking_probability": 70.0,
+      "learning_boost": 0.0,
+      "learned_score": 70.0
+    },
+    {
+      "keyword": "grayson allen vs spurs",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "naz reid vs spurs",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "hurricanes vs red wings",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "canadiens vs lightning prediction",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "canadiens vs lightning live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "canadiens vs lightning 2026",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "canadiens vs lightning fight",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "penguins vs senators prediction",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "penguins vs senators live",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "penguins vs senators tickets",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
+      "keyword": "penguins vs senators history",
+      "intent": "informational",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
     },
     {
       "keyword": "wordpress website price in pakistan",
@@ -100,7 +433,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "jonesboro mayor donya sartor age",
+      "keyword": "trump reflecting pool speech photos",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -109,7 +442,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "jonesboro ga mayor donya sartor",
+      "keyword": "trump reflecting pool speech video",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -118,7 +451,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "california storms flooding san francisco",
+      "keyword": "spurs game today what channel",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -127,7 +460,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "frontier airlines go wild pass",
+      "keyword": "spurs game today on tv",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -136,7 +469,7 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "letitia wright leaving secret wars",
+      "keyword": "naz reid last 10 games",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -145,7 +478,25 @@
       "learned_score": 67.0
     },
     {
-      "keyword": "steelers release michael badgley",
+      "keyword": "canadiens vs lightning",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "penguins vs senators",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 60.0,
+      "ranking_probability": 61.0,
+      "learning_boost": 0.0,
+      "learned_score": 61.0
+    },
+    {
+      "keyword": "trump reflecting pool contractor",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -154,7 +505,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jonesboro mayor donya sartor",
+      "keyword": "trump reflecting pool speech",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -163,7 +514,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "abdul el-sayed health committee",
+      "keyword": "trump reflecting pool image",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -172,7 +523,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kristen bell dax shepard",
+      "keyword": "trump reflecting pool reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -181,7 +532,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "kristen bell net worth",
+      "keyword": "trump reflecting pool today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -190,7 +541,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "california storm flooding fresno",
+      "keyword": "trump reflecting pool rename",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -199,7 +550,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "california storm flooding today",
+      "keyword": "trump reflecting pool algae",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -208,7 +559,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "california storms flooding map",
+      "keyword": "grand theft auto laws",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -217,7 +568,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "california weather flooding today",
+      "keyword": "spurs game today score",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -226,7 +577,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "california flash flooding map",
+      "keyword": "spurs game today time",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -235,7 +586,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines customer service",
+      "keyword": "spurs game today streaming",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -244,7 +595,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines phx terminal",
+      "keyword": "spurs game today soccer",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -253,7 +604,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines phone number",
+      "keyword": "spurs game today tottenham",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -262,7 +613,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines check in",
+      "keyword": "spurs game today stats",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -271,7 +622,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines flight status",
+      "keyword": "troy basketball prediction today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -280,7 +631,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "frontier airlines phoenix terminal",
+      "keyword": "troy basketball game today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -289,7 +640,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "saudi pro league stats",
+      "keyword": "naz reid trade rumors",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -298,79 +649,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "saudi pro league players",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "saudi pro league standings",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "saudi pro league table",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "saudi pro league rankings",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "saudi pro league matches",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "saudi pro league prediction",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "letitia wright secret wars",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "letitia wright black panther",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "abdul el-sayed wife",
+      "keyword": "grayson allen stats",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -379,7 +658,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed height",
+      "keyword": "grayson allen contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -388,7 +667,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed polls",
+      "keyword": "grayson allen wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -397,7 +676,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed parents",
+      "keyword": "grayson allen trade",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -406,7 +685,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed religion",
+      "keyword": "grayson allen age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -415,7 +694,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed ethnicity",
+      "keyword": "grayson allen duke",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -424,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed doctor",
+      "keyword": "grayson allen teams",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -433,7 +712,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "abdul el-sayed grandparents",
+      "keyword": "grayson allen college",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -442,7 +721,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell husband",
+      "keyword": "trump reflecting pool",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -451,7 +730,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell age",
+      "keyword": "spurs game today",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -460,7 +739,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell movies",
+      "keyword": "troy basketball prediction",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -469,7 +748,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell height",
+      "keyword": "troy basketball schedule",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -478,7 +757,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "kristen bell show",
+      "keyword": "troy basketball roster",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -487,7 +766,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "beyonce songs list",
+      "keyword": "troy basketball coach",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -496,7 +775,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "beyonce net worth",
+      "keyword": "troy basketball score",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -505,7 +784,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "beyonce beekeeper box",
+      "keyword": "troy basketball espn",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -514,7 +793,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "california storm flooding",
+      "keyword": "troy basketball record",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -523,7 +802,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "california flash flooding",
+      "keyword": "naz reid stats",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -532,7 +811,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "california weather flooding",
+      "keyword": "naz reid trade",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -541,7 +820,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "california rain flooding",
+      "keyword": "naz reid contract",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,7 +829,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "frontier airlines careers",
+      "keyword": "naz reid height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -559,7 +838,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "frontier airlines phoenix",
+      "keyword": "naz reid age",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -568,151 +847,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "saudi pro league",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright wife",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright movies",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright controversy",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright marvel",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright partner",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "letitia wright husband",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather forecast",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather today",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather tomorrow",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather now",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather hourly",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather warning",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather radar",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather news",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "sf weather nye",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "steelers releases",
+      "keyword": "grayson allen",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -721,7 +856,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "abdul el-sayed",
+      "keyword": "troy basketball",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -730,206 +865,71 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "kristen bell",
+      "keyword": "naz reid",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
       "ranking_probability": 45.4,
       "learning_boost": 0.0,
       "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce songs",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce phoenix",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce age",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce movies",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce hits",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce albums",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "frontier airlines",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "letitia wright",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "sf weather",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "beyonce",
-      "intent": "informational",
-      "demand": 46.0,
-      "competition": 80.0,
-      "ranking_probability": 38.2,
-      "learning_boost": 0.0,
-      "learned_score": 38.2
     }
   ],
   "clusters": [
     {
-      "pillar": "kristen bell do you want to build a snowman lyrics",
+      "pillar": "best fireworks for new year's near me",
       "cluster": [
         {
-          "keyword": "kristen bell do you want to build a snowman lyrics",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 10.0,
-          "ranking_probability": 76.0,
+          "keyword": "best fireworks for new year's near me",
+          "intent": "commercial",
+          "demand": 82.0,
+          "competition": 20.0,
+          "ranking_probability": 81.4,
           "learning_boost": 0.0,
-          "learned_score": 76.0
-        },
-        {
-          "keyword": "kristen bell movies and tv shows",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "kristen bell dax shepard",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kristen bell net worth",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "kristen bell husband",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell show",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "kristen bell",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
+          "learned_score": 81.4
         }
       ]
     },
     {
-      "pillar": "saudi pro league top scorers",
+      "pillar": "hurricanes vs red wings last 10 games",
       "cluster": [
         {
-          "keyword": "saudi pro league top scorers",
+          "keyword": "hurricanes vs red wings last 10 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 20.0,
+          "ranking_probability": 81.4,
+          "learning_boost": 0.0,
+          "learned_score": 81.4
+        },
+        {
+          "keyword": "hurricanes vs red wings last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "hurricanes vs red wings score prediction",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "hurricanes vs red wings prediction pickdawgz",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "hurricanes vs red wings prediction",
           "intent": "informational",
           "demand": 82.0,
           "competition": 40.0,
@@ -938,7 +938,351 @@
           "learned_score": 75.4
         },
         {
-          "keyword": "saudi pro league table 2023 24",
+          "keyword": "hurricanes vs red wings odds",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "hurricanes vs red wings tickets",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "hurricanes vs red wings score",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "hurricanes vs red wings 2025",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "hurricanes vs red wings",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        }
+      ]
+    },
+    {
+      "pillar": "spurs game today how to watch",
+      "cluster": [
+        {
+          "keyword": "spurs game today how to watch",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "spurs game today what channel",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spurs game today on tv",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "spurs game today score",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today time",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today streaming",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today soccer",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today tottenham",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today stats",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "spurs game today",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "canadiens vs lightning last 10 games",
+      "cluster": [
+        {
+          "keyword": "canadiens vs lightning last 10 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "canadiens vs lightning last 5 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "canadiens vs lightning last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "canadiens vs lightning game 7",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "canadiens vs lightning last 10",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "canadiens vs lightning prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "canadiens vs lightning live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "canadiens vs lightning 2026",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "canadiens vs lightning fight",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "canadiens vs lightning",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
+      "pillar": "penguins vs senators where to watch",
+      "cluster": [
+        {
+          "keyword": "penguins vs senators where to watch",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "penguins vs senators last 10 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "penguins vs senators last 5 games",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 30.0,
+          "ranking_probability": 78.4,
+          "learning_boost": 0.0,
+          "learned_score": 78.4
+        },
+        {
+          "keyword": "penguins vs senators last game",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "penguins vs senators game 7",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "penguins vs senators prediction",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "penguins vs senators live",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "penguins vs senators tickets",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "penguins vs senators history",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "penguins vs senators",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 60.0,
+          "ranking_probability": 61.0,
+          "learning_boost": 0.0,
+          "learned_score": 61.0
+        }
+      ]
+    },
+    {
+      "pillar": "grand theft auto 1 review",
+      "cluster": [
+        {
+          "keyword": "grand theft auto 1 review",
+          "intent": "commercial",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "grand theft auto vi likeness lawsuit",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -947,7 +1291,48 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "saudi pro league stats",
+          "keyword": "grand theft auto laws",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        }
+      ]
+    },
+    {
+      "pillar": "naz reid stats vs spurs",
+      "cluster": [
+        {
+          "keyword": "naz reid stats vs spurs",
+          "intent": "informational",
+          "demand": 82.0,
+          "competition": 40.0,
+          "ranking_probability": 75.4,
+          "learning_boost": 0.0,
+          "learned_score": 75.4
+        },
+        {
+          "keyword": "naz reid vs spurs",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "naz reid last 10 games",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "naz reid trade rumors",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -956,67 +1341,58 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "saudi pro league players",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league standings",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league table",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league rankings",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league matches",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league prediction",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "saudi pro league",
+          "keyword": "naz reid stats",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
+        },
+        {
+          "keyword": "naz reid trade",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "naz reid contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "naz reid height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "naz reid age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "naz reid",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
         }
       ]
     },
@@ -1035,10 +1411,10 @@
       ]
     },
     {
-      "pillar": "jonesboro mayor donya sartor democrat or republican",
+      "pillar": "fireworks for new years near me tonight",
       "cluster": [
         {
-          "keyword": "jonesboro mayor donya sartor democrat or republican",
+          "keyword": "fireworks for new years near me tonight",
           "intent": "informational",
           "demand": 70.0,
           "competition": 20.0,
@@ -1047,7 +1423,43 @@
           "learned_score": 73.0
         },
         {
-          "keyword": "jonesboro georgia mayor donya sartor was",
+          "keyword": "fireworks for new years near me free",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "fireworks for new years eve near me",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "fireworks show for new years near me",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "fireworks for new years 2026 near me",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 20.0,
+          "ranking_probability": 73.0,
+          "learning_boost": 0.0,
+          "learned_score": 73.0
+        },
+        {
+          "keyword": "fireworks for new years near me",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
@@ -1056,31 +1468,13 @@
           "learned_score": 70.0
         },
         {
-          "keyword": "jonesboro mayor donya sartor age",
+          "keyword": "fireworks for new years around me",
           "intent": "informational",
           "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
           "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "jonesboro ga mayor donya sartor",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "jonesboro mayor donya sartor",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 70.0
         }
       ]
     },
@@ -1117,28 +1511,119 @@
       ]
     },
     {
-      "pillar": "steelers who did they lose to",
+      "pillar": "firecrackers for new year near me",
       "cluster": [
         {
-          "keyword": "steelers who did they lose to",
+          "keyword": "firecrackers for new year near me",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
           "ranking_probability": 70.0,
           "learning_boost": 0.0,
           "learned_score": 70.0
-        },
+        }
+      ]
+    },
+    {
+      "pillar": "new year's fireworks display near me",
+      "cluster": [
         {
-          "keyword": "steelers release michael badgley",
+          "keyword": "new year's fireworks display near me",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 30.0,
+          "ranking_probability": 70.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 70.0
+        }
+      ]
+    },
+    {
+      "pillar": "grayson allen vs spurs",
+      "cluster": [
+        {
+          "keyword": "grayson allen vs spurs",
+          "intent": "informational",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
         },
         {
-          "keyword": "steelers releases",
+          "keyword": "grayson allen stats",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen contract",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen wife",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen trade",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen duke",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen teams",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen college",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "grayson allen",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1149,10 +1634,10 @@
       ]
     },
     {
-      "pillar": "california storms flooding san francisco",
+      "pillar": "trump reflecting pool speech photos",
       "cluster": [
         {
-          "keyword": "california storms flooding san francisco",
+          "keyword": "trump reflecting pool speech photos",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1161,93 +1646,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "california storm flooding fresno",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "california storm flooding today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "california storms flooding map",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "california weather flooding today",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "california flash flooding map",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "california storm flooding",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "california flash flooding",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "california weather flooding",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "california rain flooding",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "frontier airlines go wild pass",
-      "cluster": [
-        {
-          "keyword": "frontier airlines go wild pass",
+          "keyword": "trump reflecting pool speech video",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1256,7 +1655,7 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "frontier airlines customer service",
+          "keyword": "trump reflecting pool contractor",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1265,7 +1664,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines phx terminal",
+          "keyword": "trump reflecting pool speech",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1274,7 +1673,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines phone number",
+          "keyword": "trump reflecting pool image",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1283,7 +1682,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines check in",
+          "keyword": "trump reflecting pool reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1292,7 +1691,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines flight status",
+          "keyword": "trump reflecting pool today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1301,7 +1700,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines phoenix terminal",
+          "keyword": "trump reflecting pool rename",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1310,48 +1709,30 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "frontier airlines careers",
+          "keyword": "trump reflecting pool algae",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "trump reflecting pool",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        },
-        {
-          "keyword": "frontier airlines phoenix",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "frontier airlines",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
     {
-      "pillar": "letitia wright leaving secret wars",
+      "pillar": "troy basketball prediction today",
       "cluster": [
         {
-          "keyword": "letitia wright leaving secret wars",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "letitia wright secret wars",
+          "keyword": "troy basketball prediction today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1360,7 +1741,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "letitia wright black panther",
+          "keyword": "troy basketball game today",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1369,7 +1750,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "letitia wright wife",
+          "keyword": "troy basketball prediction",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1378,7 +1759,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright movies",
+          "keyword": "troy basketball schedule",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1387,7 +1768,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright controversy",
+          "keyword": "troy basketball roster",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1396,7 +1777,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright marvel",
+          "keyword": "troy basketball coach",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1405,7 +1786,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright partner",
+          "keyword": "troy basketball score",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1414,7 +1795,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright husband",
+          "keyword": "troy basketball espn",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1423,30 +1804,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "letitia wright",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "abdul el-sayed health committee",
-      "cluster": [
-        {
-          "keyword": "abdul el-sayed health committee",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "abdul el-sayed wife",
+          "keyword": "troy basketball record",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1455,260 +1813,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "abdul el-sayed height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed polls",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed parents",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed religion",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed ethnicity",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed doctor",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed grandparents",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "abdul el-sayed",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "beyonce songs list",
-      "cluster": [
-        {
-          "keyword": "beyonce songs list",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce net worth",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce beekeeper box",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "beyonce songs",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce phoenix",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce age",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce movies",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce hits",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce albums",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "beyonce",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "sf weather forecast",
-      "cluster": [
-        {
-          "keyword": "sf weather forecast",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather today",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather tomorrow",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather now",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather hourly",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather warning",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather radar",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather news",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather nye",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "sf weather",
+          "keyword": "troy basketball",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
