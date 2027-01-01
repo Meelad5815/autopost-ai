@@ -82,16 +82,7 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "democrats running for ca governor 2026",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
-      "keyword": "wake forest coaches going to michigan",
+      "keyword": "democrats running for office in iowa",
       "intent": "informational",
       "demand": 70.0,
       "competition": 30.0,
@@ -244,7 +235,34 @@
       "learned_score": 67.0
     },
     {
+      "keyword": "pat mcafee show live today",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "wake forest football stadium capacity",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
       "keyword": "wake forest football schedule 2026",
+      "intent": "informational",
+      "demand": 70.0,
+      "competition": 40.0,
+      "ranking_probability": 67.0,
+      "learning_boost": 0.0,
+      "learned_score": 67.0
+    },
+    {
+      "keyword": "democrats running in iowa 2026",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -263,15 +281,6 @@
     },
     {
       "keyword": "democrats take control of congress",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "democrats running for president 2028",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -334,7 +343,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "jensen huang leather jacket",
+      "keyword": "pat mcafee net worth",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -352,16 +361,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "pat mcafee net worth",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "pat mcafee mosquito bowl",
+      "keyword": "mahhi vij father age",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -388,7 +388,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "mahhi vij father age",
+      "keyword": "wake forest football schedule",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -397,7 +397,25 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wake forest football schedule",
+      "keyword": "wake forest football stadium",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "wake forest football location",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "wake forest football score",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -424,33 +442,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wake forest football score",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "wake forest football roster",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "wake forest football location",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "wake forest football record",
       "intent": "informational",
       "demand": 64.0,
@@ -460,7 +451,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wake forest football stadium",
+      "keyword": "democrats running in iowa",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -496,7 +487,25 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "wake forest coaching candidates",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "wake forest coach football",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
+      "keyword": "wake forest coach today",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -514,7 +523,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wake forest coaching candidates",
+      "keyword": "wake forest coach salary",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -523,7 +532,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "wake forest coach salary",
+      "keyword": "debt to income ratio",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -577,6 +586,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "jensen huang memes",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "pat mcafee wife",
       "intent": "informational",
       "demand": 58.0,
@@ -604,7 +622,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pat mcafee age",
+      "keyword": "pat mcafee salary",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -622,7 +640,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "pat mcafee salary",
+      "keyword": "pat mcafee movie",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -649,25 +667,25 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "mahhi vij news",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
+      "keyword": "mahhi vij dad",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "mahi vij young",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mahi vij divorce",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "mahi vij height",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -685,7 +703,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "democrats student loans",
+      "keyword": "democrats in iowa",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -766,16 +784,7 @@
       "learned_score": 45.4
     },
     {
-      "keyword": "democrats midterms",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "democrats news",
+      "keyword": "democrats 2028",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -803,15 +812,6 @@
     },
     {
       "keyword": "debt clock",
-      "intent": "informational",
-      "demand": 52.0,
-      "competition": 70.0,
-      "ranking_probability": 45.4,
-      "learning_boost": 0.0,
-      "learned_score": 45.4
-    },
-    {
-      "keyword": "debt crisis",
       "intent": "informational",
       "demand": 52.0,
       "competition": 70.0,
@@ -1094,16 +1094,25 @@
       ]
     },
     {
-      "pillar": "democrats running for ca governor 2026",
+      "pillar": "democrats running for office in iowa",
       "cluster": [
         {
-          "keyword": "democrats running for ca governor 2026",
+          "keyword": "democrats running for office in iowa",
           "intent": "informational",
           "demand": 70.0,
           "competition": 30.0,
           "ranking_probability": 70.0,
           "learning_boost": 0.0,
           "learned_score": 70.0
+        },
+        {
+          "keyword": "democrats running in iowa 2026",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
         },
         {
           "keyword": "democrats running for congress 2026",
@@ -1124,15 +1133,6 @@
           "learned_score": 67.0
         },
         {
-          "keyword": "democrats running for president 2028",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
           "keyword": "democrats vs republicans",
           "intent": "informational",
           "demand": 70.0,
@@ -1140,6 +1140,15 @@
           "ranking_probability": 61.0,
           "learning_boost": 0.0,
           "learned_score": 61.0
+        },
+        {
+          "keyword": "democrats running in iowa",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
         },
         {
           "keyword": "democrats blue or red",
@@ -1151,7 +1160,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "democrats student loans",
+          "keyword": "democrats in iowa",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1160,16 +1169,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "democrats midterms",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "democrats news",
+          "keyword": "democrats 2028",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1185,191 +1185,6 @@
           "ranking_probability": 38.2,
           "learning_boost": 0.0,
           "learned_score": 38.2
-        }
-      ]
-    },
-    {
-      "pillar": "wake forest coaches going to michigan",
-      "cluster": [
-        {
-          "keyword": "wake forest coaches going to michigan",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "wake forest football schedule 2026",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "wake forest coach to michigan",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "wake forest coaching staff football",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "wake forest football schedule",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football coach",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football game",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football score",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football roster",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football location",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football record",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football stadium",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coaching staff",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coach leaving",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coach football",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coaching search",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coaching candidates",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest coach salary",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "wake forest football",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "wake forest coach",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
         }
       ]
     },
@@ -1396,15 +1211,6 @@
         },
         {
           "keyword": "jensen huang affair partners",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "jensen huang leather jacket",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1458,6 +1264,15 @@
           "learned_score": 52.6
         },
         {
+          "keyword": "jensen huang memes",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
           "keyword": "jensen huang",
           "intent": "informational",
           "demand": 52.0,
@@ -1483,16 +1298,16 @@
       ]
     },
     {
-      "pillar": "pat mcafee tulsa king",
+      "pillar": "pat mcafee show live today",
       "cluster": [
         {
-          "keyword": "pat mcafee tulsa king",
+          "keyword": "pat mcafee show live today",
           "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
           "learning_boost": 0.0,
-          "learned_score": 59.8
+          "learned_score": 67.0
         },
         {
           "keyword": "pat mcafee net worth",
@@ -1504,7 +1319,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "pat mcafee mosquito bowl",
+          "keyword": "pat mcafee tulsa king",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1540,7 +1355,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pat mcafee age",
+          "keyword": "pat mcafee salary",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1558,7 +1373,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "pat mcafee salary",
+          "keyword": "pat mcafee movie",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1568,6 +1383,241 @@
         },
         {
           "keyword": "pat mcafee",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "wake forest football stadium capacity",
+      "cluster": [
+        {
+          "keyword": "wake forest football stadium capacity",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "wake forest football schedule 2026",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "wake forest coach to michigan",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "wake forest coaching staff football",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "wake forest football schedule",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football stadium",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football location",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football score",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football coach",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football game",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football record",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coaching staff",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coach leaving",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coaching candidates",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coach football",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coach today",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coaching search",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest coach salary",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "wake forest football",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "wake forest coach",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        }
+      ]
+    },
+    {
+      "pillar": "mahhi vij father age",
+      "cluster": [
+        {
+          "keyword": "mahhi vij father age",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "mahhi vij father",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mahhi vij news",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mahhi vij dad",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "mahhi vij",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1617,24 +1667,6 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "mahi vij divorce",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mahi vij height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
           "keyword": "mahi vij",
           "intent": "informational",
           "demand": 52.0,
@@ -1646,10 +1678,10 @@
       ]
     },
     {
-      "pillar": "mahhi vij father age",
+      "pillar": "debt to income ratio",
       "cluster": [
         {
-          "keyword": "mahhi vij father age",
+          "keyword": "debt to income ratio",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1657,29 +1689,6 @@
           "learning_boost": 0.0,
           "learned_score": 59.8
         },
-        {
-          "keyword": "mahhi vij father",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "mahhi vij",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        }
-      ]
-    },
-    {
-      "pillar": "debt consolidation loan",
-      "cluster": [
         {
           "keyword": "debt consolidation loan",
           "intent": "informational",
@@ -1727,15 +1736,6 @@
         },
         {
           "keyword": "debt clock",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "debt crisis",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
