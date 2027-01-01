@@ -28,15 +28,6 @@
       "learned_score": 70.0
     },
     {
-      "keyword": "elle fanning movies and tv shows",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 30.0,
-      "ranking_probability": 70.0,
-      "learning_boost": 0.0,
-      "learned_score": 70.0
-    },
-    {
       "keyword": "star wars starfighter trailer release date",
       "intent": "informational",
       "demand": 70.0,
@@ -64,6 +55,15 @@
       "learned_score": 70.0
     },
     {
+      "keyword": "blade runner 2099 review",
+      "intent": "commercial",
+      "demand": 76.0,
+      "competition": 50.0,
+      "ranking_probability": 68.2,
+      "learning_boost": 0.0,
+      "learned_score": 68.2
+    },
+    {
       "keyword": "wordpress website price in pakistan",
       "intent": "informational",
       "demand": 70.0,
@@ -74,15 +74,6 @@
     },
     {
       "keyword": "ryan gosling project hail mary",
-      "intent": "informational",
-      "demand": 70.0,
-      "competition": 40.0,
-      "ranking_probability": 67.0,
-      "learning_boost": 0.0,
-      "learned_score": 67.0
-    },
-    {
-      "keyword": "ryan gosling and eva mendes",
       "intent": "informational",
       "demand": 70.0,
       "competition": 40.0,
@@ -208,6 +199,15 @@
       "learned_score": 59.8
     },
     {
+      "keyword": "ryan gosling eva mendes",
+      "intent": "informational",
+      "demand": 64.0,
+      "competition": 50.0,
+      "ranking_probability": 59.8,
+      "learning_boost": 0.0,
+      "learned_score": 59.8
+    },
+    {
       "keyword": "elle fanning hunger games",
       "intent": "informational",
       "demand": 64.0,
@@ -280,7 +280,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "star wars starfighter director",
+      "keyword": "star wars starfighter reddit",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -388,24 +388,6 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "ktvb potato drop live",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
-      "keyword": "ktvb idaho potato drop",
-      "intent": "informational",
-      "demand": 64.0,
-      "competition": 50.0,
-      "ranking_probability": 59.8,
-      "learning_boost": 0.0,
-      "learned_score": 59.8
-    },
-    {
       "keyword": "stranger things season 5",
       "intent": "informational",
       "demand": 64.0,
@@ -442,7 +424,7 @@
       "learned_score": 59.8
     },
     {
-      "keyword": "stranger things season 3",
+      "keyword": "stranger things characters niche",
       "intent": "informational",
       "demand": 64.0,
       "competition": 50.0,
@@ -461,15 +443,6 @@
     },
     {
       "keyword": "blade runner 2049",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "bladensburg high school",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -550,6 +523,15 @@
       "learned_score": 52.6
     },
     {
+      "keyword": "elle fanning boyfriend",
+      "intent": "informational",
+      "demand": 58.0,
+      "competition": 60.0,
+      "ranking_probability": 52.6,
+      "learning_boost": 0.0,
+      "learned_score": 52.6
+    },
+    {
       "keyword": "elle fanning fiance",
       "intent": "informational",
       "demand": 58.0,
@@ -559,7 +541,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "elle fanning boyfriend",
+      "keyword": "elle fanning sister",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -631,7 +613,7 @@
       "learned_score": 52.6
     },
     {
-      "keyword": "willem dafoe height",
+      "keyword": "willem dafoe wife",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -731,24 +713,6 @@
     },
     {
       "keyword": "space needle fireworks",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "ktvb potato drop",
-      "intent": "informational",
-      "demand": 58.0,
-      "competition": 60.0,
-      "ranking_probability": 52.6,
-      "learning_boost": 0.0,
-      "learned_score": 52.6
-    },
-    {
-      "keyword": "ktvb ball drop",
       "intent": "informational",
       "demand": 58.0,
       "competition": 60.0,
@@ -910,6 +874,33 @@
       "learned_score": 45.4
     },
     {
+      "keyword": "ktvb idaho",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ktvb schedule",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
+      "keyword": "ktvb tv",
+      "intent": "informational",
+      "demand": 52.0,
+      "competition": 70.0,
+      "ranking_probability": 45.4,
+      "learning_boost": 0.0,
+      "learned_score": 45.4
+    },
+    {
       "keyword": "stranger things",
       "intent": "informational",
       "demand": 52.0,
@@ -929,6 +920,15 @@
     },
     {
       "keyword": "ktvb",
+      "intent": "informational",
+      "demand": 46.0,
+      "competition": 80.0,
+      "ranking_probability": 38.2,
+      "learning_boost": 0.0,
+      "learned_score": 38.2
+    },
+    {
+      "keyword": "ktvu",
       "intent": "informational",
       "demand": 46.0,
       "competition": 80.0,
@@ -981,101 +981,6 @@
           "ranking_probability": 67.0,
           "learning_boost": 0.0,
           "learned_score": 67.0
-        }
-      ]
-    },
-    {
-      "pillar": "elle fanning movies and tv shows",
-      "cluster": [
-        {
-          "keyword": "elle fanning movies and tv shows",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 30.0,
-          "ranking_probability": 70.0,
-          "learning_boost": 0.0,
-          "learned_score": 70.0
-        },
-        {
-          "keyword": "elle fanning movies and shows",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "elle fanning hunger games",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "elle fanning dakota fanning",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "elle fanning movies",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "elle fanning height",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "elle fanning age",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "elle fanning fiance",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "elle fanning boyfriend",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "elle fanning",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
         }
       ]
     },
@@ -1155,7 +1060,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "star wars starfighter director",
+          "keyword": "star wars starfighter reddit",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1365,19 +1270,96 @@
       ]
     },
     {
+      "pillar": "blade runner 2099 review",
+      "cluster": [
+        {
+          "keyword": "blade runner 2099 review",
+          "intent": "commercial",
+          "demand": 76.0,
+          "competition": 50.0,
+          "ranking_probability": 68.2,
+          "learning_boost": 0.0,
+          "learned_score": 68.2
+        },
+        {
+          "keyword": "blade runner 2099 cast",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "blade runner 2099",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "blade runner 2049",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "blade runner",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "blade hq",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "blade 2",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "blade trinity",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "blade",
+          "intent": "informational",
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
+          "learning_boost": 0.0,
+          "learned_score": 38.2
+        }
+      ]
+    },
+    {
       "pillar": "ryan gosling project hail mary",
       "cluster": [
         {
           "keyword": "ryan gosling project hail mary",
-          "intent": "informational",
-          "demand": 70.0,
-          "competition": 40.0,
-          "ranking_probability": 67.0,
-          "learning_boost": 0.0,
-          "learned_score": 67.0
-        },
-        {
-          "keyword": "ryan gosling and eva mendes",
           "intent": "informational",
           "demand": 70.0,
           "competition": 40.0,
@@ -1405,6 +1387,15 @@
         },
         {
           "keyword": "ryan gosling space movie",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "ryan gosling eva mendes",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1450,6 +1441,101 @@
         },
         {
           "keyword": "ryan gosling",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        }
+      ]
+    },
+    {
+      "pillar": "elle fanning movies and shows",
+      "cluster": [
+        {
+          "keyword": "elle fanning movies and shows",
+          "intent": "informational",
+          "demand": 70.0,
+          "competition": 40.0,
+          "ranking_probability": 67.0,
+          "learning_boost": 0.0,
+          "learned_score": 67.0
+        },
+        {
+          "keyword": "elle fanning hunger games",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "elle fanning dakota fanning",
+          "intent": "informational",
+          "demand": 64.0,
+          "competition": 50.0,
+          "ranking_probability": 59.8,
+          "learning_boost": 0.0,
+          "learned_score": 59.8
+        },
+        {
+          "keyword": "elle fanning movies",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning height",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning age",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning boyfriend",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning fiance",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning sister",
+          "intent": "informational",
+          "demand": 58.0,
+          "competition": 60.0,
+          "ranking_probability": 52.6,
+          "learning_boost": 0.0,
+          "learned_score": 52.6
+        },
+        {
+          "keyword": "elle fanning",
           "intent": "informational",
           "demand": 52.0,
           "competition": 70.0,
@@ -1535,7 +1621,7 @@
           "learned_score": 52.6
         },
         {
-          "keyword": "willem dafoe height",
+          "keyword": "willem dafoe wife",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
@@ -1698,7 +1784,7 @@
           "learned_score": 59.8
         },
         {
-          "keyword": "stranger things season 3",
+          "keyword": "stranger things characters niche",
           "intent": "informational",
           "demand": 64.0,
           "competition": 50.0,
@@ -1745,121 +1831,22 @@
       ]
     },
     {
-      "pillar": "blade runner 2099 cast",
+      "pillar": "blades of glory",
       "cluster": [
         {
-          "keyword": "blade runner 2099 cast",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "blade runner 2099",
+          "keyword": "blades of glory",
           "intent": "informational",
           "demand": 58.0,
           "competition": 60.0,
           "ranking_probability": 52.6,
           "learning_boost": 0.0,
           "learned_score": 52.6
-        },
-        {
-          "keyword": "blade runner 2049",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "blade runner",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "blade hq",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "blade 2",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "blade trinity",
-          "intent": "informational",
-          "demand": 52.0,
-          "competition": 70.0,
-          "ranking_probability": 45.4,
-          "learning_boost": 0.0,
-          "learned_score": 45.4
-        },
-        {
-          "keyword": "blade",
-          "intent": "informational",
-          "demand": 46.0,
-          "competition": 80.0,
-          "ranking_probability": 38.2,
-          "learning_boost": 0.0,
-          "learned_score": 38.2
         }
       ]
     },
     {
-      "pillar": "ktvb potato drop live",
+      "pillar": "ktvb boise news",
       "cluster": [
-        {
-          "keyword": "ktvb potato drop live",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ktvb idaho potato drop",
-          "intent": "informational",
-          "demand": 64.0,
-          "competition": 50.0,
-          "ranking_probability": 59.8,
-          "learning_boost": 0.0,
-          "learned_score": 59.8
-        },
-        {
-          "keyword": "ktvb potato drop",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
-        {
-          "keyword": "ktvb ball drop",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
-        },
         {
           "keyword": "ktvb boise news",
           "intent": "informational",
@@ -1906,6 +1893,33 @@
           "learned_score": 45.4
         },
         {
+          "keyword": "ktvb idaho",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ktvb schedule",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
+          "keyword": "ktvb tv",
+          "intent": "informational",
+          "demand": 52.0,
+          "competition": 70.0,
+          "ranking_probability": 45.4,
+          "learning_boost": 0.0,
+          "learned_score": 45.4
+        },
+        {
           "keyword": "ktvb",
           "intent": "informational",
           "demand": 46.0,
@@ -1917,30 +1931,16 @@
       ]
     },
     {
-      "pillar": "bladensburg high school",
+      "pillar": "ktvu",
       "cluster": [
         {
-          "keyword": "bladensburg high school",
+          "keyword": "ktvu",
           "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
+          "demand": 46.0,
+          "competition": 80.0,
+          "ranking_probability": 38.2,
           "learning_boost": 0.0,
-          "learned_score": 52.6
-        }
-      ]
-    },
-    {
-      "pillar": "blades of glory",
-      "cluster": [
-        {
-          "keyword": "blades of glory",
-          "intent": "informational",
-          "demand": 58.0,
-          "competition": 60.0,
-          "ranking_probability": 52.6,
-          "learning_boost": 0.0,
-          "learned_score": 52.6
+          "learned_score": 38.2
         }
       ]
     }
